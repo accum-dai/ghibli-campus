@@ -1,0 +1,2915 @@
+[
+ {
+  "id": "西校门",
+  "name": "西校门",
+  "en": "West Gate",
+  "desc": "燕园最具标志性的朱漆三门宫殿式牌楼，彩绘斗拱飞檐与石狮静立，正对颐和园路。",
+  "pos": [
+   -473.2,
+   -87.9
+  ],
+  "meta": {
+   "horizon_y": 0.79,
+   "walk_polygon": [
+    [
+     0.0,
+     0.885
+    ],
+    [
+     0.11,
+     0.875
+    ],
+    [
+     0.265,
+     0.875
+    ],
+    [
+     0.275,
+     0.888
+    ],
+    [
+     0.32,
+     0.888
+    ],
+    [
+     0.33,
+     0.865
+    ],
+    [
+     0.475,
+     0.865
+    ],
+    [
+     0.485,
+     0.825
+    ],
+    [
+     0.54,
+     0.825
+    ],
+    [
+     0.55,
+     0.865
+    ],
+    [
+     0.665,
+     0.865
+    ],
+    [
+     0.675,
+     0.888
+    ],
+    [
+     0.72,
+     0.888
+    ],
+    [
+     0.74,
+     0.882
+    ],
+    [
+     0.9,
+     0.892
+    ],
+    [
+     1.0,
+     0.895
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.21,
+   "far_y": 0.825,
+   "person_h_far": 0.05,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.774,
+     "foot_y": 0.822,
+     "x": 0.525
+    },
+    {
+     "head_top_y": 0.781,
+     "foot_y": 0.821,
+     "x": 0.538
+    },
+    {
+     "head_top_y": 0.787,
+     "foot_y": 0.864,
+     "x": 0.784
+    },
+    {
+     "head_top_y": 0.784,
+     "foot_y": 0.865,
+     "x": 0.813
+    }
+   ],
+   "horizon_people": 0.79,
+   "person_k": 1.185,
+   "cam_yaw_deg": 65,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands outside the West Gate (西校门) facing nearly straight inward along the gate axis toward the Huabiao and Office Building (办公楼 at 61 deg NE), with Boya Pagoda visible in the background slightly to the right (east-northeast)."
+  },
+  "depth": true,
+  "prev": "朗润园",
+  "next": "办公楼",
+  "links": [
+   {
+    "id": "勺园",
+    "dist": 290,
+    "dx": 0.638,
+    "dz": 0.77
+   },
+   {
+    "id": "办公楼",
+    "dist": 192,
+    "dx": 0.875,
+    "dz": -0.484
+   }
+  ]
+ },
+ {
+  "id": "办公楼",
+  "name": "办公楼与华表",
+  "en": "Office Building & Huabiao",
+  "desc": "1926 年建成的“贝公楼”，大屋顶歇山式建筑前方立有两尊雕刻精美的汉白玉华表。",
+  "pos": [
+   -305.6,
+   -180.6
+  ],
+  "meta": {
+   "horizon_y": 0.703,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.75
+    ],
+    [
+     0.15,
+     0.74
+    ],
+    [
+     0.28,
+     0.74
+    ],
+    [
+     0.43,
+     0.735
+    ],
+    [
+     0.51,
+     0.755
+    ],
+    [
+     0.64,
+     0.755
+    ],
+    [
+     0.73,
+     0.74
+    ],
+    [
+     0.87,
+     0.735
+    ],
+    [
+     1.0,
+     0.755
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.24,
+   "far_y": 0.735,
+   "person_h_far": 0.035,
+   "spawn": [
+    0.52,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.695,
+     "foot_y": 0.745,
+     "x": 0.448
+    },
+    {
+     "head_top_y": 0.697,
+     "foot_y": 0.746,
+     "x": 0.487
+    },
+    {
+     "head_top_y": 0.701,
+     "foot_y": 0.758,
+     "x": 0.648
+    },
+    {
+     "head_top_y": 0.703,
+     "foot_y": 0.758,
+     "x": 0.658
+    }
+   ],
+   "horizon_people": 0.703,
+   "person_k": 1.088,
+   "cam_yaw_deg": 80,
+   "cam_conf": "high",
+   "cam_reason": "The Huabiao (82m west of the Office Building) appears in the foreground in front of the west-facing main facade of the Office Building, placing the camera on the west-southwest plaza looking roughly east-northeast."
+  },
+  "depth": true,
+  "prev": "西校门",
+  "next": "蔡元培像",
+  "links": [
+   {
+    "id": "西校门",
+    "dist": 192,
+    "dx": -0.875,
+    "dz": 0.484
+   },
+   {
+    "id": "勺园",
+    "dist": 317,
+    "dx": 0.056,
+    "dz": 0.998
+   },
+   {
+    "id": "蔡元培像",
+    "dist": 95,
+    "dx": 1.0,
+    "dz": -0.025
+   }
+  ]
+ },
+ {
+  "id": "蔡元培像",
+  "name": "蔡元培像",
+  "en": "Cai Yuanpei Statue",
+  "desc": "立于办公楼东侧、未名湖西南翠柏花丛中的蔡元培先生铜像，铭记“兼容并包、思想自由”。",
+  "pos": [
+   -210.6,
+   -183.0
+  ],
+  "meta": {
+   "horizon_y": 0.725,
+   "walk_polygon": [
+    [
+     0.16,
+     1.0
+    ],
+    [
+     0.39,
+     0.9
+    ],
+    [
+     0.55,
+     0.838
+    ],
+    [
+     0.52,
+     0.822
+    ],
+    [
+     0.43,
+     0.81
+    ],
+    [
+     0.43,
+     0.778
+    ],
+    [
+     0.55,
+     0.768
+    ],
+    [
+     0.68,
+     0.768
+    ],
+    [
+     0.82,
+     0.775
+    ],
+    [
+     0.94,
+     0.788
+    ],
+    [
+     1.0,
+     0.798
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.3,
+   "far_y": 0.768,
+   "person_h_far": 0.052,
+   "spawn": [
+    0.55,
+    0.92
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.726,
+     "foot_y": 0.775,
+     "x": 0.456
+    },
+    {
+     "head_top_y": 0.723,
+     "foot_y": 0.776,
+     "x": 0.469
+    },
+    {
+     "head_top_y": 0.724,
+     "foot_y": 0.781,
+     "x": 0.525
+    },
+    {
+     "head_top_y": 0.726,
+     "foot_y": 0.778,
+     "x": 0.669
+    },
+    {
+     "head_top_y": 0.725,
+     "foot_y": 0.778,
+     "x": 0.678
+    },
+    {
+     "head_top_y": 0.715,
+     "foot_y": 0.809,
+     "x": 0.745
+    },
+    {
+     "head_top_y": 0.727,
+     "foot_y": 0.79,
+     "x": 0.878
+    }
+   ],
+   "horizon_people": 0.725,
+   "person_k": 1.0,
+   "cam_yaw_deg": 100,
+   "cam_conf": "medium",
+   "cam_reason": "From the Cai Yuanpei statue, Boya Pagoda lies east-southeast across Weiming Lake (~110-115 deg) and appears slightly right of center, with traditional SE buildings like Linhuxuan (~135 deg) to the far right, while shadows cast toward the bottom-left match southern/southwestern sunlight."
+  },
+  "depth": true,
+  "prev": "办公楼",
+  "next": "未名湖",
+  "links": [
+   {
+    "id": "办公楼",
+    "dist": 95,
+    "dx": -1.0,
+    "dz": 0.025
+   },
+   {
+    "id": "俄文楼",
+    "dist": 210,
+    "dx": 0.434,
+    "dz": 0.901
+   },
+   {
+    "id": "未名湖",
+    "dist": 172,
+    "dx": 1.0,
+    "dz": -0.012
+   }
+  ]
+ },
+ {
+  "id": "未名湖",
+  "name": "未名湖",
+  "en": "Weiming Lake",
+  "desc": "北大魂魄所在，一池碧水环绕湖心岛，垂柳拂岸，倒映博雅塔影与四季云霞。",
+  "pos": [
+   -39.0,
+   -185.0
+  ],
+  "meta": {
+   "horizon_y": 0.665,
+   "walk_polygon": [
+    [
+     0.0,
+     0.94
+    ],
+    [
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.75
+    ],
+    [
+     0.95,
+     0.72
+    ],
+    [
+     0.81,
+     0.72
+    ],
+    [
+     0.79,
+     0.74
+    ],
+    [
+     0.87,
+     0.76
+    ],
+    [
+     0.9,
+     0.79
+    ],
+    [
+     0.86,
+     0.83
+    ],
+    [
+     0.76,
+     0.86
+    ],
+    [
+     0.56,
+     0.885
+    ],
+    [
+     0.3,
+     0.895
+    ],
+    [
+     0.14,
+     0.9
+    ],
+    [
+     0.12,
+     0.935
+    ],
+    [
+     0.04,
+     0.935
+    ]
+   ],
+   "person_h_bottom": 0.365,
+   "far_y": 0.72,
+   "person_h_far": 0.065,
+   "spawn": [
+    0.48,
+    0.95
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.658,
+     "foot_y": 0.684,
+     "x": 0.236
+    },
+    {
+     "head_top_y": 0.664,
+     "foot_y": 0.688,
+     "x": 0.313
+    },
+    {
+     "head_top_y": 0.669,
+     "foot_y": 0.69,
+     "x": 0.388
+    },
+    {
+     "head_top_y": 0.666,
+     "foot_y": 0.688,
+     "x": 0.398
+    },
+    {
+     "head_top_y": 0.663,
+     "foot_y": 0.715,
+     "x": 0.818
+    },
+    {
+     "head_top_y": 0.654,
+     "foot_y": 0.72,
+     "x": 0.875
+    }
+   ],
+   "horizon_people": 0.665,
+   "person_k": 1.04,
+   "cam_yaw_deg": 112,
+   "cam_conf": "high",
+   "cam_reason": "Boya Pagoda (98° E) appears roughly one-third from the left edge of the frame across Weiming Lake, while traditional Chinese-roofed buildings along the southeastern shore (such as Weili Building / Chen Shouren Center) appear to its right, indicating an east-southeast camera heading around 112°."
+  },
+  "depth": true,
+  "prev": "蔡元培像",
+  "next": "花神庙",
+  "links": [
+   {
+    "id": "蔡元培像",
+    "dist": 172,
+    "dx": -1.0,
+    "dz": 0.012
+   },
+   {
+    "id": "静园草坪",
+    "dist": 332,
+    "dx": -0.405,
+    "dz": 0.914
+   },
+   {
+    "id": "花神庙",
+    "dist": 28,
+    "dx": 0.689,
+    "dz": -0.725
+   },
+   {
+    "id": "博雅塔",
+    "dist": 150,
+    "dx": 0.991,
+    "dz": 0.133
+   }
+  ]
+ },
+ {
+  "id": "花神庙",
+  "name": "未名湖湖心岛亭",
+  "en": "Weiming Lake Island Pavilion",
+  "desc": "坐落于未名湖湖心岛上的传统重檐湖心亭台，翠竹绿柳掩映，清音古意融于湖光山色。",
+  "pos": [
+   -20.0,
+   -205.0
+  ],
+  "meta": {
+   "horizon_y": 0.61,
+   "walk_polygon": [
+    [
+     0.0,
+     0.84
+    ],
+    [
+     0.15,
+     0.82
+    ],
+    [
+     0.35,
+     0.795
+    ],
+    [
+     0.41,
+     0.785
+    ],
+    [
+     0.53,
+     0.765
+    ],
+    [
+     0.618,
+     0.748
+    ],
+    [
+     0.615,
+     0.705
+    ],
+    [
+     0.645,
+     0.69
+    ],
+    [
+     0.71,
+     0.71
+    ],
+    [
+     0.79,
+     0.74
+    ],
+    [
+     0.84,
+     0.785
+    ],
+    [
+     0.795,
+     0.845
+    ],
+    [
+     0.77,
+     0.9
+    ],
+    [
+     0.8,
+     0.96
+    ],
+    [
+     0.835,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.39,
+   "far_y": 0.69,
+   "person_h_far": 0.085,
+   "spawn": [
+    0.45,
+    0.9
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": true,
+   "people": [],
+   "horizon_people": 0.6,
+   "cam_yaw_deg": 88,
+   "cam_conf": "medium",
+   "cam_reason": "The camera stands just west-southwest of the pavilion (花神庙) looking roughly east: the pavilion occupies the left-center foreground (~70-75 deg) while Boya Pagoda (博雅塔, 107 deg ESE of the pavilion) appears across Weiming Lake in the right-center distance (~103-105 deg), centering the view near 88 deg."
+  },
+  "depth": true,
+  "prev": "未名湖",
+  "next": "博雅塔",
+  "links": [
+   {
+    "id": "未名湖",
+    "dist": 28,
+    "dx": -0.689,
+    "dz": 0.725
+   },
+   {
+    "id": "人文学苑",
+    "dist": 255,
+    "dx": 0.566,
+    "dz": -0.825
+   },
+   {
+    "id": "博雅塔",
+    "dist": 136,
+    "dx": 0.956,
+    "dz": 0.294
+   }
+  ]
+ },
+ {
+  "id": "博雅塔",
+  "name": "博雅塔",
+  "en": "Boya Pagoda",
+  "desc": "建于 1924 年的十三层八角密檐青砖水塔，巍然耸立未名湖东南隅，与未名湖并称北大双璧。",
+  "pos": [
+   110.0,
+   -165.0
+  ],
+  "meta": {
+   "horizon_y": 0.79,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.92
+    ],
+    [
+     0.15,
+     0.86
+    ],
+    [
+     0.26,
+     0.835
+    ],
+    [
+     0.38,
+     0.82
+    ],
+    [
+     0.45,
+     0.81
+    ],
+    [
+     0.5,
+     0.82
+    ],
+    [
+     0.54,
+     0.855
+    ],
+    [
+     0.58,
+     0.895
+    ],
+    [
+     0.68,
+     0.92
+    ],
+    [
+     0.81,
+     0.94
+    ],
+    [
+     0.84,
+     0.965
+    ],
+    [
+     0.92,
+     0.975
+    ],
+    [
+     0.93,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.22,
+   "far_y": 0.81,
+   "person_h_far": 0.038,
+   "spawn": [
+    0.38,
+    0.94
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.781,
+     "foot_y": 0.858,
+     "x": 0.215
+    },
+    {
+     "head_top_y": 0.793,
+     "foot_y": 0.868,
+     "x": 0.276
+    },
+    {
+     "head_top_y": 0.792,
+     "foot_y": 0.873,
+     "x": 0.3
+    },
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.876,
+     "x": 0.312
+    },
+    {
+     "head_top_y": 0.789,
+     "foot_y": 0.848,
+     "x": 0.391
+    },
+    {
+     "head_top_y": 0.787,
+     "foot_y": 0.85,
+     "x": 0.402
+    },
+    {
+     "head_top_y": 0.791,
+     "foot_y": 0.835,
+     "x": 0.443
+    },
+    {
+     "head_top_y": 0.792,
+     "foot_y": 0.836,
+     "x": 0.451
+    },
+    {
+     "head_top_y": 0.795,
+     "foot_y": 0.896,
+     "x": 0.469
+    }
+   ],
+   "horizon_people": 0.79,
+   "person_k": 0.978,
+   "cam_yaw_deg": 90,
+   "cam_conf": "high",
+   "cam_reason": "[GT override 160->90] At the Boya Pagoda viewpoint, Boya Pagoda itself is 76m to the SE (~135 deg) and Weiming Lake is to the W/SW (~225-278 deg). In the painting, the pagoda rises on the left side of center while the paved lakeside path runs ahead and the lake sits on the right, matching a camera heading SSE at roughly 160 degrees."
+  },
+  "depth": true,
+  "prev": "花神庙",
+  "next": "静园草坪",
+  "links": [
+   {
+    "id": "未名湖",
+    "dist": 150,
+    "dx": -0.991,
+    "dz": -0.133
+   },
+   {
+    "id": "花神庙",
+    "dist": 136,
+    "dx": -0.956,
+    "dz": -0.294
+   },
+   {
+    "id": "人文学苑",
+    "dist": 250,
+    "dx": 0.056,
+    "dz": -0.998
+   },
+   {
+    "id": "物理学院",
+    "dist": 238,
+    "dx": 0.63,
+    "dz": 0.777
+   }
+  ]
+ },
+ {
+  "id": "静园草坪",
+  "name": "静园草坪",
+  "en": "Jingyuan Courtyard & Lawn",
+  "desc": "六座传统青砖红门小院围合而成的开阔绿地，春日紫藤垂荫，是燕园最富诗意的角落。",
+  "pos": [
+   -173.3,
+   118.2
+  ],
+  "meta": {
+   "horizon_y": 0.708,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.745
+    ],
+    [
+     0.15,
+     0.735
+    ],
+    [
+     0.3,
+     0.73
+    ],
+    [
+     0.5,
+     0.738
+    ],
+    [
+     0.53,
+     0.745
+    ],
+    [
+     0.57,
+     0.78
+    ],
+    [
+     0.64,
+     0.785
+    ],
+    [
+     0.76,
+     0.798
+    ],
+    [
+     0.8,
+     0.825
+    ],
+    [
+     0.88,
+     0.84
+    ],
+    [
+     0.93,
+     0.855
+    ],
+    [
+     1.0,
+     0.875
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.31,
+   "far_y": 0.73,
+   "person_h_far": 0.028,
+   "spawn": [
+    0.45,
+    0.91
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.704,
+     "foot_y": 0.731,
+     "x": 0.258
+    }
+   ],
+   "horizon_people": 0.705,
+   "cam_yaw_deg": 45,
+   "cam_conf": "high",
+   "cam_reason": "Boya Pagoda (located to the NE toward Weiming Lake) appears slightly left of center in the background, while the wisteria-covered courtyard gate of the eastern courtyards (Wuyuan/Liuyuan) sits on the right side along the eastern edge of Jingyuan Lawn."
+  },
+  "depth": true,
+  "prev": "博雅塔",
+  "next": "北京大学图书馆",
+  "links": [
+   {
+    "id": "勺园",
+    "dist": 116,
+    "dx": -0.989,
+    "dz": 0.15
+   },
+   {
+    "id": "未名湖",
+    "dist": 332,
+    "dx": 0.405,
+    "dz": -0.914
+   },
+   {
+    "id": "俄文楼",
+    "dist": 124,
+    "dx": 0.435,
+    "dz": -0.9
+   },
+   {
+    "id": "北京大学图书馆",
+    "dist": 168,
+    "dx": 0.997,
+    "dz": 0.076
+   }
+  ]
+ },
+ {
+  "id": "北京大学图书馆",
+  "name": "北京大学图书馆",
+  "en": "PKU Main Library",
+  "desc": "亚洲高校馆藏最宏富的图书馆之一，中西合璧大屋顶广场庄严开阔，学子络绎不绝。",
+  "pos": [
+   -6.0,
+   131.0
+  ],
+  "meta": {
+   "horizon_y": 0.72,
+   "walk_polygon": [
+    [
+     0.12,
+     1.0
+    ],
+    [
+     0.23,
+     0.96
+    ],
+    [
+     0.27,
+     0.925
+    ],
+    [
+     0.25,
+     0.89
+    ],
+    [
+     0.1,
+     0.875
+    ],
+    [
+     0.22,
+     0.865
+    ],
+    [
+     0.25,
+     0.81
+    ],
+    [
+     0.36,
+     0.78
+    ],
+    [
+     0.41,
+     0.76
+    ],
+    [
+     0.58,
+     0.76
+    ],
+    [
+     0.62,
+     0.78
+    ],
+    [
+     0.71,
+     0.81
+    ],
+    [
+     0.74,
+     0.865
+    ],
+    [
+     0.84,
+     0.875
+    ],
+    [
+     0.68,
+     0.89
+    ],
+    [
+     0.67,
+     0.925
+    ],
+    [
+     0.72,
+     0.96
+    ],
+    [
+     0.79,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.16,
+   "far_y": 0.76,
+   "person_h_far": 0.035,
+   "spawn": [
+    0.48,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.785,
+     "foot_y": 0.876,
+     "x": 0.107
+    },
+    {
+     "head_top_y": 0.798,
+     "foot_y": 0.89,
+     "x": 0.335
+    },
+    {
+     "head_top_y": 0.802,
+     "foot_y": 0.89,
+     "x": 0.352
+    },
+    {
+     "head_top_y": 0.744,
+     "foot_y": 0.802,
+     "x": 0.392
+    },
+    {
+     "head_top_y": 0.728,
+     "foot_y": 0.768,
+     "x": 0.422
+    },
+    {
+     "head_top_y": 0.727,
+     "foot_y": 0.754,
+     "x": 0.496
+    },
+    {
+     "head_top_y": 0.726,
+     "foot_y": 0.754,
+     "x": 0.503
+    },
+    {
+     "head_top_y": 0.73,
+     "foot_y": 0.781,
+     "x": 0.534
+    },
+    {
+     "head_top_y": 0.728,
+     "foot_y": 0.784,
+     "x": 0.542
+    },
+    {
+     "head_top_y": 0.8,
+     "foot_y": 0.902,
+     "x": 0.588
+    }
+   ],
+   "horizon_people": 0.72,
+   "person_k": 0.751,
+   "cam_yaw_deg": 90,
+   "cam_conf": "high",
+   "cam_reason": "[GT override 270->90] The painting depicts the iconic main East facade of the Peking University Library (1998 East Wing) with its traditional roof, plaque, curved canopy, and stone lions, which faces due East; viewing it head-on from the East Plaza means the camera faces due West (270°)."
+  },
+  "depth": true,
+  "prev": "静园草坪",
+  "next": "百周年纪念讲堂",
+  "links": [
+   {
+    "id": "静园草坪",
+    "dist": 168,
+    "dx": -0.997,
+    "dz": -0.076
+   },
+   {
+    "id": "俄文楼",
+    "dist": 168,
+    "dx": -0.673,
+    "dz": -0.74
+   },
+   {
+    "id": "百周年纪念讲堂",
+    "dist": 218,
+    "dx": 0.253,
+    "dz": 0.968
+   },
+   {
+    "id": "理科楼群",
+    "dist": 273,
+    "dx": 0.995,
+    "dz": 0.096
+   }
+  ]
+ },
+ {
+  "id": "百周年纪念讲堂",
+  "name": "百周年纪念讲堂",
+  "en": "PKU Centennial Hall",
+  "desc": "为庆祝北大百年华诞落成的宏伟现代化剧场广场，校园文化艺术与大师讲座的核心殿堂。",
+  "pos": [
+   49.0,
+   341.5
+  ],
+  "meta": {
+   "horizon_y": 0.74,
+   "walk_polygon": [
+    [
+     0.0,
+     0.805
+    ],
+    [
+     0.06,
+     0.812
+    ],
+    [
+     0.14,
+     0.812
+    ],
+    [
+     0.5,
+     0.812
+    ],
+    [
+     0.86,
+     0.812
+    ],
+    [
+     0.96,
+     0.812
+    ],
+    [
+     1.0,
+     0.805
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.66,
+     1.0
+    ],
+    [
+     0.6,
+     0.94
+    ],
+    [
+     0.5,
+     0.93
+    ],
+    [
+     0.4,
+     0.94
+    ],
+    [
+     0.34,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.2,
+   "far_y": 0.805,
+   "person_h_far": 0.038,
+   "spawn": [
+    0.5,
+    0.88
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.779,
+     "foot_y": 0.815,
+     "x": 0.051
+    },
+    {
+     "head_top_y": 0.778,
+     "foot_y": 0.815,
+     "x": 0.058
+    },
+    {
+     "head_top_y": 0.781,
+     "foot_y": 0.817,
+     "x": 0.079
+    },
+    {
+     "head_top_y": 0.781,
+     "foot_y": 0.817,
+     "x": 0.086
+    },
+    {
+     "head_top_y": 0.783,
+     "foot_y": 0.892,
+     "x": 0.22
+    },
+    {
+     "head_top_y": 0.781,
+     "foot_y": 0.825,
+     "x": 0.471
+    },
+    {
+     "head_top_y": 0.782,
+     "foot_y": 0.826,
+     "x": 0.477
+    },
+    {
+     "head_top_y": 0.781,
+     "foot_y": 0.825,
+     "x": 0.588
+    },
+    {
+     "head_top_y": 0.776,
+     "foot_y": 0.828,
+     "x": 0.76
+    },
+    {
+     "head_top_y": 0.776,
+     "foot_y": 0.829,
+     "x": 0.772
+    },
+    {
+     "head_top_y": 0.787,
+     "foot_y": 0.879,
+     "x": 0.846
+    },
+    {
+     "head_top_y": 0.789,
+     "foot_y": 0.881,
+     "x": 0.863
+    }
+   ],
+   "horizon_people": 0.74,
+   "person_k": 0.518,
+   "cam_yaw_deg": 270,
+   "cam_conf": "medium",
+   "cam_reason": "This frontal symmetric view looks directly at the main entrance facade of 百周年纪念讲堂 from its eastern plaza, where 百讲售票处 lies to the NE (52m), 百讲广场喷泉 to the SE (45m), 电化教学楼 to the E (108m), and 54/56号楼 directly behind the hall to the W, indicating a camera heading due West (~270°)."
+  },
+  "depth": true,
+  "prev": "北京大学图书馆",
+  "next": "理科楼群",
+  "links": [
+   {
+    "id": "北京大学图书馆",
+    "dist": 218,
+    "dx": -0.253,
+    "dz": -0.968
+   },
+   {
+    "id": "南门",
+    "dist": 378,
+    "dx": 0.201,
+    "dz": 0.98
+   },
+   {
+    "id": "邱德拔体育馆",
+    "dist": 400,
+    "dx": 0.935,
+    "dz": 0.354
+   }
+  ]
+ },
+ {
+  "id": "理科楼群",
+  "name": "理科楼群",
+  "en": "Science Buildings Group",
+  "desc": "燕园东侧浅色石材现代教学与科研大楼群，拱门连廊与林荫自行车道相连。",
+  "pos": [
+   265.8,
+   157.3
+  ],
+  "meta": {
+   "horizon_y": 0.58,
+   "walk_polygon": [
+    [
+     0.3,
+     1.0
+    ],
+    [
+     0.29,
+     0.94
+    ],
+    [
+     0.25,
+     0.87
+    ],
+    [
+     0.2,
+     0.85
+    ],
+    [
+     0.16,
+     0.84
+    ],
+    [
+     0.13,
+     0.78
+    ],
+    [
+     0.06,
+     0.75
+    ],
+    [
+     0.0,
+     0.75
+    ],
+    [
+     0.0,
+     0.72
+    ],
+    [
+     0.1,
+     0.73
+    ],
+    [
+     0.17,
+     0.78
+    ],
+    [
+     0.23,
+     0.82
+    ],
+    [
+     0.42,
+     0.78
+    ],
+    [
+     0.47,
+     0.79
+    ],
+    [
+     0.49,
+     0.82
+    ],
+    [
+     0.55,
+     0.83
+    ],
+    [
+     0.65,
+     0.85
+    ],
+    [
+     0.68,
+     0.92
+    ],
+    [
+     0.79,
+     0.96
+    ],
+    [
+     0.81,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.05,
+   "far_y": 0.72,
+   "person_h_far": 0.018,
+   "spawn": [
+    0.48,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.808,
+     "foot_y": 0.838,
+     "x": 0.163
+    },
+    {
+     "head_top_y": 0.821,
+     "foot_y": 0.855,
+     "x": 0.312
+    },
+    {
+     "head_top_y": 0.88,
+     "foot_y": 0.929,
+     "x": 0.386
+    },
+    {
+     "head_top_y": 0.884,
+     "foot_y": 0.931,
+     "x": 0.398
+    },
+    {
+     "head_top_y": 0.903,
+     "foot_y": 0.955,
+     "x": 0.613
+    },
+    {
+     "head_top_y": 0.909,
+     "foot_y": 0.959,
+     "x": 0.623
+    }
+   ],
+   "horizon_people": 0.58,
+   "cam_yaw_deg": 345,
+   "cam_conf": "high",
+   "cam_reason": "Looking NNW from the Science Buildings (理科楼群) plaza: Boya Pagoda and traditional roofs near Weiming Lake/Wenshi Building appear in the NW background on the left (~320-330 deg), while the Physics Building/Science complex with its mansard roofs and observatory dome sits just east of due north (~358 deg) on the right, lit from the W/SW."
+  },
+  "depth": true,
+  "prev": "百周年纪念讲堂",
+  "next": "物理学院",
+  "links": [
+   {
+    "id": "北京大学图书馆",
+    "dist": 273,
+    "dx": -0.995,
+    "dz": -0.096
+   },
+   {
+    "id": "物理学院",
+    "dist": 137,
+    "dx": -0.042,
+    "dz": -0.999
+   },
+   {
+    "id": "邱德拔体育馆",
+    "dist": 361,
+    "dx": 0.434,
+    "dz": 0.901
+   },
+   {
+    "id": "生命科学学院",
+    "dist": 149,
+    "dx": 0.779,
+    "dz": -0.627
+   }
+  ]
+ },
+ {
+  "id": "物理学院",
+  "name": "物理学院",
+  "en": "School of Physics",
+  "desc": "位于中关村北大街侧理科区的高大花岗岩柱廊建筑，中国现代物理学摇篮。",
+  "pos": [
+   260.0,
+   20.0
+  ],
+  "meta": {
+   "horizon_y": 0.77,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.875
+    ],
+    [
+     0.12,
+     0.865
+    ],
+    [
+     0.21,
+     0.865
+    ],
+    [
+     0.23,
+     0.855
+    ],
+    [
+     0.435,
+     0.855
+    ],
+    [
+     0.435,
+     0.822
+    ],
+    [
+     0.57,
+     0.822
+    ],
+    [
+     0.57,
+     0.855
+    ],
+    [
+     0.79,
+     0.855
+    ],
+    [
+     0.82,
+     0.87
+    ],
+    [
+     0.92,
+     0.875
+    ],
+    [
+     1.0,
+     0.88
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.17,
+   "far_y": 0.822,
+   "person_h_far": 0.055,
+   "spawn": [
+    0.5,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.77,
+     "foot_y": 0.823,
+     "x": 0.371
+    },
+    {
+     "head_top_y": 0.766,
+     "foot_y": 0.824,
+     "x": 0.382
+    },
+    {
+     "head_top_y": 0.768,
+     "foot_y": 0.826,
+     "x": 0.553
+    },
+    {
+     "head_top_y": 0.766,
+     "foot_y": 0.826,
+     "x": 0.562
+    },
+    {
+     "head_top_y": 0.767,
+     "foot_y": 0.822,
+     "x": 0.641
+    },
+    {
+     "head_top_y": 0.767,
+     "foot_y": 0.822,
+     "x": 0.65
+    },
+    {
+     "head_top_y": 0.772,
+     "foot_y": 0.831,
+     "x": 0.722
+    },
+    {
+     "head_top_y": 0.822,
+     "foot_y": 0.946,
+     "x": 0.924
+    },
+    {
+     "head_top_y": 0.811,
+     "foot_y": 0.942,
+     "x": 0.938
+    }
+   ],
+   "horizon_people": 0.77,
+   "person_k": 1.036,
+   "cam_yaw_deg": 338,
+   "cam_conf": "medium",
+   "cam_reason": "The view faces roughly north-northwest straight into the south-facing colonnade gate of the School of Physics, with Boya Pagoda (321 degrees NW) visible slightly left of center."
+  },
+  "depth": true,
+  "prev": "理科楼群",
+  "next": "生命科学学院",
+  "links": [
+   {
+    "id": "博雅塔",
+    "dist": 238,
+    "dx": -0.63,
+    "dz": -0.777
+   },
+   {
+    "id": "理科楼群",
+    "dist": 137,
+    "dx": 0.042,
+    "dz": 0.999
+   },
+   {
+    "id": "生命科学学院",
+    "dist": 129,
+    "dx": 0.94,
+    "dz": 0.342
+   }
+  ]
+ },
+ {
+  "id": "生命科学学院",
+  "name": "金光生命科学大楼",
+  "en": "Jinguang Life Sciences",
+  "desc": "东区深灰砖现代科学殿堂，沉稳厚重，门前绿茵与开阔砖石大道相连。",
+  "pos": [
+   381.5,
+   64.2
+  ],
+  "meta": {
+   "horizon_y": 0.796,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.83
+    ],
+    [
+     0.15,
+     0.835
+    ],
+    [
+     0.28,
+     0.855
+    ],
+    [
+     0.45,
+     0.865
+    ],
+    [
+     0.7,
+     0.865
+    ],
+    [
+     0.8,
+     0.84
+    ],
+    [
+     0.85,
+     0.825
+    ],
+    [
+     0.88,
+     0.825
+    ],
+    [
+     0.9,
+     0.87
+    ],
+    [
+     0.96,
+     0.88
+    ],
+    [
+     1.0,
+     0.89
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.215,
+   "far_y": 0.825,
+   "person_h_far": 0.028,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.804,
+     "foot_y": 0.834,
+     "x": 0.033
+    },
+    {
+     "head_top_y": 0.804,
+     "foot_y": 0.835,
+     "x": 0.039
+    },
+    {
+     "head_top_y": 0.799,
+     "foot_y": 0.838,
+     "x": 0.081
+    },
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.855,
+     "x": 0.21
+    },
+    {
+     "head_top_y": 0.792,
+     "foot_y": 0.858,
+     "x": 0.222
+    },
+    {
+     "head_top_y": 0.798,
+     "foot_y": 0.84,
+     "x": 0.827
+    },
+    {
+     "head_top_y": 0.798,
+     "foot_y": 0.84,
+     "x": 0.835
+    },
+    {
+     "head_top_y": 0.79,
+     "foot_y": 0.856,
+     "x": 0.886
+    }
+   ],
+   "horizon_people": 0.796,
+   "person_k": 0.955,
+   "cam_yaw_deg": 335,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands southeast of the southeast corner of Jinguang Life Sciences Building, looking north-northwest: the south facade recedes to the west-northwest on the left, the east-facing wall bearing the building sign leads into the east courtyard at center, and the traditional gate roof near the east side gate appears on the far right."
+  },
+  "depth": true,
+  "prev": "物理学院",
+  "next": "东门",
+  "links": [
+   {
+    "id": "物理学院",
+    "dist": 129,
+    "dx": -0.94,
+    "dz": -0.342
+   },
+   {
+    "id": "理科楼群",
+    "dist": 149,
+    "dx": -0.779,
+    "dz": 0.627
+   },
+   {
+    "id": "东门",
+    "dist": 103,
+    "dx": 0.938,
+    "dz": 0.346
+   }
+  ]
+ },
+ {
+  "id": "东门",
+  "name": "北京大学东门",
+  "en": "East Gate",
+  "desc": "面向中关村北大街的燕园东门主入口，现代简练门廊迎接着每天往来的北大师生。",
+  "pos": [
+   477.9,
+   99.8
+  ],
+  "meta": {
+   "horizon_y": 0.77,
+   "walk_polygon": [
+    [
+     0.0,
+     0.83
+    ],
+    [
+     0.24,
+     0.815
+    ],
+    [
+     0.28,
+     0.82
+    ],
+    [
+     0.35,
+     0.81
+    ],
+    [
+     0.41,
+     0.808
+    ],
+    [
+     0.45,
+     0.806
+    ],
+    [
+     0.46,
+     0.782
+    ],
+    [
+     0.495,
+     0.782
+    ],
+    [
+     0.503,
+     0.806
+    ],
+    [
+     0.59,
+     0.808
+    ],
+    [
+     0.635,
+     0.81
+    ],
+    [
+     0.67,
+     0.79
+    ],
+    [
+     0.7,
+     0.79
+    ],
+    [
+     0.71,
+     0.812
+    ],
+    [
+     0.85,
+     0.815
+    ],
+    [
+     0.905,
+     0.818
+    ],
+    [
+     1.0,
+     0.822
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.216,
+   "far_y": 0.782,
+   "person_h_far": 0.02,
+   "spawn": [
+    0.5,
+    0.9
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.762,
+     "foot_y": 0.848,
+     "x": 0.183
+    },
+    {
+     "head_top_y": 0.764,
+     "foot_y": 0.848,
+     "x": 0.197
+    },
+    {
+     "head_top_y": 0.763,
+     "foot_y": 0.822,
+     "x": 0.297
+    },
+    {
+     "head_top_y": 0.76,
+     "foot_y": 0.82,
+     "x": 0.31
+    },
+    {
+     "head_top_y": 0.762,
+     "foot_y": 0.822,
+     "x": 0.318
+    },
+    {
+     "head_top_y": 0.768,
+     "foot_y": 0.828,
+     "x": 0.34
+    },
+    {
+     "head_top_y": 0.768,
+     "foot_y": 0.828,
+     "x": 0.436
+    },
+    {
+     "head_top_y": 0.765,
+     "foot_y": 0.828,
+     "x": 0.448
+    },
+    {
+     "head_top_y": 0.768,
+     "foot_y": 0.838,
+     "x": 0.644
+    },
+    {
+     "head_top_y": 0.763,
+     "foot_y": 0.84,
+     "x": 0.662
+    },
+    {
+     "head_top_y": 0.764,
+     "foot_y": 0.812,
+     "x": 0.688
+    },
+    {
+     "head_top_y": 0.761,
+     "foot_y": 0.828,
+     "x": 0.806
+    },
+    {
+     "head_top_y": 0.764,
+     "foot_y": 0.828,
+     "x": 0.816
+    },
+    {
+     "head_top_y": 0.772,
+     "foot_y": 0.84,
+     "x": 0.919
+    },
+    {
+     "head_top_y": 0.771,
+     "foot_y": 0.84,
+     "x": 0.93
+    }
+   ],
+   "horizon_people": 0.77,
+   "person_k": 1.1,
+   "cam_yaw_deg": 270,
+   "cam_conf": "high",
+   "cam_reason": "The camera is positioned outside the Peking University East Gate looking directly west into the campus, with the gate (东门) straight ahead, the Life Sciences Building (生命科学学院, 290°) on the right, and the Science Buildings (理科三号楼, SW) on the left."
+  },
+  "depth": true,
+  "prev": "生命科学学院",
+  "next": "邱德拔体育馆",
+  "links": [
+   {
+    "id": "生命科学学院",
+    "dist": 103,
+    "dx": -0.938,
+    "dz": -0.346
+   },
+   {
+    "id": "邱德拔体育馆",
+    "dist": 387,
+    "dx": -0.142,
+    "dz": 0.99
+   }
+  ]
+ },
+ {
+  "id": "邱德拔体育馆",
+  "name": "邱德拔体育馆",
+  "en": "Khoo Teck Puat Gymnasium",
+  "desc": "2008 年北京奥运会乒乓球比赛场馆，位于燕园东南区，飞檐屋顶与玻璃幕墙融汇东方意韵。",
+  "pos": [
+   422.8,
+   482.8
+  ],
+  "meta": {
+   "horizon_y": 0.745,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.835
+    ],
+    [
+     0.06,
+     0.828
+    ],
+    [
+     0.065,
+     0.81
+    ],
+    [
+     0.095,
+     0.81
+    ],
+    [
+     0.21,
+     0.825
+    ],
+    [
+     0.35,
+     0.827
+    ],
+    [
+     0.52,
+     0.828
+    ],
+    [
+     0.7,
+     0.825
+    ],
+    [
+     0.83,
+     0.822
+    ],
+    [
+     0.89,
+     0.828
+    ],
+    [
+     1.0,
+     0.835
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.23,
+   "far_y": 0.81,
+   "person_h_far": 0.035,
+   "spawn": [
+    0.5,
+    0.92
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.826,
+     "x": 0.067
+    },
+    {
+     "head_top_y": 0.785,
+     "foot_y": 0.826,
+     "x": 0.075
+    },
+    {
+     "head_top_y": 0.786,
+     "foot_y": 0.857,
+     "x": 0.193
+    },
+    {
+     "head_top_y": 0.789,
+     "foot_y": 0.858,
+     "x": 0.203
+    },
+    {
+     "head_top_y": 0.777,
+     "foot_y": 0.84,
+     "x": 0.649
+    },
+    {
+     "head_top_y": 0.779,
+     "foot_y": 0.841,
+     "x": 0.658
+    },
+    {
+     "head_top_y": 0.768,
+     "foot_y": 0.818,
+     "x": 0.71
+    },
+    {
+     "head_top_y": 0.778,
+     "foot_y": 0.824,
+     "x": 0.846
+    },
+    {
+     "head_top_y": 0.779,
+     "foot_y": 0.825,
+     "x": 0.855
+    },
+    {
+     "head_top_y": 0.774,
+     "foot_y": 0.838,
+     "x": 0.878
+    }
+   ],
+   "horizon_people": 0.745,
+   "person_k": 0.622,
+   "cam_yaw_deg": 212,
+   "cam_conf": "medium",
+   "cam_reason": "The main North facade of Khoo Teck Puat Sports Complex (邱德拔体育馆) with its grand staircase faces the camera at a slight angle while the East side wall is visible on the left, placing the camera on the Northeast plaza looking South-Southwest (~212°), with the traditional courtyard of 治贝子园 to the right."
+  },
+  "depth": true,
+  "prev": "东门",
+  "next": "南门",
+  "links": [
+   {
+    "id": "百周年纪念讲堂",
+    "dist": 400,
+    "dx": -0.935,
+    "dz": -0.354
+   },
+   {
+    "id": "南门",
+    "dist": 376,
+    "dx": -0.792,
+    "dz": 0.61
+   },
+   {
+    "id": "理科楼群",
+    "dist": 361,
+    "dx": -0.434,
+    "dz": -0.901
+   },
+   {
+    "id": "东门",
+    "dist": 387,
+    "dx": 0.142,
+    "dz": -0.99
+   }
+  ]
+ },
+ {
+  "id": "南门",
+  "name": "北京大学南门",
+  "en": "South Gate",
+  "desc": "海淀路旁的三孔牌坊式南门入口，穿过林荫大道向北即达三角地与百周年纪念讲堂。",
+  "pos": [
+   125.1,
+   712.1
+  ],
+  "meta": {
+   "horizon_y": 0.815,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.885
+    ],
+    [
+     0.25,
+     0.875
+    ],
+    [
+     0.4,
+     0.88
+    ],
+    [
+     0.495,
+     0.885
+    ],
+    [
+     0.525,
+     0.845
+    ],
+    [
+     0.64,
+     0.845
+    ],
+    [
+     0.685,
+     0.885
+    ],
+    [
+     0.72,
+     0.885
+    ],
+    [
+     0.74,
+     0.855
+    ],
+    [
+     0.775,
+     0.885
+    ],
+    [
+     0.805,
+     0.885
+    ],
+    [
+     0.89,
+     0.885
+    ],
+    [
+     0.895,
+     0.935
+    ],
+    [
+     0.96,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.21,
+   "far_y": 0.845,
+   "person_h_far": 0.055,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.815,
+     "foot_y": 0.872,
+     "x": 0.537
+    },
+    {
+     "head_top_y": 0.822,
+     "foot_y": 0.871,
+     "x": 0.547
+    },
+    {
+     "head_top_y": 0.816,
+     "foot_y": 0.877,
+     "x": 0.576
+    },
+    {
+     "head_top_y": 0.812,
+     "foot_y": 0.876,
+     "x": 0.594
+    },
+    {
+     "head_top_y": 0.814,
+     "foot_y": 0.875,
+     "x": 0.602
+    },
+    {
+     "head_top_y": 0.805,
+     "foot_y": 0.909,
+     "x": 0.653
+    },
+    {
+     "head_top_y": 0.799,
+     "foot_y": 0.91,
+     "x": 0.673
+    },
+    {
+     "head_top_y": 0.814,
+     "foot_y": 0.867,
+     "x": 0.755
+    },
+    {
+     "head_top_y": 0.797,
+     "foot_y": 0.953,
+     "x": 0.857
+    }
+   ],
+   "horizon_people": 0.815,
+   "person_k": 1.019,
+   "cam_yaw_deg": 345,
+   "cam_conf": "high",
+   "cam_reason": "The painting depicts the exterior south-facing facade of Peking University South Gate with the plaque facing the viewer, looking NNW into the campus along the main north-bound axis (348 deg toward Centennial Hall) with the right side of the gate slightly closer in perspective."
+  },
+  "depth": true,
+  "prev": "邱德拔体育馆",
+  "next": "勺园",
+  "links": [
+   {
+    "id": "百周年纪念讲堂",
+    "dist": 378,
+    "dx": -0.201,
+    "dz": -0.98
+   },
+   {
+    "id": "邱德拔体育馆",
+    "dist": 376,
+    "dx": 0.792,
+    "dz": -0.61
+   }
+  ]
+ },
+ {
+  "id": "勺园",
+  "name": "国际关系学院（勺园区）",
+  "en": "School of International Studies",
+  "desc": "位于昔日明代勺园遗址上的北京大学国际关系学院大楼，深灰花岗岩与平屋檐现代庄重立面毗邻绿林。",
+  "pos": [
+   -288.0,
+   135.6
+  ],
+  "meta": {
+   "horizon_y": 0.795,
+   "walk_polygon": [
+    [
+     0.2,
+     1.0
+    ],
+    [
+     0.16,
+     0.95
+    ],
+    [
+     0.09,
+     0.91
+    ],
+    [
+     0.08,
+     0.87
+    ],
+    [
+     0.16,
+     0.86
+    ],
+    [
+     0.27,
+     0.885
+    ],
+    [
+     0.36,
+     0.905
+    ],
+    [
+     0.5,
+     0.89
+    ],
+    [
+     0.62,
+     0.865
+    ],
+    [
+     0.72,
+     0.835
+    ],
+    [
+     0.78,
+     0.825
+    ],
+    [
+     0.835,
+     0.825
+    ],
+    [
+     0.84,
+     0.85
+    ],
+    [
+     0.81,
+     0.925
+    ],
+    [
+     0.76,
+     0.965
+    ],
+    [
+     0.75,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.215,
+   "far_y": 0.825,
+   "person_h_far": 0.035,
+   "spawn": [
+    0.5,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.794,
+     "foot_y": 0.891,
+     "x": 0.15
+    },
+    {
+     "head_top_y": 0.795,
+     "foot_y": 0.898,
+     "x": 0.172
+    },
+    {
+     "head_top_y": 0.793,
+     "foot_y": 0.941,
+     "x": 0.246
+    },
+    {
+     "head_top_y": 0.794,
+     "foot_y": 0.946,
+     "x": 0.272
+    },
+    {
+     "head_top_y": 0.794,
+     "foot_y": 0.888,
+     "x": 0.522
+    },
+    {
+     "head_top_y": 0.797,
+     "foot_y": 0.889,
+     "x": 0.537
+    },
+    {
+     "head_top_y": 0.795,
+     "foot_y": 0.84,
+     "x": 0.736
+    },
+    {
+     "head_top_y": 0.792,
+     "foot_y": 0.841,
+     "x": 0.747
+    },
+    {
+     "head_top_y": 0.795,
+     "foot_y": 0.922,
+     "x": 0.774
+    },
+    {
+     "head_top_y": 0.792,
+     "foot_y": 0.925,
+     "x": 0.797
+    },
+    {
+     "head_top_y": 0.799,
+     "foot_y": 0.835,
+     "x": 0.816
+    },
+    {
+     "head_top_y": 0.802,
+     "foot_y": 0.833,
+     "x": 0.824
+    }
+   ],
+   "horizon_people": 0.795,
+   "person_k": 1.003,
+   "cam_yaw_deg": 40,
+   "cam_conf": "medium",
+   "cam_reason": "The School of International Studies (国关学院) building is on the left while the road on the right heads ENE/E toward 静园草坪 (81°), and Boya Pagoda rises above the trees in the NE (~54°) to the right of center. Morning sunlight from the SE illuminates the south-facing right facade, keeps the west-facing left facade in shadow, and casts tree shadows across the road to the NW."
+  },
+  "depth": true,
+  "prev": "南门",
+  "next": "俄文楼",
+  "links": [
+   {
+    "id": "西校门",
+    "dist": 290,
+    "dx": -0.638,
+    "dz": -0.77
+   },
+   {
+    "id": "办公楼",
+    "dist": 317,
+    "dx": -0.056,
+    "dz": -0.998
+   },
+   {
+    "id": "静园草坪",
+    "dist": 116,
+    "dx": 0.989,
+    "dz": -0.15
+   }
+  ]
+ },
+ {
+  "id": "俄文楼",
+  "name": "俄文楼",
+  "en": "Ewen Building",
+  "desc": "始建于燕京大学时期的灰砖古典小楼，朱红木门与绿树花窗掩映在静园以北。",
+  "pos": [
+   -119.3,
+   6.5
+  ],
+  "meta": {
+   "horizon_y": 0.805,
+   "walk_polygon": [
+    [
+     0.0,
+     0.88
+    ],
+    [
+     0.07,
+     0.86
+    ],
+    [
+     0.15,
+     0.855
+    ],
+    [
+     0.155,
+     0.892
+    ],
+    [
+     0.275,
+     0.892
+    ],
+    [
+     0.28,
+     0.855
+    ],
+    [
+     0.41,
+     0.85
+    ],
+    [
+     0.59,
+     0.855
+    ],
+    [
+     0.66,
+     0.855
+    ],
+    [
+     0.84,
+     0.88
+    ],
+    [
+     0.9,
+     0.895
+    ],
+    [
+     1.0,
+     0.905
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.187,
+   "far_y": 0.85,
+   "person_h_far": 0.044,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.803,
+     "foot_y": 0.888,
+     "x": 0.085
+    },
+    {
+     "head_top_y": 0.806,
+     "foot_y": 0.889,
+     "x": 0.102
+    },
+    {
+     "head_top_y": 0.812,
+     "foot_y": 0.862,
+     "x": 0.141
+    },
+    {
+     "head_top_y": 0.81,
+     "foot_y": 0.864,
+     "x": 0.151
+    },
+    {
+     "head_top_y": 0.809,
+     "foot_y": 0.863,
+     "x": 0.264
+    },
+    {
+     "head_top_y": 0.807,
+     "foot_y": 0.867,
+     "x": 0.273
+    },
+    {
+     "head_top_y": 0.809,
+     "foot_y": 0.863,
+     "x": 0.329
+    },
+    {
+     "head_top_y": 0.808,
+     "foot_y": 0.862,
+     "x": 0.427
+    },
+    {
+     "head_top_y": 0.807,
+     "foot_y": 0.863,
+     "x": 0.44
+    },
+    {
+     "head_top_y": 0.811,
+     "foot_y": 0.873,
+     "x": 0.562
+    },
+    {
+     "head_top_y": 0.813,
+     "foot_y": 0.875,
+     "x": 0.58
+    },
+    {
+     "head_top_y": 0.805,
+     "foot_y": 0.878,
+     "x": 0.711
+    },
+    {
+     "head_top_y": 0.804,
+     "foot_y": 0.881,
+     "x": 0.722
+    },
+    {
+     "head_top_y": 0.802,
+     "foot_y": 0.923,
+     "x": 0.785
+    },
+    {
+     "head_top_y": 0.8,
+     "foot_y": 0.924,
+     "x": 0.803
+    }
+   ],
+   "horizon_people": 0.805,
+   "person_k": 0.966,
+   "cam_yaw_deg": 74,
+   "cam_conf": "medium",
+   "cam_reason": "Looking ENE from the plaza west-southwest of Ewenlou near the Li Dazhao statue: the building's west-facing facade sits on the right (closer on the south/right side and receding north/left), while Boya Pagoda rises to the ENE just behind the left eaves of the roof."
+  },
+  "depth": true,
+  "prev": "勺园",
+  "next": "人文学苑",
+  "links": [
+   {
+    "id": "静园草坪",
+    "dist": 124,
+    "dx": -0.435,
+    "dz": 0.9
+   },
+   {
+    "id": "蔡元培像",
+    "dist": 210,
+    "dx": -0.434,
+    "dz": -0.901
+   },
+   {
+    "id": "北京大学图书馆",
+    "dist": 168,
+    "dx": 0.673,
+    "dz": 0.74
+   }
+  ]
+ },
+ {
+  "id": "人文学苑",
+  "name": "李兆基人文学苑",
+  "en": "Lee Shau Kee Humanities",
+  "desc": "未名湖东北的传统庭院风格现代人文学苑建筑群，青砖木檐与流水小桥相融。",
+  "pos": [
+   124.0,
+   -415.0
+  ],
+  "meta": {
+   "horizon_y": 0.768,
+   "walk_polygon": [
+    [
+     0.35,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.94
+    ],
+    [
+     0.63,
+     0.945
+    ],
+    [
+     0.55,
+     0.915
+    ],
+    [
+     0.62,
+     0.885
+    ],
+    [
+     0.62,
+     0.835
+    ],
+    [
+     0.35,
+     0.83
+    ],
+    [
+     0.12,
+     0.835
+    ],
+    [
+     0.0,
+     0.865
+    ],
+    [
+     0.0,
+     0.89
+    ],
+    [
+     0.12,
+     0.855
+    ],
+    [
+     0.34,
+     0.85
+    ],
+    [
+     0.41,
+     0.885
+    ],
+    [
+     0.325,
+     0.9
+    ]
+   ],
+   "person_h_bottom": 0.24,
+   "far_y": 0.825,
+   "person_h_far": 0.065,
+   "spawn": [
+    0.47,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.774,
+     "foot_y": 0.844,
+     "x": 0.12
+    },
+    {
+     "head_top_y": 0.768,
+     "foot_y": 0.844,
+     "x": 0.129
+    },
+    {
+     "head_top_y": 0.768,
+     "foot_y": 0.842,
+     "x": 0.304
+    },
+    {
+     "head_top_y": 0.764,
+     "foot_y": 0.824,
+     "x": 0.916
+    },
+    {
+     "head_top_y": 0.761,
+     "foot_y": 0.824,
+     "x": 0.923
+    }
+   ],
+   "horizon_people": 0.768,
+   "person_k": 1.0,
+   "cam_yaw_deg": 203,
+   "cam_conf": "medium",
+   "cam_reason": "Boya Pagoda (博雅塔), located at 183° (South) from the scene, is visible above the trees roughly 20° to the left of the center of the frame, indicating the camera is facing south-southwest at approximately 203°."
+  },
+  "depth": true,
+  "prev": "俄文楼",
+  "next": "朗润园",
+  "links": [
+   {
+    "id": "花神庙",
+    "dist": 255,
+    "dx": -0.566,
+    "dz": 0.825
+   },
+   {
+    "id": "朗润园",
+    "dist": 196,
+    "dx": -0.122,
+    "dz": -0.993
+   },
+   {
+    "id": "博雅塔",
+    "dist": 250,
+    "dx": -0.056,
+    "dz": 0.998
+   }
+  ]
+ },
+ {
+  "id": "朗润园",
+  "name": "朗润园",
+  "en": "Langrun Garden",
+  "desc": "燕园北区清雅荷塘古园，古树石桥间静立传统学舍院落。",
+  "pos": [
+   100.0,
+   -610.0
+  ],
+  "meta": {
+   "horizon_y": 0.55,
+   "walk_polygon": [
+    [
+     0.0,
+     0.915
+    ],
+    [
+     0.15,
+     0.915
+    ],
+    [
+     0.3,
+     0.912
+    ],
+    [
+     0.37,
+     0.916
+    ],
+    [
+     0.46,
+     0.912
+    ],
+    [
+     0.6,
+     0.912
+    ],
+    [
+     0.72,
+     0.912
+    ],
+    [
+     0.79,
+     0.918
+    ],
+    [
+     0.87,
+     0.912
+    ],
+    [
+     1.0,
+     0.91
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.5,
+   "far_y": 0.91,
+   "person_h_far": 0.41,
+   "spawn": [
+    0.5,
+    0.96
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.547,
+     "foot_y": 0.579,
+     "x": 0.427
+    },
+    {
+     "head_top_y": 0.546,
+     "foot_y": 0.575,
+     "x": 0.526
+    },
+    {
+     "head_top_y": 0.551,
+     "foot_y": 0.568,
+     "x": 0.687
+    },
+    {
+     "head_top_y": 0.554,
+     "foot_y": 0.572,
+     "x": 0.776
+    }
+   ],
+   "horizon_people": 0.55,
+   "person_k": 1.103,
+   "cam_yaw_deg": 10,
+   "cam_conf": "medium",
+   "cam_reason": "Looking roughly north across the Langrun Garden pond toward the stone arch bridge; the residential apartment buildings peeking through the willows on the right match Langrunyuan Buildings 9 and 10 to the east and northeast (46-47m), while the traditional Chinese hall on the left corresponds to the courtyard complex on the west and northwest side."
+  },
+  "depth": true,
+  "prev": "人文学苑",
+  "next": "西校门",
+  "links": [
+   {
+    "id": "人文学苑",
+    "dist": 196,
+    "dx": 0.122,
+    "dz": 0.993
+   }
+  ]
+ }
+]

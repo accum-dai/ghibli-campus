@@ -1,0 +1,107 @@
+{
+ "horizon_y": 0.72,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.915
+  ],
+  [
+   0.29,
+   0.885
+  ],
+  [
+   0.29,
+   0.87
+  ],
+  [
+   0.18,
+   0.805
+  ],
+  [
+   0.225,
+   0.778
+  ],
+  [
+   0.31,
+   0.815
+  ],
+  [
+   0.835,
+   0.762
+  ],
+  [
+   0.84,
+   0.755
+  ],
+  [
+   0.92,
+   0.768
+  ],
+  [
+   1.0,
+   0.775
+  ],
+  [
+   1.0,
+   0.845
+  ],
+  [
+   0.57,
+   0.855
+  ],
+  [
+   0.545,
+   0.915
+  ],
+  [
+   0.76,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.28,
+ "far_y": 0.755,
+ "person_h_far": 0.035,
+ "spawn": [
+  0.45,
+  0.9
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.736,
+   "foot_y": 0.806,
+   "x": 0.676
+  },
+  {
+   "head_top_y": 0.736,
+   "foot_y": 0.81,
+   "x": 0.689
+  },
+  {
+   "head_top_y": 0.726,
+   "foot_y": 0.764,
+   "x": 0.834
+  },
+  {
+   "head_top_y": 0.727,
+   "foot_y": 0.764,
+   "x": 0.84
+  },
+  {
+   "head_top_y": 0.732,
+   "foot_y": 0.793,
+   "x": 0.869
+  }
+ ],
+ "horizon_people": 0.72,
+ "person_k": 0.836,
+ "cam_yaw_deg": 25,
+ "cam_conf": "high",
+ "cam_reason": "The painting shows the south-facing arched main entrance of 大礼堂 from its front-left (SSW) plaza, facing north-northeast (~25°). The left side of the facade is closer while the right side recedes toward the NE/E where a neighboring building appears behind trees, and pine trees from 黑松林 frame the southern foreground."
+}

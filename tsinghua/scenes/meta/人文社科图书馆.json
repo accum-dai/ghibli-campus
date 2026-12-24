@@ -1,0 +1,108 @@
+{
+ "horizon_y": 0.785,
+ "walk_polygon": [
+  [
+   0.16,
+   1.0
+  ],
+  [
+   0.48,
+   0.93
+  ],
+  [
+   0.46,
+   0.905
+  ],
+  [
+   0.13,
+   0.87
+  ],
+  [
+   0.03,
+   0.84
+  ],
+  [
+   0.03,
+   0.815
+  ],
+  [
+   0.25,
+   0.82
+  ],
+  [
+   0.36,
+   0.82
+  ],
+  [
+   0.56,
+   0.82
+  ],
+  [
+   0.78,
+   0.825
+  ],
+  [
+   0.83,
+   0.845
+  ],
+  [
+   0.7,
+   0.865
+  ],
+  [
+   0.73,
+   0.92
+  ],
+  [
+   0.67,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.25,
+ "far_y": 0.815,
+ "person_h_far": 0.04,
+ "spawn": [
+  0.55,
+  0.95
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.788,
+   "foot_y": 0.82,
+   "x": 0.068
+  },
+  {
+   "head_top_y": 0.778,
+   "foot_y": 0.831,
+   "x": 0.178
+  },
+  {
+   "head_top_y": 0.782,
+   "foot_y": 0.824,
+   "x": 0.348
+  },
+  {
+   "head_top_y": 0.78,
+   "foot_y": 0.822,
+   "x": 0.505
+  },
+  {
+   "head_top_y": 0.778,
+   "foot_y": 0.822,
+   "x": 0.512
+  },
+  {
+   "head_top_y": 0.784,
+   "foot_y": 0.832,
+   "x": 0.799
+  }
+ ],
+ "horizon_people": 0.785,
+ "person_k": 1.106,
+ "cam_yaw_deg": 335,
+ "cam_conf": "medium",
+ "cam_reason": "The painting depicts Tsinghua Humanities and Social Sciences Library (凯风楼) from the brick-paved plaza on its south-southeast side (near 0304广场, 39m SE), looking north-northwest so that the cylindrical rotunda sits on the right and the rectangular wing on the left with its south-facing wall nearly face-on and east-facing wall foreshortened."
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>萃英兰大 · 兰州大学</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<div id="app"></div>
+<canvas id="fx"></canvas>
+<div id="fade"></div>
+
+<div id="title">
+  <div class="bg"></div>
+  <div class="inner">
+    <div class="sub">兰州 · 天水南路 222 号</div>
+    <h1>萃英兰大</h1>
+    <div class="en">A Breezy Walk Through LZU · Chengguan Campus</div>
+    <p class="hint hint-desk">W A S D 或方向键（↑ ↓ ← →）行走 · 走进发光的传送门（按 E）去往地图上相邻的地方 · M 地图</p>
+    <p class="hint hint-touch">左下角摇杆行走 · 单指左右滑看全景 · 点击路牌或地图前往相邻地点</p>
+    <button id="start">推开校门 →</button>
+    <div class="loading" id="loading">正在铺开画卷…</div>
+  </div>
+</div>
+
+<div id="sceneTitle"><div class="t"></div><div class="e"></div></div>
+<button id="goBtn" class="hidden">前往 <b></b>　<kbd>E</kbd></button>
+
+<div id="card" class="hidden">
+  <div class="cn"></div>
+  <div class="en"></div>
+  <p></p>
+</div>
+
+<div id="topbar" class="hidden">
+  <a id="homeBtn" href="../" title="返回高校总览">总览</a>
+  <button id="musicBtn" title="音乐">♪</button>
+  <button id="mapBtn" title="地图 (M)">地图</button>
+  <button id="infoBtn" title="介绍 (I)">介绍</button>
+</div>
+<script>if (location.pathname === '/' || location.pathname.includes('tongji_tutorial')) document.getElementById('homeBtn').style.display = 'none';</script>
+<div id="where" class="hidden"></div>
+<canvas id="mini" width="200" height="200" class="hidden" title="小地图：虚线连着相邻传送点（点击展开大地图）"></canvas>
+
+<div id="map" class="hidden">
+  <div class="mapWrap"><img id="mapImg" alt=""><svg id="mapLinks" viewBox="0 0 2000 2000" preserveAspectRatio="none"></svg><div id="mapPins"></div></div>
+  <div class="mapHead"><span>兰州大学 · 城关校区</span><em id="mapCount"></em><button id="mapClose">✕</button></div>
+  <div class="mapTip">点击地图上的地点即可前往（走过的地方会被点亮）</div>
+</div>
+
+<div id="joy"><div id="knob"></div></div>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>

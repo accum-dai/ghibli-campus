@@ -1,0 +1,109 @@
+{
+ "horizon_y": 0.51,
+ "walk_polygon": [
+  [
+   0.265,
+   0.565
+  ],
+  [
+   0.285,
+   0.565
+  ],
+  [
+   0.29,
+   0.595
+  ],
+  [
+   0.43,
+   0.595
+  ],
+  [
+   0.51,
+   0.61
+  ],
+  [
+   0.59,
+   0.61
+  ],
+  [
+   0.63,
+   0.6
+  ],
+  [
+   0.8,
+   0.6
+  ],
+  [
+   0.84,
+   0.615
+  ],
+  [
+   0.995,
+   0.62
+  ],
+  [
+   0.995,
+   0.655
+  ],
+  [
+   0.84,
+   0.65
+  ],
+  [
+   0.78,
+   0.66
+  ],
+  [
+   0.64,
+   0.66
+  ],
+  [
+   0.59,
+   0.645
+  ],
+  [
+   0.5,
+   0.635
+  ],
+  [
+   0.42,
+   0.62
+  ],
+  [
+   0.285,
+   0.615
+  ]
+ ],
+ "person_h_bottom": 0.44,
+ "far_y": 0.565,
+ "person_h_far": 0.04,
+ "spawn": [
+  0.71,
+  0.635
+ ],
+ "sakura": false,
+ "water": true,
+ "willow": true,
+ "people": [
+  {
+   "head_top_y": 0.533,
+   "foot_y": 0.599,
+   "x": 0.392
+  },
+  {
+   "head_top_y": 0.539,
+   "foot_y": 0.6,
+   "x": 0.402
+  },
+  {
+   "head_top_y": 0.542,
+   "foot_y": 0.621,
+   "x": 0.542
+  }
+ ],
+ "horizon_people": 0.51,
+ "person_k": 0.712,
+ "cam_yaw_deg": 10,
+ "cam_conf": "medium",
+ "cam_reason": "The camera looks across the pond, zigzag bridge, and hexagonal pavilion into dense trees and rockery with no nearby campus buildings visible. Since buildings surround the E, SE, S, SW, W, and NW within 80-110m while North has no close structures, the view faces roughly North-Northeast (putting the rocky western shore near Zhenliu on the left and the pond/pavilion extending toward the NE)."
+}

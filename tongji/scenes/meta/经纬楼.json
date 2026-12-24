@@ -1,0 +1,106 @@
+{
+ "horizon_y": 0.73,
+ "walk_polygon": [
+  [
+   0.0,
+   0.94
+  ],
+  [
+   0.15,
+   0.855
+  ],
+  [
+   0.23,
+   0.838
+  ],
+  [
+   0.31,
+   0.805
+  ],
+  [
+   0.34,
+   0.795
+  ],
+  [
+   0.41,
+   0.785
+  ],
+  [
+   0.45,
+   0.765
+  ],
+  [
+   0.5,
+   0.765
+  ],
+  [
+   0.52,
+   0.81
+  ],
+  [
+   0.535,
+   0.838
+  ],
+  [
+   0.538,
+   0.885
+  ],
+  [
+   0.728,
+   0.978
+  ],
+  [
+   0.97,
+   0.978
+  ],
+  [
+   1.0,
+   0.96
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.28,
+ "far_y": 0.765,
+ "person_h_far": 0.03,
+ "spawn": [
+  0.42,
+  0.92
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.728,
+   "foot_y": 0.785,
+   "x": 0.409
+  },
+  {
+   "head_top_y": 0.725,
+   "foot_y": 0.785,
+   "x": 0.418
+  },
+  {
+   "head_top_y": 0.726,
+   "foot_y": 0.766,
+   "x": 0.476
+  },
+  {
+   "head_top_y": 0.727,
+   "foot_y": 0.767,
+   "x": 0.484
+  }
+ ],
+ "horizon_people": 0.73,
+ "person_k": 1.086,
+ "cam_yaw_deg": 10,
+ "cam_conf": "high",
+ "cam_reason": "The camera is positioned south of the skybridge facing roughly North (slightly NNE). On the right is Jingwei Building (经纬楼) with the Student Activity Center (大学生活动中心) stone in front of it, on the left is the west wing towards 大学生活动中心 (290° WNW), and straight ahead through the passage under the glass skybridge lies the Sunken Plaza (同济下沉式广场, 25m NNW at 345°)."
+}

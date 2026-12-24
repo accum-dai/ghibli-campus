@@ -1,0 +1,123 @@
+{
+ "horizon_y": 0.77,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.875
+  ],
+  [
+   0.12,
+   0.865
+  ],
+  [
+   0.21,
+   0.865
+  ],
+  [
+   0.23,
+   0.855
+  ],
+  [
+   0.435,
+   0.855
+  ],
+  [
+   0.435,
+   0.822
+  ],
+  [
+   0.57,
+   0.822
+  ],
+  [
+   0.57,
+   0.855
+  ],
+  [
+   0.79,
+   0.855
+  ],
+  [
+   0.82,
+   0.87
+  ],
+  [
+   0.92,
+   0.875
+  ],
+  [
+   1.0,
+   0.88
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.17,
+ "far_y": 0.822,
+ "person_h_far": 0.055,
+ "spawn": [
+  0.5,
+  0.93
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.77,
+   "foot_y": 0.823,
+   "x": 0.371
+  },
+  {
+   "head_top_y": 0.766,
+   "foot_y": 0.824,
+   "x": 0.382
+  },
+  {
+   "head_top_y": 0.768,
+   "foot_y": 0.826,
+   "x": 0.553
+  },
+  {
+   "head_top_y": 0.766,
+   "foot_y": 0.826,
+   "x": 0.562
+  },
+  {
+   "head_top_y": 0.767,
+   "foot_y": 0.822,
+   "x": 0.641
+  },
+  {
+   "head_top_y": 0.767,
+   "foot_y": 0.822,
+   "x": 0.65
+  },
+  {
+   "head_top_y": 0.772,
+   "foot_y": 0.831,
+   "x": 0.722
+  },
+  {
+   "head_top_y": 0.822,
+   "foot_y": 0.946,
+   "x": 0.924
+  },
+  {
+   "head_top_y": 0.811,
+   "foot_y": 0.942,
+   "x": 0.938
+  }
+ ],
+ "horizon_people": 0.77,
+ "person_k": 1.036,
+ "cam_yaw_deg": 338,
+ "cam_conf": "medium",
+ "cam_reason": "The view faces roughly north-northwest straight into the south-facing colonnade gate of the School of Physics, with Boya Pagoda (321 degrees NW) visible slightly left of center."
+}

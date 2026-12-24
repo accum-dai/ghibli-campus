@@ -1,0 +1,90 @@
+{
+ "horizon_y": 0.735,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.795
+  ],
+  [
+   0.135,
+   0.795
+  ],
+  [
+   0.135,
+   0.815
+  ],
+  [
+   0.37,
+   0.884
+  ],
+  [
+   0.6,
+   0.88
+  ],
+  [
+   0.785,
+   0.832
+  ],
+  [
+   0.84,
+   0.822
+  ],
+  [
+   0.88,
+   0.815
+  ],
+  [
+   0.945,
+   0.815
+  ],
+  [
+   0.935,
+   0.9
+  ],
+  [
+   0.97,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.24,
+ "far_y": 0.795,
+ "person_h_far": 0.04,
+ "spawn": [
+  0.5,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.756,
+   "foot_y": 0.788,
+   "x": 0.055
+  },
+  {
+   "head_top_y": 0.755,
+   "foot_y": 0.788,
+   "x": 0.062
+  },
+  {
+   "head_top_y": 0.753,
+   "foot_y": 0.824,
+   "x": 0.1
+  },
+  {
+   "head_top_y": 0.757,
+   "foot_y": 0.826,
+   "x": 0.128
+  }
+ ],
+ "horizon_people": 0.735,
+ "person_k": 0.69,
+ "cam_yaw_deg": 42,
+ "cam_conf": "high",
+ "cam_reason": "The camera stands near the southwest corner of 一二九体育馆 looking northeast (~42°). The building's west wall recedes toward the north on the left, with northern campus buildings (such as the high-rise/complex in the N/NNE direction) in the left background, while the south facade recedes toward the east on the right, revealing the red running track of 一二九足球场/129运动场 (located east/southeast of the gymnasium) along the far right edge."
+}

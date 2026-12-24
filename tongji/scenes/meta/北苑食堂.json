@@ -1,0 +1,123 @@
+{
+ "horizon_y": 0.815,
+ "walk_polygon": [
+  [
+   0.0,
+   0.91
+  ],
+  [
+   0.14,
+   0.88
+  ],
+  [
+   0.25,
+   0.89
+  ],
+  [
+   0.43,
+   0.88
+  ],
+  [
+   0.54,
+   0.9
+  ],
+  [
+   0.57,
+   0.94
+  ],
+  [
+   0.67,
+   0.94
+  ],
+  [
+   0.74,
+   0.91
+  ],
+  [
+   0.81,
+   0.95
+  ],
+  [
+   0.9,
+   0.94
+  ],
+  [
+   0.92,
+   0.89
+  ],
+  [
+   0.96,
+   0.89
+  ],
+  [
+   1.0,
+   0.95
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.37,
+   1.0
+  ],
+  [
+   0.33,
+   0.94
+  ],
+  [
+   0.17,
+   0.95
+  ],
+  [
+   0.08,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.185,
+ "far_y": 0.88,
+ "person_h_far": 0.065,
+ "spawn": [
+  0.48,
+  0.95
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.824,
+   "foot_y": 0.872,
+   "x": 0.159
+  },
+  {
+   "head_top_y": 0.825,
+   "foot_y": 0.875,
+   "x": 0.166
+  },
+  {
+   "head_top_y": 0.815,
+   "foot_y": 0.925,
+   "x": 0.731
+  },
+  {
+   "head_top_y": 0.812,
+   "foot_y": 0.893,
+   "x": 0.916
+  },
+  {
+   "head_top_y": 0.806,
+   "foot_y": 0.891,
+   "x": 0.933
+  }
+ ],
+ "horizon_people": 0.815,
+ "person_k": 1.0,
+ "cam_yaw_deg": 310,
+ "cam_conf": "medium",
+ "cam_reason": "The camera looks northwest (around 310 deg) at the southeast corner of Beiyuan Canteen (北苑饮食广场). The longer south facade recedes to the left toward the plaza and adjacent 2-story New Beiyuan Canteen (新北苑食堂, 60m S) on the far left, while the east-facing glass staircase facade and vertical sign face the lawn and trees on the right toward Guokang Road (61m E), with a high-rise tower across Zhongshan North 2nd Road (62m N) visible in the upper-right background and morning sunlight coming from the east."
+}

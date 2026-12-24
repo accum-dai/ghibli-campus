@@ -1,0 +1,131 @@
+{
+ "horizon_y": 0.58,
+ "walk_polygon": [
+  [
+   0.3,
+   1.0
+  ],
+  [
+   0.29,
+   0.94
+  ],
+  [
+   0.25,
+   0.87
+  ],
+  [
+   0.2,
+   0.85
+  ],
+  [
+   0.16,
+   0.84
+  ],
+  [
+   0.13,
+   0.78
+  ],
+  [
+   0.06,
+   0.75
+  ],
+  [
+   0.0,
+   0.75
+  ],
+  [
+   0.0,
+   0.72
+  ],
+  [
+   0.1,
+   0.73
+  ],
+  [
+   0.17,
+   0.78
+  ],
+  [
+   0.23,
+   0.82
+  ],
+  [
+   0.42,
+   0.78
+  ],
+  [
+   0.47,
+   0.79
+  ],
+  [
+   0.49,
+   0.82
+  ],
+  [
+   0.55,
+   0.83
+  ],
+  [
+   0.65,
+   0.85
+  ],
+  [
+   0.68,
+   0.92
+  ],
+  [
+   0.79,
+   0.96
+  ],
+  [
+   0.81,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.05,
+ "far_y": 0.72,
+ "person_h_far": 0.018,
+ "spawn": [
+  0.48,
+  0.93
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.808,
+   "foot_y": 0.838,
+   "x": 0.163
+  },
+  {
+   "head_top_y": 0.821,
+   "foot_y": 0.855,
+   "x": 0.312
+  },
+  {
+   "head_top_y": 0.88,
+   "foot_y": 0.929,
+   "x": 0.386
+  },
+  {
+   "head_top_y": 0.884,
+   "foot_y": 0.931,
+   "x": 0.398
+  },
+  {
+   "head_top_y": 0.903,
+   "foot_y": 0.955,
+   "x": 0.613
+  },
+  {
+   "head_top_y": 0.909,
+   "foot_y": 0.959,
+   "x": 0.623
+  }
+ ],
+ "horizon_people": 0.58,
+ "cam_yaw_deg": 345,
+ "cam_conf": "high",
+ "cam_reason": "Looking NNW from the Science Buildings (理科楼群) plaza: Boya Pagoda and traditional roofs near Weiming Lake/Wenshi Building appear in the NW background on the left (~320-330 deg), while the Physics Building/Science complex with its mansard roofs and observatory dome sits just east of due north (~358 deg) on the right, lit from the W/SW."
+}

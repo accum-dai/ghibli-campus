@@ -1,0 +1,90 @@
+{
+ "horizon_y": 0.55,
+ "walk_polygon": [
+  [
+   0.0,
+   0.915
+  ],
+  [
+   0.15,
+   0.915
+  ],
+  [
+   0.3,
+   0.912
+  ],
+  [
+   0.37,
+   0.916
+  ],
+  [
+   0.46,
+   0.912
+  ],
+  [
+   0.6,
+   0.912
+  ],
+  [
+   0.72,
+   0.912
+  ],
+  [
+   0.79,
+   0.918
+  ],
+  [
+   0.87,
+   0.912
+  ],
+  [
+   1.0,
+   0.91
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.5,
+ "far_y": 0.91,
+ "person_h_far": 0.41,
+ "spawn": [
+  0.5,
+  0.96
+ ],
+ "sakura": false,
+ "water": true,
+ "willow": true,
+ "people": [
+  {
+   "head_top_y": 0.547,
+   "foot_y": 0.579,
+   "x": 0.427
+  },
+  {
+   "head_top_y": 0.546,
+   "foot_y": 0.575,
+   "x": 0.526
+  },
+  {
+   "head_top_y": 0.551,
+   "foot_y": 0.568,
+   "x": 0.687
+  },
+  {
+   "head_top_y": 0.554,
+   "foot_y": 0.572,
+   "x": 0.776
+  }
+ ],
+ "horizon_people": 0.55,
+ "person_k": 1.103,
+ "cam_yaw_deg": 10,
+ "cam_conf": "medium",
+ "cam_reason": "Looking roughly north across the Langrun Garden pond toward the stone arch bridge; the residential apartment buildings peeking through the willows on the right match Langrunyuan Buildings 9 and 10 to the east and northeast (46-47m), while the traditional Chinese hall on the left corresponds to the courtyard complex on the west and northwest side."
+}

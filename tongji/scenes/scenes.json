@@ -1,0 +1,6281 @@
+[
+ {
+  "id": "正门",
+  "name": "正门",
+  "en": "Main Gate · 四平路 1239 号",
+  "desc": "同济大学四平路校区的正门，面朝四平路。校名题字出自书法家舒同。走进校门，梧桐夹道的中轴大道笔直通向毛主席像与图书馆。",
+  "pos": [
+   415.0,
+   10.7
+  ],
+  "meta": {
+   "horizon_y": 0.76,
+   "walk_polygon": [
+    [
+     0.11,
+     1.0
+    ],
+    [
+     0.18,
+     0.94
+    ],
+    [
+     0.0,
+     0.89
+    ],
+    [
+     0.0,
+     0.845
+    ],
+    [
+     0.28,
+     0.845
+    ],
+    [
+     0.39,
+     0.835
+    ],
+    [
+     0.46,
+     0.785
+    ],
+    [
+     0.55,
+     0.785
+    ],
+    [
+     0.61,
+     0.835
+    ],
+    [
+     0.72,
+     0.845
+    ],
+    [
+     1.0,
+     0.845
+    ],
+    [
+     1.0,
+     0.89
+    ],
+    [
+     0.83,
+     0.94
+    ],
+    [
+     0.9,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.22,
+   "far_y": 0.785,
+   "person_h_far": 0.02,
+   "spawn": [
+    0.5,
+    0.92
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.752,
+     "foot_y": 0.858,
+     "x": 0.422
+    },
+    {
+     "head_top_y": 0.759,
+     "foot_y": 0.83,
+     "x": 0.443
+    },
+    {
+     "head_top_y": 0.767,
+     "foot_y": 0.818,
+     "x": 0.468
+    },
+    {
+     "head_top_y": 0.763,
+     "foot_y": 0.811,
+     "x": 0.538
+    },
+    {
+     "head_top_y": 0.769,
+     "foot_y": 0.808,
+     "x": 0.547
+    },
+    {
+     "head_top_y": 0.762,
+     "foot_y": 0.831,
+     "x": 0.654
+    }
+   ],
+   "horizon_people": 0.76,
+   "person_k": 0.957,
+   "cam_yaw_deg": 305,
+   "cam_conf": "high",
+   "cam_reason": "The camera faces straight into the Tongji University main gate (正门) looking northwest along the central tree-lined avenue toward 门卫室 (20m NW), 东大道 (95m NW), and 毛泽东像 (142m NW), with 逸夫楼 (83m SW) on the left and 行政楼 (75m N, 358°) on the right."
+  },
+  "depth": true,
+  "prev": "设计创意学院",
+  "next": "国立柱",
+  "links": [
+   {
+    "id": "国立柱",
+    "dist": 152,
+    "dx": -0.987,
+    "dz": -0.164
+   },
+   {
+    "id": "行政楼",
+    "dist": 75,
+    "dx": -0.027,
+    "dz": -1.0
+   },
+   {
+    "id": "设计创意学院",
+    "dist": 102,
+    "dx": 0.399,
+    "dz": 0.917
+   },
+   {
+    "id": "经管学院",
+    "dist": 94,
+    "dx": 1.0,
+    "dz": 0.016
+   }
+  ]
+ },
+ {
+  "id": "国立柱",
+  "name": "国立柱",
+  "en": "The \"Guoli\" Pillars",
+  "desc": "主席像两侧草坪上各立着一根石柱，被称为\"国立柱\"，承载着\"国立同济大学\"时期的历史记忆。",
+  "pos": [
+   264.9,
+   -14.2
+  ],
+  "meta": {
+   "horizon_y": 0.788,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.855
+    ],
+    [
+     0.065,
+     0.86
+    ],
+    [
+     0.16,
+     0.845
+    ],
+    [
+     0.24,
+     0.825
+    ],
+    [
+     0.38,
+     0.82
+    ],
+    [
+     0.5,
+     0.82
+    ],
+    [
+     0.62,
+     0.822
+    ],
+    [
+     0.74,
+     0.828
+    ],
+    [
+     0.85,
+     0.833
+    ],
+    [
+     0.93,
+     0.84
+    ],
+    [
+     1.0,
+     0.845
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.21,
+   "far_y": 0.82,
+   "person_h_far": 0.042,
+   "spawn": [
+    0.5,
+    0.955
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.787,
+     "foot_y": 0.842,
+     "x": 0.278
+    },
+    {
+     "head_top_y": 0.783,
+     "foot_y": 0.829,
+     "x": 0.745
+    },
+    {
+     "head_top_y": 0.782,
+     "foot_y": 0.842,
+     "x": 0.913
+    }
+   ],
+   "horizon_people": 0.788,
+   "person_k": 1.111,
+   "cam_yaw_deg": 285,
+   "cam_conf": "high",
+   "cam_reason": "The 国立柱 stands in the center foreground, with the red-brick 教学南楼 (SW, 242°) extending across the left-to-center background and the tall glass-and-tan 图书馆 tower (NW, 315°) rising behind the trees to the right of center, placing the camera heading slightly north of due West (~285°)."
+  },
+  "depth": true,
+  "prev": "正门",
+  "next": "毛主席像",
+  "links": [
+   {
+    "id": "教学南楼",
+    "dist": 62,
+    "dx": -0.881,
+    "dz": 0.472
+   },
+   {
+    "id": "毛主席像",
+    "dist": 38,
+    "dx": 0.524,
+    "dz": -0.852
+   },
+   {
+    "id": "正门",
+    "dist": 152,
+    "dx": 0.987,
+    "dz": 0.164
+   }
+  ]
+ },
+ {
+  "id": "毛主席像",
+  "name": "毛主席像",
+  "en": "Chairman Mao Statue",
+  "desc": "1967 年落成的毛主席挥手像，由当年同济的师生亲手设计建造。塑像面朝校门，身后是图书馆，两侧草坪上立着\"国立柱\"。",
+  "pos": [
+   284.6,
+   -46.2
+  ],
+  "meta": {
+   "horizon_y": 0.815,
+   "walk_polygon": [
+    [
+     0,
+     0.91
+    ],
+    [
+     0.12,
+     0.89
+    ],
+    [
+     0.28,
+     0.87
+    ],
+    [
+     0.36,
+     0.87
+    ],
+    [
+     0.44,
+     0.895
+    ],
+    [
+     0.57,
+     0.895
+    ],
+    [
+     0.67,
+     0.9
+    ],
+    [
+     0.7,
+     0.86
+    ],
+    [
+     0.74,
+     0.835
+    ],
+    [
+     0.83,
+     0.835
+    ],
+    [
+     0.89,
+     0.88
+    ],
+    [
+     0.93,
+     0.93
+    ],
+    [
+     1,
+     0.95
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "person_h_bottom": 0.185,
+   "far_y": 0.835,
+   "person_h_far": 0.023,
+   "spawn": [
+    0.45,
+    0.96
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.805,
+     "foot_y": 0.895,
+     "x": 0.128
+    },
+    {
+     "head_top_y": 0.808,
+     "foot_y": 0.891,
+     "x": 0.203
+    },
+    {
+     "head_top_y": 0.81,
+     "foot_y": 0.881,
+     "x": 0.794
+    },
+    {
+     "head_top_y": 0.814,
+     "foot_y": 0.881,
+     "x": 0.813
+    }
+   ],
+   "horizon_people": 0.815,
+   "person_k": 1.084,
+   "cam_yaw_deg": 280,
+   "cam_conf": "high",
+   "cam_reason": "The camera faces the front of the Chairman Mao statue looking WNW (~280°): the statue faces ESE toward the gate, placing the reddish multi-story Library (295° NW) behind the statue and slightly to the right of center, while low buildings toward SW/W (教学南楼/南区) appear faintly behind the trees on the left."
+  },
+  "depth": true,
+  "prev": "国立柱",
+  "next": "教学南楼",
+  "links": [
+   {
+    "id": "图书馆",
+    "dist": 109,
+    "dx": -0.905,
+    "dz": -0.424
+   },
+   {
+    "id": "国立柱",
+    "dist": 38,
+    "dx": -0.524,
+    "dz": 0.852
+   },
+   {
+    "id": "教学北楼",
+    "dist": 101,
+    "dx": -0.172,
+    "dz": -0.985
+   },
+   {
+    "id": "行政楼",
+    "dist": 130,
+    "dx": 0.991,
+    "dz": -0.137
+   }
+  ]
+ },
+ {
+  "id": "教学南楼",
+  "name": "南楼",
+  "en": "South Teaching Building",
+  "desc": "1953—1955 年建成，清水红砖配白色线脚。原方案带有中国式大屋顶，后在\"反浪费\"运动中取消，改为平屋顶挑檐与镂空女儿墙，现为上海市优秀历史建筑。",
+  "pos": [
+   210.4,
+   15.0
+  ],
+  "meta": {
+   "horizon_y": 0.8,
+   "walk_polygon": [
+    [
+     0.17,
+     1.0
+    ],
+    [
+     0.16,
+     0.965
+    ],
+    [
+     0.06,
+     0.935
+    ],
+    [
+     0.08,
+     0.9
+    ],
+    [
+     0.34,
+     0.855
+    ],
+    [
+     0.39,
+     0.835
+    ],
+    [
+     0.44,
+     0.848
+    ],
+    [
+     0.57,
+     0.868
+    ],
+    [
+     0.64,
+     0.845
+    ],
+    [
+     0.73,
+     0.848
+    ],
+    [
+     0.73,
+     0.965
+    ],
+    [
+     0.85,
+     0.985
+    ],
+    [
+     0.86,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.22,
+   "far_y": 0.835,
+   "person_h_far": 0.045,
+   "spawn": [
+    0.5,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.794,
+     "foot_y": 0.838,
+     "x": 0.36
+    },
+    {
+     "head_top_y": 0.79,
+     "foot_y": 0.839,
+     "x": 0.37
+    }
+   ],
+   "horizon_people": 0.8,
+   "person_k": 1.207,
+   "cam_yaw_deg": 195,
+   "cam_conf": "medium",
+   "cam_reason": "[GT] South Teaching Building north-facing facade viewed from lawn -> camera faces South (195 deg)."
+  },
+  "depth": true,
+  "prev": "毛主席像",
+  "next": "教学北楼",
+  "links": [
+   {
+    "id": "学苑饮食广场",
+    "dist": 128,
+    "dx": -1.0,
+    "dz": -0.009
+   },
+   {
+    "id": "图书馆",
+    "dist": 110,
+    "dx": -0.225,
+    "dz": -0.974
+   },
+   {
+    "id": "数学科学院",
+    "dist": 86,
+    "dx": -0.145,
+    "dz": 0.989
+   },
+   {
+    "id": "国立柱",
+    "dist": 62,
+    "dx": 0.881,
+    "dz": -0.472
+   }
+  ]
+ },
+ {
+  "id": "教学北楼",
+  "name": "北楼",
+  "en": "North Teaching Building",
+  "desc": "与南楼同期、同一批建筑师设计的红砖教学楼，一南一北守在中轴线两侧，和图书馆裙房一起构成同济经典的红砖\"校前区\"。",
+  "pos": [
+   267.2,
+   -145.7
+  ],
+  "meta": {
+   "horizon_y": 0.805,
+   "walk_polygon": [
+    [
+     0.09,
+     1.0
+    ],
+    [
+     0.09,
+     0.94
+    ],
+    [
+     0.21,
+     0.93
+    ],
+    [
+     0.34,
+     0.87
+    ],
+    [
+     0.42,
+     0.87
+    ],
+    [
+     0.43,
+     0.852
+    ],
+    [
+     0.57,
+     0.852
+    ],
+    [
+     0.58,
+     0.87
+    ],
+    [
+     0.67,
+     0.87
+    ],
+    [
+     0.82,
+     0.94
+    ],
+    [
+     0.94,
+     0.95
+    ],
+    [
+     0.94,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.2,
+   "far_y": 0.852,
+   "person_h_far": 0.056,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.793,
+     "foot_y": 0.849,
+     "x": 0.491
+    },
+    {
+     "head_top_y": 0.79,
+     "foot_y": 0.852,
+     "x": 0.521
+    },
+    {
+     "head_top_y": 0.802,
+     "foot_y": 0.884,
+     "x": 0.561
+    }
+   ],
+   "horizon_people": 0.805,
+   "person_k": 1.273,
+   "cam_yaw_deg": 0,
+   "cam_conf": "high",
+   "cam_reason": "The painting looks directly at the iconic south-facing main entrance of 教学北楼 (with its twin square lattice screens and central canopy) from its paved forecourt along the east-west central axis. Since 教学北楼 sits on the north side of the central axis (with 毛主席像 and 教学南楼 to the south), facing its front facade squarely means the camera is looking North (0°)."
+  },
+  "depth": true,
+  "prev": "教学南楼",
+  "next": "图书馆",
+  "links": [
+   {
+    "id": "图书馆",
+    "dist": 97,
+    "dx": -0.838,
+    "dz": 0.545
+   },
+   {
+    "id": "毛主席像",
+    "dist": 101,
+    "dx": 0.172,
+    "dz": 0.985
+   },
+   {
+    "id": "汇文楼",
+    "dist": 69,
+    "dx": 0.632,
+    "dz": -0.775
+   }
+  ]
+ },
+ {
+  "id": "图书馆",
+  "name": "图书馆",
+  "en": "Tongji University Library",
+  "desc": "1965 年建成的红砖内院式裙房（吴景祥等设计）上，八十年代加建了两座塔楼：塔楼从五层起向外悬挑，中间以玻璃连廊相连。同学们叫它\"大电池\"，进去自习就是\"充电\"。",
+  "pos": [
+   185.6,
+   -92.6
+  ],
+  "meta": {
+   "horizon_y": 0.82,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.93
+    ],
+    [
+     0.25,
+     0.91
+    ],
+    [
+     0.45,
+     0.895
+    ],
+    [
+     0.515,
+     0.92
+    ],
+    [
+     0.49,
+     0.875
+    ],
+    [
+     0.52,
+     0.862
+    ],
+    [
+     0.63,
+     0.862
+    ],
+    [
+     0.7,
+     0.88
+    ],
+    [
+     0.83,
+     0.905
+    ],
+    [
+     0.95,
+     0.935
+    ],
+    [
+     1.0,
+     0.945
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.8,
+     1.0
+    ],
+    [
+     0.66,
+     0.955
+    ],
+    [
+     0.545,
+     0.92
+    ],
+    [
+     0.535,
+     0.93
+    ],
+    [
+     0.62,
+     0.965
+    ],
+    [
+     0.73,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.16,
+   "far_y": 0.862,
+   "person_h_far": 0.034,
+   "spawn": [
+    0.62,
+    0.92
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.848,
+     "foot_y": 0.893,
+     "x": 0.184
+    },
+    {
+     "head_top_y": 0.847,
+     "foot_y": 0.893,
+     "x": 0.194
+    },
+    {
+     "head_top_y": 0.843,
+     "foot_y": 0.881,
+     "x": 0.365
+    },
+    {
+     "head_top_y": 0.838,
+     "foot_y": 0.873,
+     "x": 0.465
+    },
+    {
+     "head_top_y": 0.839,
+     "foot_y": 0.875,
+     "x": 0.474
+    },
+    {
+     "head_top_y": 0.825,
+     "foot_y": 0.86,
+     "x": 0.575
+    },
+    {
+     "head_top_y": 0.841,
+     "foot_y": 0.903,
+     "x": 0.735
+    },
+    {
+     "head_top_y": 0.842,
+     "foot_y": 0.903,
+     "x": 0.747
+    }
+   ],
+   "horizon_people": 0.82,
+   "person_k": 0.657,
+   "cam_yaw_deg": 310,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows the main entrance of the Tongji Library podium (facing ESE towards the Mao Zedong statue at 115 deg and Guoli Column at 135 deg) with the South tower closer on the left and the North tower further on the right. The camera stands on the southeast plaza/lawn looking northwest (~310 deg) diagonally across the facade."
+  },
+  "depth": true,
+  "prev": "教学北楼",
+  "next": "李国豪像",
+  "links": [
+   {
+    "id": "李国豪像",
+    "dist": 103,
+    "dx": -0.574,
+    "dz": -0.819
+   },
+   {
+    "id": "教学南楼",
+    "dist": 110,
+    "dx": 0.225,
+    "dz": 0.974
+   },
+   {
+    "id": "教学北楼",
+    "dist": 97,
+    "dx": 0.838,
+    "dz": -0.545
+   },
+   {
+    "id": "毛主席像",
+    "dist": 109,
+    "dx": 0.905,
+    "dz": 0.424
+   }
+  ]
+ },
+ {
+  "id": "李国豪像",
+  "name": "李国豪像",
+  "en": "Statue of Li Guohao",
+  "desc": "纪念著名桥梁工程专家、老校长李国豪先生。",
+  "pos": [
+   126.4,
+   -177.1
+  ],
+  "meta": {
+   "horizon_y": 0.73,
+   "walk_polygon": [
+    [
+     0.35,
+     1.0
+    ],
+    [
+     0.37,
+     0.94
+    ],
+    [
+     0.5,
+     0.91
+    ],
+    [
+     0.5,
+     0.87
+    ],
+    [
+     0.45,
+     0.795
+    ],
+    [
+     0.47,
+     0.785
+    ],
+    [
+     0.54,
+     0.785
+    ],
+    [
+     0.55,
+     0.83
+    ],
+    [
+     0.63,
+     0.835
+    ],
+    [
+     0.64,
+     0.79
+    ],
+    [
+     0.76,
+     0.795
+    ],
+    [
+     0.85,
+     0.84
+    ],
+    [
+     0.96,
+     0.89
+    ],
+    [
+     1.0,
+     0.92
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.27,
+   "far_y": 0.785,
+   "person_h_far": 0.058,
+   "spawn": [
+    0.58,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.734,
+     "foot_y": 0.804,
+     "x": 0.476
+    },
+    {
+     "head_top_y": 0.738,
+     "foot_y": 0.807,
+     "x": 0.538
+    },
+    {
+     "head_top_y": 0.725,
+     "foot_y": 0.841,
+     "x": 0.72
+    }
+   ],
+   "horizon_people": 0.73,
+   "person_k": 0.946,
+   "cam_yaw_deg": 305,
+   "cam_conf": "high",
+   "cam_reason": "In the center background across the open lawn stands Ruian Building (瑞安楼, 95m NW at 300 deg), identifiable by its flat roof and continuous horizontal sunshade louvers with no tall library tower behind it. On the left foreground sits the Li Guohao bust beside the garden path, while dense trees on the right screen the nearby Chemistry Building (NE 29 deg) and Sanhaowu (N)."
+  },
+  "depth": true,
+  "prev": "图书馆",
+  "next": "化学馆",
+  "links": [
+   {
+    "id": "瑞安楼",
+    "dist": 95,
+    "dx": -0.863,
+    "dz": -0.505
+   },
+   {
+    "id": "化学馆",
+    "dist": 49,
+    "dx": 0.479,
+    "dz": -0.878
+   },
+   {
+    "id": "图书馆",
+    "dist": 103,
+    "dx": 0.574,
+    "dz": 0.819
+   }
+  ]
+ },
+ {
+  "id": "化学馆",
+  "name": "化学馆",
+  "en": "",
+  "desc": "同济大学四平路校区的化学馆。",
+  "pos": [
+   150.1,
+   -220.5
+  ],
+  "meta": {
+   "horizon_y": 0.845,
+   "walk_polygon": [
+    [
+     0.39,
+     1.0
+    ],
+    [
+     0.37,
+     0.94
+    ],
+    [
+     0.34,
+     0.925
+    ],
+    [
+     0.43,
+     0.92
+    ],
+    [
+     0.54,
+     0.905
+    ],
+    [
+     0.6,
+     0.895
+    ],
+    [
+     0.68,
+     0.892
+    ],
+    [
+     0.76,
+     0.885
+    ],
+    [
+     0.88,
+     0.885
+    ],
+    [
+     1.0,
+     0.895
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.15,
+   "far_y": 0.885,
+   "person_h_far": 0.026,
+   "spawn": [
+    0.62,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.849,
+     "foot_y": 0.905,
+     "x": 0.639
+    },
+    {
+     "head_top_y": 0.851,
+     "foot_y": 0.905,
+     "x": 0.646
+    },
+    {
+     "head_top_y": 0.858,
+     "foot_y": 0.895,
+     "x": 0.718
+    },
+    {
+     "head_top_y": 0.851,
+     "foot_y": 0.896,
+     "x": 0.914
+    }
+   ],
+   "horizon_people": 0.845,
+   "person_k": 0.891,
+   "cam_yaw_deg": 40,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands southwest of 化学馆 (near 李国豪像 at 209° SW) facing northeast (~40°). The West side wall appears foreshortened on the left while the South-facing main facade ('化学馆') angles right across the center-left, with the open lawn, trees near 北大道 (44m E) and 文远楼 (65° NE), and a distant tower on the right."
+  },
+  "depth": true,
+  "prev": "李国豪像",
+  "next": "文远楼",
+  "links": [
+   {
+    "id": "李国豪像",
+    "dist": 49,
+    "dx": -0.479,
+    "dz": 0.878
+   },
+   {
+    "id": "三好坞餐厅",
+    "dist": 85,
+    "dx": 0.29,
+    "dz": -0.957
+   },
+   {
+    "id": "文远楼",
+    "dist": 84,
+    "dx": 0.908,
+    "dz": -0.419
+   }
+  ]
+ },
+ {
+  "id": "文远楼",
+  "name": "文远楼",
+  "en": "Wenyuan Building (1953)",
+  "desc": "1953 年建成，黄毓麟、哈雄文设计，被誉为中国最早的包豪斯风格建筑之一。不对称体块、横向长窗、淡灰色粉刷——如今是全国重点文物保护单位，也是建筑与城市规划学院 A 楼。",
+  "pos": [
+   226.1,
+   -255.6
+  ],
+  "meta": {
+   "horizon_y": 0.77,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.97
+    ],
+    [
+     0.17,
+     0.96
+    ],
+    [
+     0.19,
+     0.88
+    ],
+    [
+     0.24,
+     0.86
+    ],
+    [
+     0.37,
+     0.855
+    ],
+    [
+     0.44,
+     0.85
+    ],
+    [
+     0.48,
+     0.838
+    ],
+    [
+     0.64,
+     0.838
+    ],
+    [
+     0.68,
+     0.85
+    ],
+    [
+     0.77,
+     0.855
+    ],
+    [
+     0.88,
+     0.86
+    ],
+    [
+     0.83,
+     0.93
+    ],
+    [
+     0.81,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.21,
+   "far_y": 0.838,
+   "person_h_far": 0.055,
+   "spawn": [
+    0.45,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.878,
+     "x": 0.462
+    },
+    {
+     "head_top_y": 0.793,
+     "foot_y": 0.88,
+     "x": 0.486
+    }
+   ],
+   "horizon_people": 0.77,
+   "person_k": 0.812,
+   "cam_yaw_deg": 345,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows the south-facing Bauhaus facade of Wenyuan Building (文远楼) from its front plaza, looking roughly north-northwest (345°). The three-story horizontal wing extends to the left (west/southwest toward 化学馆 and 北大道), the four-story entrance tower with the columned portico is centered with a slight view of its east side wall, and the double-height hall with tall vertical windows extends to the right (east/northeast toward 红楼B楼 and 城规学院D楼)."
+  },
+  "depth": true,
+  "prev": "化学馆",
+  "next": "三好坞餐厅",
+  "links": [
+   {
+    "id": "化学馆",
+    "dist": 84,
+    "dx": -0.908,
+    "dz": 0.419
+   },
+   {
+    "id": "三好坞餐厅",
+    "dist": 69,
+    "dx": -0.744,
+    "dz": -0.668
+   },
+   {
+    "id": "汇文楼",
+    "dist": 102,
+    "dx": 0.832,
+    "dz": 0.555
+   },
+   {
+    "id": "红楼B楼",
+    "dist": 69,
+    "dx": 0.884,
+    "dz": -0.467
+   }
+  ]
+ },
+ {
+  "id": "三好坞餐厅",
+  "name": "三好坞餐厅",
+  "en": "",
+  "desc": "同济大学四平路校区的三好坞餐厅。",
+  "pos": [
+   174.7,
+   -301.8
+  ],
+  "meta": {
+   "horizon_y": 0.778,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.92
+    ],
+    [
+     0.07,
+     0.85
+    ],
+    [
+     0.14,
+     0.82
+    ],
+    [
+     0.22,
+     0.83
+    ],
+    [
+     0.25,
+     0.89
+    ],
+    [
+     0.34,
+     0.91
+    ],
+    [
+     0.41,
+     0.89
+    ],
+    [
+     0.43,
+     0.86
+    ],
+    [
+     0.55,
+     0.86
+    ],
+    [
+     0.63,
+     0.86
+    ],
+    [
+     0.57,
+     0.89
+    ],
+    [
+     0.52,
+     0.94
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.22,
+   "far_y": 0.82,
+   "person_h_far": 0.055,
+   "spawn": [
+    0.38,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.77,
+     "foot_y": 0.855,
+     "x": 0.161
+    },
+    {
+     "head_top_y": 0.774,
+     "foot_y": 0.852,
+     "x": 0.264
+    },
+    {
+     "head_top_y": 0.772,
+     "foot_y": 0.89,
+     "x": 0.448
+    },
+    {
+     "head_top_y": 0.77,
+     "foot_y": 0.89,
+     "x": 0.646
+    }
+   ],
+   "horizon_people": 0.778,
+   "person_k": 1.063,
+   "cam_yaw_deg": 35,
+   "cam_conf": "high",
+   "cam_reason": "The main facade, entrance, and stone sign of Sanhaowu Canteen (listed at NE 32m from this spot) occupy the center-right of the frame and recede toward the center-left, while the outdoor wooden deck, trees, and low annex building on the left align toward the north/northwest (near the International Student Dormitory at N 42m)."
+  },
+  "depth": true,
+  "prev": "文远楼",
+  "next": "隐秀桥",
+  "links": [
+   {
+    "id": "三好坞",
+    "dist": 80,
+    "dx": -0.989,
+    "dz": -0.148
+   },
+   {
+    "id": "隐秀桥",
+    "dist": 77,
+    "dx": -0.613,
+    "dz": -0.79
+   },
+   {
+    "id": "化学馆",
+    "dist": 85,
+    "dx": -0.29,
+    "dz": 0.957
+   },
+   {
+    "id": "文远楼",
+    "dist": 69,
+    "dx": 0.744,
+    "dz": 0.668
+   }
+  ]
+ },
+ {
+  "id": "隐秀桥",
+  "name": "隐秀桥",
+  "en": "\"Yinxiu\" Stone Bridge",
+  "desc": "陈从周先生设计并题字的小石桥，建于六十年代，静静跨在三好坞的河上。",
+  "pos": [
+   127.2,
+   -363.0
+  ],
+  "meta": {
+   "horizon_y": 0.61,
+   "walk_polygon": [
+    [
+     0.85,
+     0.96
+    ],
+    [
+     0.9,
+     0.88
+    ],
+    [
+     0.82,
+     0.83
+    ],
+    [
+     0.87,
+     0.77
+    ],
+    [
+     0.78,
+     0.74
+    ],
+    [
+     0.81,
+     0.69
+    ],
+    [
+     0.77,
+     0.65
+    ],
+    [
+     0.74,
+     0.625
+    ],
+    [
+     0.67,
+     0.635
+    ],
+    [
+     0.45,
+     0.64
+    ],
+    [
+     0.45,
+     0.65
+    ],
+    [
+     0.64,
+     0.655
+    ],
+    [
+     0.72,
+     0.67
+    ],
+    [
+     0.66,
+     0.71
+    ],
+    [
+     0.74,
+     0.755
+    ],
+    [
+     0.65,
+     0.8
+    ],
+    [
+     0.74,
+     0.87
+    ],
+    [
+     0.82,
+     0.96
+    ]
+   ],
+   "person_h_bottom": 0.28,
+   "far_y": 0.625,
+   "person_h_far": 0.042,
+   "spawn": [
+    0.79,
+    0.87
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.517,
+     "foot_y": 0.569,
+     "x": 0.262
+    },
+    {
+     "head_top_y": 0.6,
+     "foot_y": 0.662,
+     "x": 0.499
+    },
+    {
+     "head_top_y": 0.608,
+     "foot_y": 0.662,
+     "x": 0.562
+    },
+    {
+     "head_top_y": 0.6,
+     "foot_y": 0.66,
+     "x": 0.614
+    }
+   ],
+   "horizon_people": 0.61,
+   "person_k": 1.192,
+   "cam_yaw_deg": 165,
+   "cam_conf": "medium",
+   "cam_reason": "Yinxiu Bridge appears on the left-center while the Sanhaowu pavilion and zig-zag bridge (located SW at 213 degrees from Yinxiu Bridge) appear on the right, indicating the camera is on the north-northwest side facing south-southeast (around 165 degrees) so that NE/E sits to the left and SW sits to the right."
+  },
+  "depth": true,
+  "prev": "三好坞餐厅",
+  "next": "三好坞",
+  "links": [
+   {
+    "id": "三好坞",
+    "dist": 59,
+    "dx": -0.546,
+    "dz": 0.838
+   },
+   {
+    "id": "三好坞餐厅",
+    "dist": 77,
+    "dx": 0.613,
+    "dz": 0.79
+   }
+  ]
+ },
+ {
+  "id": "三好坞",
+  "name": "三好坞",
+  "en": "Sanhaowu Garden",
+  "desc": "1958 年前后师生在荒地上挖河堆山建成，陈从周先生参与谋划。\"三好\"即\"身体好、学习好、工作好\"。石桥\"隐秀\"与\"枕流\"都是陈从周题字。这里也是同济猫的大本营。",
+  "pos": [
+   95.1,
+   -313.7
+  ],
+  "meta": {
+   "horizon_y": 0.51,
+   "walk_polygon": [
+    [
+     0.265,
+     0.565
+    ],
+    [
+     0.285,
+     0.565
+    ],
+    [
+     0.29,
+     0.595
+    ],
+    [
+     0.43,
+     0.595
+    ],
+    [
+     0.51,
+     0.61
+    ],
+    [
+     0.59,
+     0.61
+    ],
+    [
+     0.63,
+     0.6
+    ],
+    [
+     0.8,
+     0.6
+    ],
+    [
+     0.84,
+     0.615
+    ],
+    [
+     0.995,
+     0.62
+    ],
+    [
+     0.995,
+     0.655
+    ],
+    [
+     0.84,
+     0.65
+    ],
+    [
+     0.78,
+     0.66
+    ],
+    [
+     0.64,
+     0.66
+    ],
+    [
+     0.59,
+     0.645
+    ],
+    [
+     0.5,
+     0.635
+    ],
+    [
+     0.42,
+     0.62
+    ],
+    [
+     0.285,
+     0.615
+    ]
+   ],
+   "person_h_bottom": 0.44,
+   "far_y": 0.565,
+   "person_h_far": 0.04,
+   "spawn": [
+    0.71,
+    0.635
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.533,
+     "foot_y": 0.599,
+     "x": 0.392
+    },
+    {
+     "head_top_y": 0.539,
+     "foot_y": 0.6,
+     "x": 0.402
+    },
+    {
+     "head_top_y": 0.542,
+     "foot_y": 0.621,
+     "x": 0.542
+    }
+   ],
+   "horizon_people": 0.51,
+   "person_k": 0.712,
+   "cam_yaw_deg": 10,
+   "cam_conf": "medium",
+   "cam_reason": "The camera looks across the pond, zigzag bridge, and hexagonal pavilion into dense trees and rockery with no nearby campus buildings visible. Since buildings surround the E, SE, S, SW, W, and NW within 80-110m while North has no close structures, the view faces roughly North-Northeast (putting the rocky western shore near Zhenliu on the left and the pond/pavilion extending toward the NE)."
+  },
+  "depth": true,
+  "prev": "隐秀桥",
+  "next": "枕流",
+  "links": [
+   {
+    "id": "枕流",
+    "dist": 31,
+    "dx": -0.977,
+    "dz": -0.215
+   },
+   {
+    "id": "瑞安楼",
+    "dist": 102,
+    "dx": -0.499,
+    "dz": 0.866
+   },
+   {
+    "id": "隐秀桥",
+    "dist": 59,
+    "dx": 0.546,
+    "dz": -0.838
+   },
+   {
+    "id": "三好坞餐厅",
+    "dist": 80,
+    "dx": 0.989,
+    "dz": 0.148
+   }
+  ]
+ },
+ {
+  "id": "枕流",
+  "name": "枕流",
+  "en": "",
+  "desc": "同济大学四平路校区的枕流。",
+  "pos": [
+   64.7,
+   -320.4
+  ],
+  "meta": {
+   "horizon_y": 0.55,
+   "walk_polygon": [
+    [
+     0.83,
+     1.0
+    ],
+    [
+     0.85,
+     0.865
+    ],
+    [
+     0.605,
+     0.8
+    ],
+    [
+     0.69,
+     0.755
+    ],
+    [
+     0.565,
+     0.725
+    ],
+    [
+     0.64,
+     0.7
+    ],
+    [
+     0.625,
+     0.675
+    ],
+    [
+     0.655,
+     0.66
+    ],
+    [
+     0.69,
+     0.675
+    ],
+    [
+     0.73,
+     0.695
+    ],
+    [
+     0.69,
+     0.715
+    ],
+    [
+     0.79,
+     0.75
+    ],
+    [
+     0.755,
+     0.775
+    ],
+    [
+     0.89,
+     0.835
+    ],
+    [
+     1.0,
+     0.905
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.28,
+   "far_y": 0.66,
+   "person_h_far": 0.06,
+   "spawn": [
+    0.91,
+    0.9
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.618,
+     "foot_y": 0.703,
+     "x": 0.662
+    },
+    {
+     "head_top_y": 0.63,
+     "foot_y": 0.727,
+     "x": 0.703
+    }
+   ],
+   "horizon_people": 0.55,
+   "person_k": 0.552,
+   "cam_yaw_deg": 100,
+   "cam_conf": "medium",
+   "cam_reason": "The painting depicts the Sanhaowu stream/pond from Zhenliu looking east toward Sanhaowu (102 deg), with the stone arch bridge in the center, the north bank with willows and stone wall on the left (north), and the zigzag walkway and pavilion on the right (south, toward Ruian Building)."
+  },
+  "depth": true,
+  "prev": "三好坞",
+  "next": "瑞安楼",
+  "links": [
+   {
+    "id": "海洋学院",
+    "dist": 108,
+    "dx": -0.887,
+    "dz": 0.462
+   },
+   {
+    "id": "北苑食堂",
+    "dist": 242,
+    "dx": -0.774,
+    "dz": -0.633
+   },
+   {
+    "id": "瑞安楼",
+    "dist": 97,
+    "dx": -0.211,
+    "dz": 0.977
+   },
+   {
+    "id": "三好坞",
+    "dist": 31,
+    "dx": 0.977,
+    "dz": 0.215
+   }
+  ]
+ },
+ {
+  "id": "瑞安楼",
+  "name": "瑞安楼",
+  "en": "",
+  "desc": "同济大学四平路校区的瑞安楼。",
+  "pos": [
+   44.1,
+   -225.2
+  ],
+  "meta": {
+   "horizon_y": 0.825,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.86
+    ],
+    [
+     0.11,
+     0.835
+    ],
+    [
+     0.22,
+     0.84
+    ],
+    [
+     0.38,
+     0.85
+    ],
+    [
+     0.47,
+     0.855
+    ],
+    [
+     0.51,
+     0.845
+    ],
+    [
+     0.64,
+     0.85
+    ],
+    [
+     0.65,
+     0.885
+    ],
+    [
+     0.81,
+     0.88
+    ],
+    [
+     0.87,
+     0.845
+    ],
+    [
+     0.94,
+     0.855
+    ],
+    [
+     1.0,
+     0.88
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.165,
+   "far_y": 0.835,
+   "person_h_far": 0.022,
+   "spawn": [
+    0.5,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.835,
+     "foot_y": 0.996,
+     "x": 0.327
+    },
+    {
+     "head_top_y": 0.818,
+     "foot_y": 0.892,
+     "x": 0.378
+    },
+    {
+     "head_top_y": 0.805,
+     "foot_y": 0.855,
+     "x": 0.531
+    },
+    {
+     "head_top_y": 0.802,
+     "foot_y": 0.855,
+     "x": 0.562
+    },
+    {
+     "head_top_y": 0.8,
+     "foot_y": 0.855,
+     "x": 0.592
+    },
+    {
+     "head_top_y": 0.821,
+     "foot_y": 0.903,
+     "x": 0.606
+    },
+    {
+     "head_top_y": 0.804,
+     "foot_y": 0.858,
+     "x": 0.63
+    },
+    {
+     "head_top_y": 0.815,
+     "foot_y": 0.871,
+     "x": 0.895
+    },
+    {
+     "head_top_y": 0.815,
+     "foot_y": 0.869,
+     "x": 0.905
+    },
+    {
+     "head_top_y": 0.812,
+     "foot_y": 0.869,
+     "x": 0.923
+    }
+   ],
+   "horizon_people": 0.825,
+   "person_k": 1.261,
+   "cam_yaw_deg": 325,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows the south-facing curved facade and circular annex of Ruian Building (瑞安楼) receding to the left and its shaded east side wall receding to the right, indicating the camera is positioned to the southeast near the Li Guohao Statue plaza looking northwest (~325°), with the southwest lawn toward Physics Building on the left and the northeast path toward Sanhaowu and Chemistry Building on the right."
+  },
+  "depth": true,
+  "prev": "枕流",
+  "next": "海洋学院",
+  "links": [
+   {
+    "id": "海洋学院",
+    "dist": 88,
+    "dx": -0.854,
+    "dz": -0.52
+   },
+   {
+    "id": "枕流",
+    "dist": 97,
+    "dx": 0.211,
+    "dz": -0.977
+   },
+   {
+    "id": "三好坞",
+    "dist": 102,
+    "dx": 0.499,
+    "dz": -0.866
+   },
+   {
+    "id": "李国豪像",
+    "dist": 95,
+    "dx": 0.863,
+    "dz": 0.505
+   }
+  ]
+ },
+ {
+  "id": "海洋学院",
+  "name": "海洋学院",
+  "en": "",
+  "desc": "同济大学四平路校区的海洋学院。",
+  "pos": [
+   -30.7,
+   -270.7
+  ],
+  "meta": {
+   "horizon_y": 0.798,
+   "walk_polygon": [
+    [
+     0.06,
+     1.0
+    ],
+    [
+     0.06,
+     0.92
+    ],
+    [
+     0.0,
+     0.9
+    ],
+    [
+     0.0,
+     0.86
+    ],
+    [
+     0.18,
+     0.86
+    ],
+    [
+     0.28,
+     0.855
+    ],
+    [
+     0.38,
+     0.825
+    ],
+    [
+     0.42,
+     0.812
+    ],
+    [
+     0.47,
+     0.812
+    ],
+    [
+     0.53,
+     0.83
+    ],
+    [
+     0.68,
+     0.84
+    ],
+    [
+     0.69,
+     0.89
+    ],
+    [
+     0.8,
+     0.92
+    ],
+    [
+     1.0,
+     0.97
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.19,
+   "far_y": 0.812,
+   "person_h_far": 0.018,
+   "spawn": [
+    0.45,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.797,
+     "foot_y": 0.842,
+     "x": 0.295
+    },
+    {
+     "head_top_y": 0.798,
+     "foot_y": 0.822,
+     "x": 0.415
+    }
+   ],
+   "horizon_people": 0.798,
+   "person_k": 1.011,
+   "cam_yaw_deg": 274,
+   "cam_conf": "high",
+   "cam_reason": "Looking straight west down the tree-lined avenue toward the distinctive arched roof of Tongji Auditorium (大礼堂, 271° W) near center-left, with the Ocean College building (海洋学院) and its foreground sculpture on the right (North side of the road) and trees with a small booth on the left (South)."
+  },
+  "depth": true,
+  "prev": "瑞安楼",
+  "next": "下沉式广场",
+  "links": [
+   {
+    "id": "大礼堂",
+    "dist": 138,
+    "dx": -1.0,
+    "dz": -0.019
+   },
+   {
+    "id": "下沉式广场",
+    "dist": 138,
+    "dx": -0.651,
+    "dz": 0.759
+   },
+   {
+    "id": "瑞安楼",
+    "dist": 88,
+    "dx": 0.854,
+    "dz": 0.52
+   },
+   {
+    "id": "枕流",
+    "dist": 108,
+    "dx": 0.887,
+    "dz": -0.462
+   }
+  ]
+ },
+ {
+  "id": "下沉式广场",
+  "name": "下沉式广场",
+  "en": "",
+  "desc": "同济大学四平路校区的下沉式广场。",
+  "pos": [
+   -120.3,
+   -166.3
+  ],
+  "meta": {
+   "horizon_y": 0.74,
+   "walk_polygon": [
+    [
+     0.21,
+     1.0
+    ],
+    [
+     0.16,
+     0.9
+    ],
+    [
+     0.2,
+     0.84
+    ],
+    [
+     0.25,
+     0.8
+    ],
+    [
+     0.37,
+     0.8
+    ],
+    [
+     0.31,
+     0.85
+    ],
+    [
+     0.23,
+     0.89
+    ],
+    [
+     0.23,
+     0.98
+    ],
+    [
+     0.53,
+     0.98
+    ],
+    [
+     0.61,
+     0.97
+    ],
+    [
+     0.61,
+     0.9
+    ],
+    [
+     0.68,
+     0.85
+    ],
+    [
+     0.62,
+     0.8
+    ],
+    [
+     0.65,
+     0.765
+    ],
+    [
+     0.76,
+     0.765
+    ],
+    [
+     0.84,
+     0.82
+    ],
+    [
+     0.93,
+     0.87
+    ],
+    [
+     1.0,
+     0.89
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.3,
+   "far_y": 0.765,
+   "person_h_far": 0.043,
+   "spawn": [
+    0.65,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.728,
+     "foot_y": 0.79,
+     "x": 0.495
+    },
+    {
+     "head_top_y": 0.738,
+     "foot_y": 0.792,
+     "x": 0.511
+    },
+    {
+     "head_top_y": 0.713,
+     "foot_y": 0.76,
+     "x": 0.721
+    },
+    {
+     "head_top_y": 0.71,
+     "foot_y": 0.76,
+     "x": 0.728
+    },
+    {
+     "head_top_y": 0.715,
+     "foot_y": 0.762,
+     "x": 0.737
+    }
+   ],
+   "horizon_people": 0.74,
+   "person_k": 2.136,
+   "cam_yaw_deg": 280,
+   "cam_conf": "high",
+   "cam_reason": "The 5-story building with continuous balconies on the left is Jingwei Building (经纬楼, 25m South at 165°), seen looking westward along its shaded north facade with bicycles parked beside it. In the center are the terraced gabion planters of the sunken plaza receding slightly left of center (~268°), placing the camera heading slightly north of west (~280°), with the pine trees toward the Black Pine Forest (黑松林, NW) in the center-background and the tree-lined northern walkway on the right."
+  },
+  "depth": true,
+  "prev": "海洋学院",
+  "next": "经纬楼",
+  "links": [
+   {
+    "id": "大学生活动中心",
+    "dist": 38,
+    "dx": -0.978,
+    "dz": 0.209
+   },
+   {
+    "id": "大礼堂",
+    "dist": 118,
+    "dx": -0.414,
+    "dz": -0.91
+   },
+   {
+    "id": "经纬楼",
+    "dist": 25,
+    "dx": 0.256,
+    "dz": 0.967
+   },
+   {
+    "id": "海洋学院",
+    "dist": 138,
+    "dx": 0.651,
+    "dz": -0.759
+   }
+  ]
+ },
+ {
+  "id": "经纬楼",
+  "name": "经纬楼",
+  "en": "",
+  "desc": "同济大学四平路校区的经纬楼。",
+  "pos": [
+   -114.0,
+   -142.5
+  ],
+  "meta": {
+   "horizon_y": 0.73,
+   "walk_polygon": [
+    [
+     0.0,
+     0.94
+    ],
+    [
+     0.15,
+     0.855
+    ],
+    [
+     0.23,
+     0.838
+    ],
+    [
+     0.31,
+     0.805
+    ],
+    [
+     0.34,
+     0.795
+    ],
+    [
+     0.41,
+     0.785
+    ],
+    [
+     0.45,
+     0.765
+    ],
+    [
+     0.5,
+     0.765
+    ],
+    [
+     0.52,
+     0.81
+    ],
+    [
+     0.535,
+     0.838
+    ],
+    [
+     0.538,
+     0.885
+    ],
+    [
+     0.728,
+     0.978
+    ],
+    [
+     0.97,
+     0.978
+    ],
+    [
+     1.0,
+     0.96
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.28,
+   "far_y": 0.765,
+   "person_h_far": 0.03,
+   "spawn": [
+    0.42,
+    0.92
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.728,
+     "foot_y": 0.785,
+     "x": 0.409
+    },
+    {
+     "head_top_y": 0.725,
+     "foot_y": 0.785,
+     "x": 0.418
+    },
+    {
+     "head_top_y": 0.726,
+     "foot_y": 0.766,
+     "x": 0.476
+    },
+    {
+     "head_top_y": 0.727,
+     "foot_y": 0.767,
+     "x": 0.484
+    }
+   ],
+   "horizon_people": 0.73,
+   "person_k": 1.086,
+   "cam_yaw_deg": 10,
+   "cam_conf": "high",
+   "cam_reason": "The camera is positioned south of the skybridge facing roughly North (slightly NNE). On the right is Jingwei Building (经纬楼) with the Student Activity Center (大学生活动中心) stone in front of it, on the left is the west wing towards 大学生活动中心 (290° WNW), and straight ahead through the passage under the glass skybridge lies the Sunken Plaza (同济下沉式广场, 25m NNW at 345°)."
+  },
+  "depth": true,
+  "prev": "下沉式广场",
+  "next": "大学生活动中心",
+  "links": [
+   {
+    "id": "大学生活动中心",
+    "dist": 46,
+    "dx": -0.939,
+    "dz": -0.345
+   },
+   {
+    "id": "下沉式广场",
+    "dist": 25,
+    "dx": -0.256,
+    "dz": -0.967
+   },
+   {
+    "id": "测绘学院",
+    "dist": 186,
+    "dx": 0.778,
+    "dz": 0.629
+   }
+  ]
+ },
+ {
+  "id": "大学生活动中心",
+  "name": "大学生活动中心",
+  "en": "",
+  "desc": "同济大学四平路校区的大学生活动中心。",
+  "pos": [
+   -157.3,
+   -158.4
+  ],
+  "meta": {
+   "horizon_y": 0.685,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.79
+    ],
+    [
+     0.12,
+     0.75
+    ],
+    [
+     0.2,
+     0.73
+    ],
+    [
+     0.29,
+     0.725
+    ],
+    [
+     0.39,
+     0.73
+    ],
+    [
+     0.46,
+     0.725
+    ],
+    [
+     0.505,
+     0.743
+    ],
+    [
+     0.73,
+     0.74
+    ],
+    [
+     0.87,
+     0.76
+    ],
+    [
+     0.96,
+     0.79
+    ],
+    [
+     1.0,
+     0.8
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.31,
+   "far_y": 0.725,
+   "person_h_far": 0.033,
+   "spawn": [
+    0.45,
+    0.9
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.685,
+     "foot_y": 0.737,
+     "x": 0.422
+    },
+    {
+     "head_top_y": 0.689,
+     "foot_y": 0.752,
+     "x": 0.484
+    },
+    {
+     "head_top_y": 0.687,
+     "foot_y": 0.751,
+     "x": 0.495
+    }
+   ],
+   "horizon_people": 0.685,
+   "person_k": 0.97,
+   "cam_yaw_deg": 355,
+   "cam_conf": "medium",
+   "cam_reason": "Facing roughly North (355 deg) along the stone walkway toward Heisonglin (55m N) and the Auditorium axis (354 deg): the Student Activity Center (red-brick LED wing and 3-story white-and-brick wing) with its wooden deck sits on the right/center-right, the pine grove sits straight ahead, the lawn, wooden pavilion, and tall white buildings in the NW/W sit on the left, and morning sunlight from the ESE (back-right) illuminates the south-facing walls while casting shadows to the left."
+  },
+  "depth": true,
+  "prev": "经纬楼",
+  "next": "西南一楼",
+  "links": [
+   {
+    "id": "西南一楼",
+    "dist": 97,
+    "dx": -0.947,
+    "dz": 0.322
+   },
+   {
+    "id": "大礼堂",
+    "dist": 115,
+    "dx": -0.1,
+    "dz": -0.995
+   },
+   {
+    "id": "经纬楼",
+    "dist": 46,
+    "dx": 0.939,
+    "dz": 0.345
+   },
+   {
+    "id": "下沉式广场",
+    "dist": 38,
+    "dx": 0.978,
+    "dz": -0.209
+   }
+  ]
+ },
+ {
+  "id": "西南一楼",
+  "name": "西南一楼",
+  "en": "Southwest Dormitories",
+  "desc": "一排排灰瓦坡顶的宿舍楼，晾在窗外的被子是校园里最温柔的风景。",
+  "pos": [
+   -249.0,
+   -127.2
+  ],
+  "meta": {
+   "horizon_y": 0.76,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.94
+    ],
+    [
+     0.08,
+     0.91
+    ],
+    [
+     0.14,
+     0.85
+    ],
+    [
+     0.175,
+     0.815
+    ],
+    [
+     0.25,
+     0.815
+    ],
+    [
+     0.46,
+     0.81
+    ],
+    [
+     0.48,
+     0.795
+    ],
+    [
+     0.55,
+     0.795
+    ],
+    [
+     0.57,
+     0.815
+    ],
+    [
+     0.8,
+     0.815
+    ],
+    [
+     1.0,
+     0.82
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.24,
+   "far_y": 0.795,
+   "person_h_far": 0.042,
+   "spawn": [
+    0.5,
+    0.92
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.745,
+     "foot_y": 0.853,
+     "x": 0.174
+    },
+    {
+     "head_top_y": 0.742,
+     "foot_y": 0.849,
+     "x": 0.233
+    },
+    {
+     "head_top_y": 0.746,
+     "foot_y": 0.805,
+     "x": 0.684
+    },
+    {
+     "head_top_y": 0.748,
+     "foot_y": 0.805,
+     "x": 0.708
+    },
+    {
+     "head_top_y": 0.75,
+     "foot_y": 0.804,
+     "x": 0.778
+    },
+    {
+     "head_top_y": 0.756,
+     "foot_y": 0.807,
+     "x": 0.802
+    }
+   ],
+   "horizon_people": 0.76,
+   "person_k": 1.215,
+   "cam_yaw_deg": 25,
+   "cam_conf": "medium",
+   "cam_reason": "The camera faces north-northeast toward the south facade of 西南一楼 (consistent with the alignment from 西南一楼南门 at SW to 西南一楼北门 at NE). Tall conifers of 黑松林 (NE) and 水杉林 (N) rise behind the roofline, while afternoon sunlight from the SW illuminates the left-facing side wall of the central pavilion and casts shadows to the right."
+  },
+  "depth": true,
+  "prev": "大学生活动中心",
+  "next": "大礼堂",
+  "links": [
+   {
+    "id": "明净楼",
+    "dist": 210,
+    "dx": -0.985,
+    "dz": -0.173
+   },
+   {
+    "id": "生态楼",
+    "dist": 224,
+    "dx": -0.902,
+    "dz": -0.432
+   },
+   {
+    "id": "西苑饮食广场",
+    "dist": 169,
+    "dx": -0.856,
+    "dz": 0.517
+   },
+   {
+    "id": "大学生活动中心",
+    "dist": 97,
+    "dx": 0.947,
+    "dz": -0.322
+   }
+  ]
+ },
+ {
+  "id": "大礼堂",
+  "name": "大礼堂",
+  "en": "Grand Auditorium (1962)",
+  "desc": "1962 年建成，采用装配整体式钢筋混凝土联方网架拱顶，跨度 40 米，大厅里没有一根柱子，曾被誉为\"远东第一跨\"。屋面的菱形网格极富韵律。",
+  "pos": [
+   -168.9,
+   -273.3
+  ],
+  "meta": {
+   "horizon_y": 0.72,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.915
+    ],
+    [
+     0.29,
+     0.885
+    ],
+    [
+     0.29,
+     0.87
+    ],
+    [
+     0.18,
+     0.805
+    ],
+    [
+     0.225,
+     0.778
+    ],
+    [
+     0.31,
+     0.815
+    ],
+    [
+     0.835,
+     0.762
+    ],
+    [
+     0.84,
+     0.755
+    ],
+    [
+     0.92,
+     0.768
+    ],
+    [
+     1.0,
+     0.775
+    ],
+    [
+     1.0,
+     0.845
+    ],
+    [
+     0.57,
+     0.855
+    ],
+    [
+     0.545,
+     0.915
+    ],
+    [
+     0.76,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.28,
+   "far_y": 0.755,
+   "person_h_far": 0.035,
+   "spawn": [
+    0.45,
+    0.9
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.736,
+     "foot_y": 0.806,
+     "x": 0.676
+    },
+    {
+     "head_top_y": 0.736,
+     "foot_y": 0.81,
+     "x": 0.689
+    },
+    {
+     "head_top_y": 0.726,
+     "foot_y": 0.764,
+     "x": 0.834
+    },
+    {
+     "head_top_y": 0.727,
+     "foot_y": 0.764,
+     "x": 0.84
+    },
+    {
+     "head_top_y": 0.732,
+     "foot_y": 0.793,
+     "x": 0.869
+    }
+   ],
+   "horizon_people": 0.72,
+   "person_k": 0.836,
+   "cam_yaw_deg": 25,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows the south-facing arched main entrance of 大礼堂 from its front-left (SSW) plaza, facing north-northeast (~25°). The left side of the facade is closer while the right side recedes toward the NE/E where a neighboring building appears behind trees, and pine trees from 黑松林 frame the southern foreground."
+  },
+  "depth": true,
+  "prev": "西南一楼",
+  "next": "水杉林",
+  "links": [
+   {
+    "id": "水杉林",
+    "dist": 120,
+    "dx": -0.075,
+    "dz": -0.997
+   },
+   {
+    "id": "大学生活动中心",
+    "dist": 115,
+    "dx": 0.1,
+    "dz": 0.995
+   },
+   {
+    "id": "下沉式广场",
+    "dist": 118,
+    "dx": 0.414,
+    "dz": 0.91
+   },
+   {
+    "id": "海洋学院",
+    "dist": 138,
+    "dx": 1.0,
+    "dz": 0.019
+   }
+  ]
+ },
+ {
+  "id": "水杉林",
+  "name": "水杉林",
+  "en": "Metasequoia Grove",
+  "desc": "笔直的水杉排成一片小树林，秋天会变成温暖的砖红色。",
+  "pos": [
+   -177.9,
+   -392.6
+  ],
+  "meta": {
+   "horizon_y": 0.808,
+   "walk_polygon": [
+    [
+     0.05,
+     1.0
+    ],
+    [
+     0.05,
+     0.95
+    ],
+    [
+     0.27,
+     0.9
+    ],
+    [
+     0.31,
+     0.85
+    ],
+    [
+     0.44,
+     0.84
+    ],
+    [
+     0.48,
+     0.815
+    ],
+    [
+     0.58,
+     0.82
+    ],
+    [
+     0.65,
+     0.86
+    ],
+    [
+     0.83,
+     0.86
+    ],
+    [
+     0.99,
+     0.85
+    ],
+    [
+     0.99,
+     0.88
+    ],
+    [
+     0.83,
+     0.88
+    ],
+    [
+     0.65,
+     0.88
+    ],
+    [
+     0.54,
+     0.88
+    ],
+    [
+     0.46,
+     0.94
+    ],
+    [
+     0.38,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.18,
+   "far_y": 0.815,
+   "person_h_far": 0.02,
+   "spawn": [
+    0.28,
+    0.95
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.806,
+     "foot_y": 0.842,
+     "x": 0.513
+    },
+    {
+     "head_top_y": 0.802,
+     "foot_y": 0.852,
+     "x": 0.533
+    },
+    {
+     "head_top_y": 0.802,
+     "foot_y": 0.852,
+     "x": 0.542
+    },
+    {
+     "head_top_y": 0.816,
+     "foot_y": 0.865,
+     "x": 0.865
+    },
+    {
+     "head_top_y": 0.814,
+     "foot_y": 0.867,
+     "x": 0.878
+    },
+    {
+     "head_top_y": 0.816,
+     "foot_y": 0.862,
+     "x": 0.892
+    },
+    {
+     "head_top_y": 0.824,
+     "foot_y": 0.853,
+     "x": 0.936
+    }
+   ],
+   "horizon_people": 0.808,
+   "person_k": 0.898,
+   "cam_yaw_deg": 165,
+   "cam_conf": "medium",
+   "cam_reason": "Facing south-southeast (165 deg) places the ivy-covered building on the left and the tall modern tower behind it toward the southeast (matching 西北一楼 at 64m SE with 海洋学院/瑞安楼 at 191-278m SE behind it), while the center-right dawn redwoods (水杉林) and open path align toward the south/southwest (大礼堂停车场/大礼堂 at 176 deg S obscured behind the trees, and 孔子像 to the SW) with warm afternoon sunlight coming from the west-southwest on the upper right."
+  },
+  "depth": true,
+  "prev": "大礼堂",
+  "next": "北苑食堂",
+  "links": [
+   {
+    "id": "大礼堂",
+    "dist": 120,
+    "dx": 0.075,
+    "dz": 0.997
+   },
+   {
+    "id": "北苑食堂",
+    "dist": 98,
+    "dx": 0.564,
+    "dz": -0.826
+   }
+  ]
+ },
+ {
+  "id": "北苑食堂",
+  "name": "北苑食堂",
+  "en": "",
+  "desc": "同济大学四平路校区的北苑食堂。",
+  "pos": [
+   -122.6,
+   -473.5
+  ],
+  "meta": {
+   "horizon_y": 0.815,
+   "walk_polygon": [
+    [
+     0.0,
+     0.91
+    ],
+    [
+     0.14,
+     0.88
+    ],
+    [
+     0.25,
+     0.89
+    ],
+    [
+     0.43,
+     0.88
+    ],
+    [
+     0.54,
+     0.9
+    ],
+    [
+     0.57,
+     0.94
+    ],
+    [
+     0.67,
+     0.94
+    ],
+    [
+     0.74,
+     0.91
+    ],
+    [
+     0.81,
+     0.95
+    ],
+    [
+     0.9,
+     0.94
+    ],
+    [
+     0.92,
+     0.89
+    ],
+    [
+     0.96,
+     0.89
+    ],
+    [
+     1.0,
+     0.95
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.37,
+     1.0
+    ],
+    [
+     0.33,
+     0.94
+    ],
+    [
+     0.17,
+     0.95
+    ],
+    [
+     0.08,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.185,
+   "far_y": 0.88,
+   "person_h_far": 0.065,
+   "spawn": [
+    0.48,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.824,
+     "foot_y": 0.872,
+     "x": 0.159
+    },
+    {
+     "head_top_y": 0.825,
+     "foot_y": 0.875,
+     "x": 0.166
+    },
+    {
+     "head_top_y": 0.815,
+     "foot_y": 0.925,
+     "x": 0.731
+    },
+    {
+     "head_top_y": 0.812,
+     "foot_y": 0.893,
+     "x": 0.916
+    },
+    {
+     "head_top_y": 0.806,
+     "foot_y": 0.891,
+     "x": 0.933
+    }
+   ],
+   "horizon_people": 0.815,
+   "person_k": 1.0,
+   "cam_yaw_deg": 310,
+   "cam_conf": "medium",
+   "cam_reason": "The camera looks northwest (around 310 deg) at the southeast corner of Beiyuan Canteen (北苑饮食广场). The longer south facade recedes to the left toward the plaza and adjacent 2-story New Beiyuan Canteen (新北苑食堂, 60m S) on the far left, while the east-facing glass staircase facade and vertical sign face the lawn and trees on the right toward Guokang Road (61m E), with a high-rise tower across Zhongshan North 2nd Road (62m N) visible in the upper-right background and morning sunlight coming from the east."
+  },
+  "depth": true,
+  "prev": "水杉林",
+  "next": "生态楼",
+  "links": [
+   {
+    "id": "水杉林",
+    "dist": 98,
+    "dx": -0.564,
+    "dz": 0.826
+   },
+   {
+    "id": "枕流",
+    "dist": 242,
+    "dx": 0.774,
+    "dz": 0.633
+   }
+  ]
+ },
+ {
+  "id": "生态楼",
+  "name": "生态楼",
+  "en": "",
+  "desc": "同济大学四平路校区的生态楼。",
+  "pos": [
+   -451.4,
+   -224.1
+  ],
+  "meta": {
+   "horizon_y": 0.825,
+   "walk_polygon": [
+    [
+     0.18,
+     1.0
+    ],
+    [
+     0.18,
+     0.96
+    ],
+    [
+     0.38,
+     0.955
+    ],
+    [
+     0.43,
+     0.97
+    ],
+    [
+     0.57,
+     0.96
+    ],
+    [
+     0.67,
+     0.93
+    ],
+    [
+     0.75,
+     0.895
+    ],
+    [
+     0.84,
+     0.865
+    ],
+    [
+     0.91,
+     0.855
+    ],
+    [
+     0.94,
+     0.89
+    ],
+    [
+     0.95,
+     0.96
+    ],
+    [
+     0.96,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.135,
+   "far_y": 0.855,
+   "person_h_far": 0.035,
+   "spawn": [
+    0.56,
+    0.98
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.825,
+     "foot_y": 0.896,
+     "x": 0.673
+    },
+    {
+     "head_top_y": 0.822,
+     "foot_y": 0.872,
+     "x": 0.728
+    },
+    {
+     "head_top_y": 0.823,
+     "foot_y": 0.869,
+     "x": 0.741
+    },
+    {
+     "head_top_y": 0.818,
+     "foot_y": 0.866,
+     "x": 0.849
+    }
+   ],
+   "horizon_people": 0.825,
+   "person_k": 1.055,
+   "cam_yaw_deg": 255,
+   "cam_conf": "medium",
+   "cam_reason": "Facing WSW (~255 deg), 生态楼 sits on the left/center (South side of the road) with its East end wall lit on the left and its North facade receding westward toward the right; 工程中心 (34m West) appears in the right background along the road, 明净楼 (61m South) is behind 生态楼 to the left, and the open trees/sky on the right face North toward 密云路."
+  },
+  "depth": true,
+  "prev": "北苑食堂",
+  "next": "明净楼",
+  "links": [
+   {
+    "id": "明净楼",
+    "dist": 61,
+    "dx": -0.079,
+    "dz": 0.997
+   },
+   {
+    "id": "西南一楼",
+    "dist": 224,
+    "dx": 0.902,
+    "dz": 0.432
+   }
+  ]
+ },
+ {
+  "id": "明净楼",
+  "name": "明净楼",
+  "en": "",
+  "desc": "同济大学四平路校区的明净楼。",
+  "pos": [
+   -456.2,
+   -163.6
+  ],
+  "meta": {
+   "horizon_y": 0.805,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.84
+    ],
+    [
+     0.16,
+     0.84
+    ],
+    [
+     0.33,
+     0.845
+    ],
+    [
+     0.38,
+     0.83
+    ],
+    [
+     0.56,
+     0.83
+    ],
+    [
+     0.64,
+     0.85
+    ],
+    [
+     0.68,
+     0.895
+    ],
+    [
+     0.8,
+     0.9
+    ],
+    [
+     0.92,
+     0.9
+    ],
+    [
+     0.92,
+     0.96
+    ],
+    [
+     1.0,
+     0.98
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.175,
+   "far_y": 0.83,
+   "person_h_far": 0.042,
+   "spawn": [
+    0.5,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.802,
+     "foot_y": 0.854,
+     "x": 0.348
+    },
+    {
+     "head_top_y": 0.787,
+     "foot_y": 0.834,
+     "x": 0.394
+    },
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.835,
+     "x": 0.538
+    },
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.835,
+     "x": 0.546
+    }
+   ],
+   "horizon_people": 0.805,
+   "person_k": 1.567,
+   "cam_yaw_deg": 335,
+   "cam_conf": "high",
+   "cam_reason": "The camera faces north-northwest at the south-facing main entrance of Mingjing Building (明净楼). Looking at the perspective, the right (east) end of the building is closer and the left (west) end recedes toward the northwest (near 工程中心), while 生态楼 (61m north) sits directly behind the building. The bike parking island is in the left foreground and the stone sign, wheelchair ramp, and camphor trees sit on the right (east) side."
+  },
+  "depth": true,
+  "prev": "生态楼",
+  "next": "西苑饮食广场",
+  "links": [
+   {
+    "id": "生态楼",
+    "dist": 61,
+    "dx": 0.079,
+    "dz": -0.997
+   },
+   {
+    "id": "西苑饮食广场",
+    "dist": 139,
+    "dx": 0.453,
+    "dz": 0.892
+   },
+   {
+    "id": "西南一楼",
+    "dist": 210,
+    "dx": 0.985,
+    "dz": 0.173
+   }
+  ]
+ },
+ {
+  "id": "西苑饮食广场",
+  "name": "西苑饮食广场",
+  "en": "",
+  "desc": "同济大学四平路校区的西苑饮食广场。",
+  "pos": [
+   -393.4,
+   -39.9
+  ],
+  "meta": {
+   "horizon_y": 0.82,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.915
+    ],
+    [
+     0.12,
+     0.915
+    ],
+    [
+     0.25,
+     0.905
+    ],
+    [
+     0.38,
+     0.905
+    ],
+    [
+     0.43,
+     0.91
+    ],
+    [
+     0.56,
+     0.89
+    ],
+    [
+     0.62,
+     0.875
+    ],
+    [
+     0.65,
+     0.875
+    ],
+    [
+     0.66,
+     0.905
+    ],
+    [
+     0.73,
+     0.905
+    ],
+    [
+     0.78,
+     0.92
+    ],
+    [
+     0.87,
+     0.915
+    ],
+    [
+     0.95,
+     0.935
+    ],
+    [
+     1.0,
+     0.935
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.19,
+   "far_y": 0.875,
+   "person_h_far": 0.042,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.818,
+     "foot_y": 0.943,
+     "x": 0.148
+    },
+    {
+     "head_top_y": 0.811,
+     "foot_y": 0.949,
+     "x": 0.168
+    },
+    {
+     "head_top_y": 0.832,
+     "foot_y": 0.916,
+     "x": 0.394
+    },
+    {
+     "head_top_y": 0.827,
+     "foot_y": 0.918,
+     "x": 0.405
+    },
+    {
+     "head_top_y": 0.84,
+     "foot_y": 0.896,
+     "x": 0.634
+    },
+    {
+     "head_top_y": 0.817,
+     "foot_y": 0.946,
+     "x": 0.748
+    },
+    {
+     "head_top_y": 0.826,
+     "foot_y": 0.875,
+     "x": 0.832
+    },
+    {
+     "head_top_y": 0.822,
+     "foot_y": 0.957,
+     "x": 0.908
+    },
+    {
+     "head_top_y": 0.811,
+     "foot_y": 0.957,
+     "x": 0.937
+    }
+   ],
+   "horizon_people": 0.82,
+   "person_k": 0.985,
+   "cam_yaw_deg": 330,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands on the plaza/road southeast of Xiyuan Dining Plaza looking NNW (~330°). The foreground path runs SW-to-NE (connecting Southwest Gate at SW 151m on the left to Xinan Building 1 at NE 59° 169m on the right). The canteen's main stairs and corridor facade face S/SSW toward the road, the vertical '西苑饮食广场' sign and cylindrical stairwell face E/ESE toward the campus interior and Souvenir Shop (40m SE), and the tall conifers on the right align with the wooded green space toward Shengtai Building (193m N) and Xinan Building 1 (169m NE)."
+  },
+  "depth": true,
+  "prev": "明净楼",
+  "next": "中德学部",
+  "links": [
+   {
+    "id": "明净楼",
+    "dist": 139,
+    "dx": -0.453,
+    "dz": -0.892
+   },
+   {
+    "id": "人文学院",
+    "dist": 301,
+    "dx": 0.688,
+    "dz": 0.725
+   },
+   {
+    "id": "西南一楼",
+    "dist": 169,
+    "dx": 0.856,
+    "dz": -0.517
+   }
+  ]
+ },
+ {
+  "id": "中德学部",
+  "name": "中德大楼",
+  "en": "",
+  "desc": "同济大学四平路校区的中德大楼。",
+  "pos": [
+   -164.5,
+   149.1
+  ],
+  "meta": {
+   "horizon_y": 0.83,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.91
+    ],
+    [
+     0.14,
+     0.892
+    ],
+    [
+     0.26,
+     0.875
+    ],
+    [
+     0.33,
+     0.855
+    ],
+    [
+     0.42,
+     0.865
+    ],
+    [
+     0.52,
+     0.878
+    ],
+    [
+     0.62,
+     0.882
+    ],
+    [
+     0.68,
+     0.888
+    ],
+    [
+     0.75,
+     0.908
+    ],
+    [
+     0.88,
+     0.928
+    ],
+    [
+     1.0,
+     0.948
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.162,
+   "far_y": 0.855,
+   "person_h_far": 0.023,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.822,
+     "foot_y": 0.892,
+     "x": 0.145
+    },
+    {
+     "head_top_y": 0.819,
+     "foot_y": 0.895,
+     "x": 0.157
+    },
+    {
+     "head_top_y": 0.826,
+     "foot_y": 0.858,
+     "x": 0.331
+    },
+    {
+     "head_top_y": 0.828,
+     "foot_y": 0.867,
+     "x": 0.398
+    },
+    {
+     "head_top_y": 0.826,
+     "foot_y": 0.867,
+     "x": 0.405
+    },
+    {
+     "head_top_y": 0.832,
+     "foot_y": 0.871,
+     "x": 0.451
+    },
+    {
+     "head_top_y": 0.831,
+     "foot_y": 0.871,
+     "x": 0.46
+    }
+   ],
+   "horizon_people": 0.83,
+   "person_k": 1.108,
+   "cam_yaw_deg": 330,
+   "cam_conf": "medium",
+   "cam_reason": "The camera stands near the South Gate / Cherry Blossom Avenue (SE/SSE of the building) facing NNW (~330 deg), placing the main gridded facade and curved white podium on the left-front (facing SW/WSW toward Humanities Building and Chifeng Rd), the narrow end wall on the right-front with the modern gray/glass German Library (23m E) visible behind it on the right, and afternoon sunlight illuminating from the left (WSW)."
+  },
+  "depth": true,
+  "prev": "西苑饮食广场",
+  "next": "人文学院",
+  "links": [
+   {
+    "id": "人文学院",
+    "dist": 37,
+    "dx": -0.6,
+    "dz": 0.8
+   },
+   {
+    "id": "樱花大道",
+    "dist": 41,
+    "dx": 0.852,
+    "dz": 0.524
+   }
+  ]
+ },
+ {
+  "id": "人文学院",
+  "name": "人文学院",
+  "en": "",
+  "desc": "同济大学四平路校区的人文学院。",
+  "pos": [
+   -186.4,
+   178.3
+  ],
+  "meta": {
+   "horizon_y": 0.765,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.975
+    ],
+    [
+     0.23,
+     0.96
+    ],
+    [
+     0.555,
+     0.865
+    ],
+    [
+     0.635,
+     0.835
+    ],
+    [
+     0.64,
+     0.82
+    ],
+    [
+     0.57,
+     0.745
+    ],
+    [
+     0.64,
+     0.75
+    ],
+    [
+     0.75,
+     0.81
+    ],
+    [
+     0.83,
+     0.81
+    ],
+    [
+     0.84,
+     0.765
+    ],
+    [
+     0.96,
+     0.765
+    ],
+    [
+     1.0,
+     0.81
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.242,
+   "far_y": 0.745,
+   "person_h_far": 0.048,
+   "spawn": [
+    0.52,
+    0.92
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.703,
+     "foot_y": 0.746,
+     "x": 0.611
+    },
+    {
+     "head_top_y": 0.706,
+     "foot_y": 0.749,
+     "x": 0.621
+    },
+    {
+     "head_top_y": 0.733,
+     "foot_y": 0.778,
+     "x": 0.66
+    },
+    {
+     "head_top_y": 0.754,
+     "foot_y": 0.829,
+     "x": 0.701
+    },
+    {
+     "head_top_y": 0.761,
+     "foot_y": 0.818,
+     "x": 0.792
+    },
+    {
+     "head_top_y": 0.76,
+     "foot_y": 0.818,
+     "x": 0.801
+    },
+    {
+     "head_top_y": 0.743,
+     "foot_y": 0.778,
+     "x": 0.904
+    },
+    {
+     "head_top_y": 0.748,
+     "foot_y": 0.796,
+     "x": 0.946
+    }
+   ],
+   "horizon_people": 0.765,
+   "person_k": 1.133,
+   "cam_yaw_deg": 32,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands on the southern/southwestern plaza near Chifeng Road (SW) looking north-northeast toward the Humanities Building (Yuntong Building): the rock inscribed '人文学院' and the main wing are on the left-center, while the cylindrical rotunda and neighboring buildings toward 中德学部 (37° NE, 37m) and 德文图书馆 (NE, 52m) appear to the right, with the plaza opening eastward toward 爱校路 (E, 57m)."
+  },
+  "depth": true,
+  "prev": "中德学部",
+  "next": "樱花大道",
+  "links": [
+   {
+    "id": "西苑饮食广场",
+    "dist": 301,
+    "dx": -0.688,
+    "dz": -0.725
+   },
+   {
+    "id": "中德学部",
+    "dist": 37,
+    "dx": 0.6,
+    "dz": -0.8
+   }
+  ]
+ },
+ {
+  "id": "樱花大道",
+  "name": "樱花大道",
+  "en": "Sakura Avenue · 爱校路",
+  "desc": "每年三四月，爱校路两旁的樱花开成一条粉色隧道，风一吹，花瓣像雪一样落在肩头。",
+  "pos": [
+   -129.7,
+   170.5
+  ],
+  "meta": {
+   "horizon_y": 0.79,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.935
+    ],
+    [
+     0.15,
+     0.895
+    ],
+    [
+     0.3,
+     0.858
+    ],
+    [
+     0.42,
+     0.825
+    ],
+    [
+     0.49,
+     0.805
+    ],
+    [
+     0.53,
+     0.795
+    ],
+    [
+     0.585,
+     0.795
+    ],
+    [
+     0.62,
+     0.815
+    ],
+    [
+     0.68,
+     0.855
+    ],
+    [
+     0.76,
+     0.915
+    ],
+    [
+     0.865,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.24,
+   "far_y": 0.795,
+   "person_h_far": 0.025,
+   "spawn": [
+    0.5,
+    0.93
+   ],
+   "sakura": true,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.776,
+     "foot_y": 0.858,
+     "x": 0.556
+    },
+    {
+     "head_top_y": 0.781,
+     "foot_y": 0.838,
+     "x": 0.597
+    },
+    {
+     "head_top_y": 0.779,
+     "foot_y": 0.84,
+     "x": 0.608
+    },
+    {
+     "head_top_y": 0.758,
+     "foot_y": 0.903,
+     "x": 0.635
+    },
+    {
+     "head_top_y": 0.768,
+     "foot_y": 0.902,
+     "x": 0.656
+    }
+   ],
+   "horizon_people": 0.79,
+   "person_k": 1.206,
+   "cam_yaw_deg": 30,
+   "cam_conf": "high",
+   "cam_reason": "The painting looks straight down the long cherry-blossom-lined avenue (爱校路/樱花大道), which extends toward the NE (259m) away from the nearby South Gate in the SW (63m). Facing NNE (~30°), the white multi-story academic building on the left corresponds to 德文图书馆/中德学部 (NW, 22–41m), while the fenced sports courts on the right align with the athletic/medical zone toward the E/SE (医学楼, 游泳馆, 小足球场)."
+  },
+  "depth": true,
+  "prev": "人文学院",
+  "next": "医学楼",
+  "links": [
+   {
+    "id": "中德学部",
+    "dist": 41,
+    "dx": -0.852,
+    "dz": -0.524
+   },
+   {
+    "id": "医学楼",
+    "dist": 75,
+    "dx": 0.963,
+    "dz": -0.269
+   }
+  ]
+ },
+ {
+  "id": "医学楼",
+  "name": "医学楼",
+  "en": "",
+  "desc": "同济大学四平路校区的医学楼。",
+  "pos": [
+   -57.3,
+   150.3
+  ],
+  "meta": {
+   "horizon_y": 0.825,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.89
+    ],
+    [
+     0.13,
+     0.865
+    ],
+    [
+     0.22,
+     0.865
+    ],
+    [
+     0.31,
+     0.875
+    ],
+    [
+     0.31,
+     0.935
+    ],
+    [
+     0.465,
+     0.935
+    ],
+    [
+     0.465,
+     0.86
+    ],
+    [
+     0.5,
+     0.84
+    ],
+    [
+     0.52,
+     0.79
+    ],
+    [
+     0.55,
+     0.79
+    ],
+    [
+     0.57,
+     0.845
+    ],
+    [
+     0.64,
+     0.865
+    ],
+    [
+     0.72,
+     0.86
+    ],
+    [
+     0.76,
+     0.885
+    ],
+    [
+     0.91,
+     0.885
+    ],
+    [
+     1.0,
+     0.895
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.185,
+   "far_y": 0.79,
+   "person_h_far": 0.03,
+   "spawn": [
+    0.6,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.822,
+     "foot_y": 0.916,
+     "x": 0.072
+    },
+    {
+     "head_top_y": 0.822,
+     "foot_y": 0.916,
+     "x": 0.089
+    },
+    {
+     "head_top_y": 0.824,
+     "foot_y": 0.88,
+     "x": 0.135
+    },
+    {
+     "head_top_y": 0.818,
+     "foot_y": 0.888,
+     "x": 0.184
+    },
+    {
+     "head_top_y": 0.821,
+     "foot_y": 0.869,
+     "x": 0.491
+    },
+    {
+     "head_top_y": 0.829,
+     "foot_y": 0.868,
+     "x": 0.5
+    },
+    {
+     "head_top_y": 0.777,
+     "foot_y": 0.804,
+     "x": 0.529
+    },
+    {
+     "head_top_y": 0.808,
+     "foot_y": 0.847,
+     "x": 0.534
+    },
+    {
+     "head_top_y": 0.818,
+     "foot_y": 0.903,
+     "x": 0.564
+    },
+    {
+     "head_top_y": 0.825,
+     "foot_y": 0.876,
+     "x": 0.625
+    },
+    {
+     "head_top_y": 0.822,
+     "foot_y": 0.873,
+     "x": 0.713
+    }
+   ],
+   "horizon_people": 0.825,
+   "person_k": 1.048,
+   "cam_yaw_deg": 25,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands on the south-southwest lawn looking north-northeast (~25°) at the south-facing main facade of 医学楼. On the left, the shaded west side wall and the north-south campus path run northward past trees toward 干训楼/肯德基 (NW) and 德文图书馆 (W). In the center is the sunlit south facade with green window frames, colonnade, and entrance steps; on the right are the protruding east wing, lawn, and display aircraft, with 游泳馆 (144° SE) off-frame to the right-rear. Morning sunlight from the southeast illuminates the south facade and casts shadows to the left (west)."
+  },
+  "depth": true,
+  "prev": "樱花大道",
+  "next": "游泳馆",
+  "links": [
+   {
+    "id": "樱花大道",
+    "dist": 75,
+    "dx": -0.963,
+    "dz": 0.269
+   },
+   {
+    "id": "测绘学院",
+    "dist": 197,
+    "dx": 0.446,
+    "dz": -0.895
+   },
+   {
+    "id": "游泳馆",
+    "dist": 59,
+    "dx": 0.583,
+    "dz": 0.813
+   }
+  ]
+ },
+ {
+  "id": "游泳馆",
+  "name": "游泳馆",
+  "en": "",
+  "desc": "同济大学四平路校区的游泳馆。",
+  "pos": [
+   -23.1,
+   198.0
+  ],
+  "meta": {
+   "horizon_y": 0.748,
+   "walk_polygon": [
+    [
+     0.13,
+     1.0
+    ],
+    [
+     0.24,
+     0.95
+    ],
+    [
+     0.27,
+     0.91
+    ],
+    [
+     0.2,
+     0.83
+    ],
+    [
+     0.1,
+     0.76
+    ],
+    [
+     0.15,
+     0.76
+    ],
+    [
+     0.28,
+     0.78
+    ],
+    [
+     0.5,
+     0.84
+    ],
+    [
+     0.73,
+     0.83
+    ],
+    [
+     0.93,
+     0.77
+    ],
+    [
+     0.92,
+     0.81
+    ],
+    [
+     0.83,
+     0.89
+    ],
+    [
+     0.7,
+     0.95
+    ],
+    [
+     0.59,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.265,
+   "far_y": 0.76,
+   "person_h_far": 0.028,
+   "spawn": [
+    0.42,
+    0.92
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.748,
+     "foot_y": 0.775,
+     "x": 0.118
+    },
+    {
+     "head_top_y": 0.747,
+     "foot_y": 0.778,
+     "x": 0.135
+    },
+    {
+     "head_top_y": 0.743,
+     "foot_y": 0.81,
+     "x": 0.165
+    },
+    {
+     "head_top_y": 0.749,
+     "foot_y": 0.835,
+     "x": 0.812
+    }
+   ],
+   "horizon_people": 0.748,
+   "person_k": 1.017,
+   "cam_yaw_deg": 315,
+   "cam_conf": "high",
+   "cam_reason": "Camera stands at the SE corner of the East-West oriented Swimming Pool facing NW (315 deg): the long curved South facade and main East-West campus road recede to the left (West toward 校医院 82m W and 南门 137m W), the flat East gable wall with diagonal slit windows and the North-South path go to the right (North/NE toward 青年楼 193m N and 解放楼 148m NE), and 医学楼 (59m NW, 324 deg) with taller buildings appears behind the pool on the center-left, consistent with afternoon SW sun lighting the South facade and shading the East gable."
+  },
+  "depth": true,
+  "prev": "医学楼",
+  "next": "129体育馆",
+  "links": [
+   {
+    "id": "医学楼",
+    "dist": 59,
+    "dx": -0.583,
+    "dz": -0.813
+   },
+   {
+    "id": "129体育馆",
+    "dist": 142,
+    "dx": 0.957,
+    "dz": 0.291
+   }
+  ]
+ },
+ {
+  "id": "129体育馆",
+  "name": "一二九体育馆",
+  "en": "",
+  "desc": "同济大学四平路校区的一二九体育馆。",
+  "pos": [
+   112.9,
+   239.3
+  ],
+  "meta": {
+   "horizon_y": 0.735,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.795
+    ],
+    [
+     0.135,
+     0.795
+    ],
+    [
+     0.135,
+     0.815
+    ],
+    [
+     0.37,
+     0.884
+    ],
+    [
+     0.6,
+     0.88
+    ],
+    [
+     0.785,
+     0.832
+    ],
+    [
+     0.84,
+     0.822
+    ],
+    [
+     0.88,
+     0.815
+    ],
+    [
+     0.945,
+     0.815
+    ],
+    [
+     0.935,
+     0.9
+    ],
+    [
+     0.97,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.24,
+   "far_y": 0.795,
+   "person_h_far": 0.04,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.756,
+     "foot_y": 0.788,
+     "x": 0.055
+    },
+    {
+     "head_top_y": 0.755,
+     "foot_y": 0.788,
+     "x": 0.062
+    },
+    {
+     "head_top_y": 0.753,
+     "foot_y": 0.824,
+     "x": 0.1
+    },
+    {
+     "head_top_y": 0.757,
+     "foot_y": 0.826,
+     "x": 0.128
+    }
+   ],
+   "horizon_people": 0.735,
+   "person_k": 0.69,
+   "cam_yaw_deg": 42,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands near the southwest corner of 一二九体育馆 looking northeast (~42°). The building's west wall recedes toward the north on the left, with northern campus buildings (such as the high-rise/complex in the N/NNE direction) in the left background, while the south facade recedes toward the east on the right, revealing the red running track of 一二九足球场/129运动场 (located east/southeast of the gymnasium) along the far right edge."
+  },
+  "depth": true,
+  "prev": "游泳馆",
+  "next": "129运动场",
+  "links": [
+   {
+    "id": "游泳馆",
+    "dist": 142,
+    "dx": -0.957,
+    "dz": -0.291
+   },
+   {
+    "id": "数学科学院",
+    "dist": 163,
+    "dx": 0.522,
+    "dz": -0.853
+   },
+   {
+    "id": "一二九礼堂",
+    "dist": 153,
+    "dx": 0.855,
+    "dz": -0.518
+   },
+   {
+    "id": "129运动场",
+    "dist": 85,
+    "dx": 0.876,
+    "dz": 0.483
+   }
+  ]
+ },
+ {
+  "id": "129运动场",
+  "name": "一二九运动场",
+  "en": "\"129\" Sports Ground",
+  "desc": "红色跑道与绿茵场，傍晚满是夜跑和踢球的人。",
+  "pos": [
+   187.5,
+   280.4
+  ],
+  "meta": {
+   "horizon_y": 0.45,
+   "walk_polygon": [
+    [
+     0.19,
+     0.73
+    ],
+    [
+     0.26,
+     0.68
+    ],
+    [
+     0.42,
+     0.61
+    ],
+    [
+     0.57,
+     0.55
+    ],
+    [
+     0.63,
+     0.52
+    ],
+    [
+     0.73,
+     0.52
+    ],
+    [
+     0.84,
+     0.55
+    ],
+    [
+     0.92,
+     0.6
+    ],
+    [
+     0.91,
+     0.67
+    ],
+    [
+     0.84,
+     0.77
+    ],
+    [
+     0.74,
+     0.85
+    ],
+    [
+     0.62,
+     0.88
+    ],
+    [
+     0.58,
+     0.79
+    ],
+    [
+     0.5,
+     0.78
+    ],
+    [
+     0.45,
+     0.85
+    ],
+    [
+     0.44,
+     0.94
+    ],
+    [
+     0.33,
+     0.92
+    ],
+    [
+     0.23,
+     0.86
+    ],
+    [
+     0.19,
+     0.8
+    ]
+   ],
+   "person_h_bottom": 0.055,
+   "far_y": 0.52,
+   "person_h_far": 0.01,
+   "spawn": [
+    0.4,
+    0.86
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.727,
+     "foot_y": 0.761,
+     "x": 0.198
+    },
+    {
+     "head_top_y": 0.729,
+     "foot_y": 0.761,
+     "x": 0.207
+    },
+    {
+     "head_top_y": 0.725,
+     "foot_y": 0.758,
+     "x": 0.215
+    },
+    {
+     "head_top_y": 0.655,
+     "foot_y": 0.68,
+     "x": 0.219
+    },
+    {
+     "head_top_y": 0.656,
+     "foot_y": 0.68,
+     "x": 0.224
+    },
+    {
+     "head_top_y": 0.713,
+     "foot_y": 0.742,
+     "x": 0.296
+    },
+    {
+     "head_top_y": 0.813,
+     "foot_y": 0.844,
+     "x": 0.34
+    },
+    {
+     "head_top_y": 0.83,
+     "foot_y": 0.865,
+     "x": 0.376
+    },
+    {
+     "head_top_y": 0.834,
+     "foot_y": 0.868,
+     "x": 0.388
+    },
+    {
+     "head_top_y": 0.692,
+     "foot_y": 0.718,
+     "x": 0.842
+    },
+    {
+     "head_top_y": 0.693,
+     "foot_y": 0.719,
+     "x": 0.848
+    },
+    {
+     "head_top_y": 0.761,
+     "foot_y": 0.784,
+     "x": 0.841
+    },
+    {
+     "head_top_y": 0.55,
+     "foot_y": 0.566,
+     "x": 0.495
+    },
+    {
+     "head_top_y": 0.515,
+     "foot_y": 0.529,
+     "x": 0.627
+    },
+    {
+     "head_top_y": 0.514,
+     "foot_y": 0.528,
+     "x": 0.635
+    }
+   ],
+   "horizon_people": 0.39,
+   "cam_yaw_deg": 340,
+   "cam_conf": "high",
+   "cam_reason": "The 129 Gymnasium with its grandstand and rooftop tennis courts (map direction NW 299°) is on the left side of the frame, the football field (N) extends from bottom-left toward center-right, and the tall campus buildings and flagpole toward the NE (25°-45°) appear on the right, indicating the camera faces North-Northwest (~340°)."
+  },
+  "depth": true,
+  "prev": "129体育馆",
+  "next": "一二九礼堂",
+  "links": [
+   {
+    "id": "129体育馆",
+    "dist": 85,
+    "dx": -0.876,
+    "dz": -0.483
+   },
+   {
+    "id": "一二九礼堂",
+    "dist": 133,
+    "dx": 0.422,
+    "dz": -0.906
+   }
+  ]
+ },
+ {
+  "id": "一二九礼堂",
+  "name": "一二九礼堂",
+  "en": "\"Yi-Er-Jiu\" Auditorium",
+  "desc": "坡顶红砖的老礼堂，始建于 1942 年，因 1948 年的\"一·二九\"学生运动而得名，四周是浓荫蔽日的一二九纪念园。",
+  "pos": [
+   243.5,
+   160.2
+  ],
+  "meta": {
+   "horizon_y": 0.765,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.805
+    ],
+    [
+     0.055,
+     0.815
+    ],
+    [
+     0.25,
+     0.895
+    ],
+    [
+     0.4,
+     0.872
+    ],
+    [
+     0.46,
+     0.892
+    ],
+    [
+     0.66,
+     0.855
+    ],
+    [
+     0.76,
+     0.83
+    ],
+    [
+     0.84,
+     0.82
+    ],
+    [
+     0.87,
+     0.825
+    ],
+    [
+     0.85,
+     0.875
+    ],
+    [
+     1.0,
+     0.915
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.22,
+   "far_y": 0.805,
+   "person_h_far": 0.018,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.786,
+     "foot_y": 0.882,
+     "x": 0.581
+    },
+    {
+     "head_top_y": 0.784,
+     "foot_y": 0.88,
+     "x": 0.601
+    }
+   ],
+   "horizon_people": 0.765,
+   "person_k": 0.828,
+   "cam_yaw_deg": 45,
+   "cam_conf": "medium",
+   "cam_reason": "The camera stands on the southwest stone plaza of the 129 Memorial Garden looking northeast (approx. 45 degrees) at the front-left corner of 129 Auditorium. The long auditorium hall and glass side corridor recede to the left (north-northeast toward Jiaoxue South Building and School of Mathematical Sciences off-frame left), while the glass entrance foyer and the attached three-story annex extend to the right (east-southeast toward the Sino-French Center off-frame right), consistent with late-morning southern sunlight casting shadows toward the front-left."
+  },
+  "depth": true,
+  "prev": "129运动场",
+  "next": "中法中心",
+  "links": [
+   {
+    "id": "129体育馆",
+    "dist": 153,
+    "dx": -0.855,
+    "dz": 0.518
+   },
+   {
+    "id": "数学科学院",
+    "dist": 75,
+    "dx": -0.606,
+    "dz": -0.796
+   },
+   {
+    "id": "129运动场",
+    "dist": 133,
+    "dx": -0.422,
+    "dz": 0.906
+   },
+   {
+    "id": "中法中心",
+    "dist": 62,
+    "dx": 0.94,
+    "dz": 0.342
+   }
+  ]
+ },
+ {
+  "id": "中法中心",
+  "name": "中法中心",
+  "en": "Sino-French Center (2006)",
+  "desc": "2006 年落成，张斌、周蔚设计。教学部分包裹着自然锈蚀的耐候钢板，办公部分是混凝土挂板，两种材质穿插交织，隐喻中法文化的交融。",
+  "pos": [
+   301.8,
+   181.4
+  ],
+  "meta": {
+   "horizon_y": 0.815,
+   "walk_polygon": [
+    [
+     0.25,
+     1.0
+    ],
+    [
+     0.24,
+     0.93
+    ],
+    [
+     0.15,
+     0.91
+    ],
+    [
+     0.15,
+     0.865
+    ],
+    [
+     0.39,
+     0.895
+    ],
+    [
+     0.55,
+     0.865
+    ],
+    [
+     0.62,
+     0.86
+    ],
+    [
+     0.71,
+     0.845
+    ],
+    [
+     0.78,
+     0.84
+    ],
+    [
+     0.87,
+     0.865
+    ],
+    [
+     0.85,
+     0.91
+    ],
+    [
+     0.8,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.175,
+   "far_y": 0.84,
+   "person_h_far": 0.022,
+   "spawn": [
+    0.57,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.837,
+     "foot_y": 0.901,
+     "x": 0.622
+    },
+    {
+     "head_top_y": 0.84,
+     "foot_y": 0.896,
+     "x": 0.643
+    }
+   ],
+   "horizon_people": 0.815,
+   "person_k": 0.718,
+   "cam_yaw_deg": 30,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands on the south-southwest lawn looking north-northeast (approx. 30 deg). The Corten steel teaching wing is on the left (west side) with its west-facing finned facade in shadow and its south-southeast triangular wall brightly lit by morning sun, while the cantilevered concrete office wing extends to the right toward Siping Road (northeast). Trees and a faint building silhouette on the far left correspond to the direction of 129 Auditorium (WNW)."
+  },
+  "depth": true,
+  "prev": "一二九礼堂",
+  "next": "数学科学院",
+  "links": [
+   {
+    "id": "一二九礼堂",
+    "dist": 62,
+    "dx": -0.94,
+    "dz": -0.342
+   },
+   {
+    "id": "设计创意学院",
+    "dist": 172,
+    "dx": 0.895,
+    "dz": -0.447
+   }
+  ]
+ },
+ {
+  "id": "数学科学院",
+  "name": "数学科学院",
+  "en": "",
+  "desc": "同济大学四平路校区的数学科学院。",
+  "pos": [
+   197.9,
+   100.3
+  ],
+  "meta": {
+   "horizon_y": 0.82,
+   "walk_polygon": [
+    [
+     0.22,
+     1.0
+    ],
+    [
+     0.24,
+     0.96
+    ],
+    [
+     0.38,
+     0.94
+    ],
+    [
+     0.52,
+     0.91
+    ],
+    [
+     0.65,
+     0.9
+    ],
+    [
+     0.66,
+     0.875
+    ],
+    [
+     0.75,
+     0.865
+    ],
+    [
+     0.77,
+     0.875
+    ],
+    [
+     0.89,
+     0.88
+    ],
+    [
+     1.0,
+     0.888
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.185,
+   "far_y": 0.865,
+   "person_h_far": 0.068,
+   "spawn": [
+    0.55,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.805,
+     "foot_y": 0.867,
+     "x": 0.919
+    },
+    {
+     "head_top_y": 0.805,
+     "foot_y": 0.868,
+     "x": 0.946
+    }
+   ],
+   "horizon_people": 0.82,
+   "person_k": 1.316,
+   "cam_yaw_deg": 42,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands on the lawn southwest of the School of Mathematical Sciences (Zhiyuan Building) looking northeast (~42 deg) toward its south-facing red-brick facade and central portico. The west-facing return wall and left sides of the trees receive warm afternoon sunlight from the west-southwest, the left wing extends toward the northwest (near Xueyuan Dining Plaza), and the paved path and open lawn stretch east-southeast toward 129 Auditorium."
+  },
+  "depth": true,
+  "prev": "中法中心",
+  "next": "学苑饮食广场",
+  "links": [
+   {
+    "id": "学苑饮食广场",
+    "dist": 145,
+    "dx": -0.802,
+    "dz": -0.598
+   },
+   {
+    "id": "129体育馆",
+    "dist": 163,
+    "dx": -0.522,
+    "dz": 0.853
+   },
+   {
+    "id": "教学南楼",
+    "dist": 86,
+    "dx": 0.145,
+    "dz": -0.989
+   },
+   {
+    "id": "一二九礼堂",
+    "dist": 75,
+    "dx": 0.606,
+    "dz": 0.796
+   }
+  ]
+ },
+ {
+  "id": "学苑饮食广场",
+  "name": "学苑饮食广场",
+  "en": "Xueyuan Canteen",
+  "desc": "同济人的大食堂之一，饭点时人声鼎沸。",
+  "pos": [
+   82.0,
+   13.9
+  ],
+  "meta": {
+   "horizon_y": 0.76,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.845
+    ],
+    [
+     0.05,
+     0.84
+    ],
+    [
+     0.11,
+     0.83
+    ],
+    [
+     0.23,
+     0.84
+    ],
+    [
+     0.24,
+     0.895
+    ],
+    [
+     0.45,
+     0.89
+    ],
+    [
+     0.68,
+     0.88
+    ],
+    [
+     0.86,
+     0.865
+    ],
+    [
+     0.89,
+     0.84
+    ],
+    [
+     0.93,
+     0.83
+    ],
+    [
+     0.8,
+     0.895
+    ],
+    [
+     0.6,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.25,
+   "far_y": 0.83,
+   "person_h_far": 0.085,
+   "spawn": [
+    0.45,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.751,
+     "foot_y": 0.875,
+     "x": 0.114
+    },
+    {
+     "head_top_y": 0.752,
+     "foot_y": 0.848,
+     "x": 0.869
+    },
+    {
+     "head_top_y": 0.756,
+     "foot_y": 0.836,
+     "x": 0.924
+    }
+   ],
+   "horizon_people": 0.76,
+   "person_k": 1.078,
+   "cam_yaw_deg": 190,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows the north-facing main entrance portico of Xueyuan Dining Plaza (学苑饮食广场 TONGJI) viewed from near South Avenue (南大道, 38m NE), so the camera faces south-southwest (~190 deg) with the taller east wing on the left (toward 南北楼, 128m E) and the ramp, trees, and grassy slope on the right (toward 青年楼, 46m W and 解放楼, 65m SW)."
+  },
+  "depth": true,
+  "prev": "数学科学院",
+  "next": "测绘学院",
+  "links": [
+   {
+    "id": "测绘学院",
+    "dist": 65,
+    "dx": -0.793,
+    "dz": -0.61
+   },
+   {
+    "id": "数学科学院",
+    "dist": 145,
+    "dx": 0.802,
+    "dz": 0.598
+   },
+   {
+    "id": "教学南楼",
+    "dist": 128,
+    "dx": 1.0,
+    "dz": 0.009
+   }
+  ]
+ },
+ {
+  "id": "测绘学院",
+  "name": "测绘与地理信息学院",
+  "en": "",
+  "desc": "同济大学四平路校区的测绘与地理信息学院。",
+  "pos": [
+   30.4,
+   -25.8
+  ],
+  "meta": {
+   "horizon_y": 0.79,
+   "walk_polygon": [
+    [
+     0.13,
+     1.0
+    ],
+    [
+     0.08,
+     0.91
+    ],
+    [
+     0.06,
+     0.85
+    ],
+    [
+     0.22,
+     0.835
+    ],
+    [
+     0.42,
+     0.84
+    ],
+    [
+     0.53,
+     0.85
+    ],
+    [
+     0.62,
+     0.84
+    ],
+    [
+     0.76,
+     0.85
+    ],
+    [
+     0.89,
+     0.85
+    ],
+    [
+     0.95,
+     0.88
+    ],
+    [
+     0.89,
+     0.94
+    ],
+    [
+     0.88,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.195,
+   "far_y": 0.835,
+   "person_h_far": 0.03,
+   "spawn": [
+    0.5,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.785,
+     "foot_y": 0.856,
+     "x": 0.483
+    },
+    {
+     "head_top_y": 0.784,
+     "foot_y": 0.87,
+     "x": 0.725
+    },
+    {
+     "head_top_y": 0.793,
+     "foot_y": 0.903,
+     "x": 0.848
+    },
+    {
+     "head_top_y": 0.792,
+     "foot_y": 0.906,
+     "x": 0.875
+    }
+   ],
+   "horizon_people": 0.79,
+   "person_k": 1.029,
+   "cam_yaw_deg": 320,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows the Surveying and Geoinformatics Building (测绘馆) from its south-eastern lawn looking northwest (~320°). The long sun-shaded south facade extends toward the left (west/southwest), the main entrance tower sits in the center-right, and the east-facing gable wall bearing the vertical '测绘馆' sign is visible on the right (northeast/east, toward 南大道 and 空间信息科学及可持续发展应用中心)."
+  },
+  "depth": true,
+  "prev": "学苑饮食广场",
+  "next": "汇文楼",
+  "links": [
+   {
+    "id": "经纬楼",
+    "dist": 186,
+    "dx": -0.778,
+    "dz": -0.629
+   },
+   {
+    "id": "医学楼",
+    "dist": 197,
+    "dx": -0.446,
+    "dz": 0.895
+   },
+   {
+    "id": "学苑饮食广场",
+    "dist": 65,
+    "dx": 0.793,
+    "dz": 0.61
+   }
+  ]
+ },
+ {
+  "id": "汇文楼",
+  "name": "汇文楼",
+  "en": "",
+  "desc": "同济大学四平路校区的汇文楼。",
+  "pos": [
+   310.7,
+   -199.1
+  ],
+  "meta": {
+   "horizon_y": 0.883,
+   "walk_polygon": [
+    [
+     0.505,
+     1.0
+    ],
+    [
+     0.502,
+     0.94
+    ],
+    [
+     0.528,
+     0.932
+    ],
+    [
+     0.54,
+     0.955
+    ],
+    [
+     0.6,
+     0.962
+    ],
+    [
+     0.67,
+     0.956
+    ],
+    [
+     0.72,
+     0.935
+    ],
+    [
+     0.77,
+     0.918
+    ],
+    [
+     0.815,
+     0.9
+    ],
+    [
+     0.835,
+     0.9
+    ],
+    [
+     0.865,
+     0.925
+    ],
+    [
+     0.89,
+     0.96
+    ],
+    [
+     0.91,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.12,
+   "far_y": 0.9,
+   "person_h_far": 0.022,
+   "spawn": [
+    0.7,
+    0.98
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.876,
+     "foot_y": 0.931,
+     "x": 0.783
+    },
+    {
+     "head_top_y": 0.885,
+     "foot_y": 0.922,
+     "x": 0.823
+    },
+    {
+     "head_top_y": 0.878,
+     "foot_y": 0.955,
+     "x": 0.858
+    }
+   ],
+   "horizon_people": 0.883,
+   "person_k": 1.069,
+   "cam_yaw_deg": 95,
+   "cam_conf": "high",
+   "cam_reason": "汇文楼 extends along the left side of the frame with the road on the right, and the tall 衷和楼 (East, 150m) rises in the center-left background, indicating the camera is facing roughly East (around 95 degrees)."
+  },
+  "depth": true,
+  "prev": "测绘学院",
+  "next": "D楼",
+  "links": [
+   {
+    "id": "文远楼",
+    "dist": 102,
+    "dx": -0.832,
+    "dz": -0.555
+   },
+   {
+    "id": "教学北楼",
+    "dist": 69,
+    "dx": -0.632,
+    "dz": 0.775
+   },
+   {
+    "id": "D楼",
+    "dist": 43,
+    "dx": 0.475,
+    "dz": -0.88
+   },
+   {
+    "id": "校史馆",
+    "dist": 163,
+    "dx": 0.878,
+    "dz": 0.479
+   }
+  ]
+ },
+ {
+  "id": "D楼",
+  "name": "建筑城规学院 D楼",
+  "en": "",
+  "desc": "同济大学四平路校区的建筑城规学院 D楼。",
+  "pos": [
+   331.3,
+   -237.3
+  ],
+  "meta": {
+   "horizon_y": 0.825,
+   "walk_polygon": [
+    [
+     0.06,
+     1.0
+    ],
+    [
+     0.12,
+     0.94
+    ],
+    [
+     0.16,
+     0.91
+    ],
+    [
+     0.23,
+     0.88
+    ],
+    [
+     0.32,
+     0.86
+    ],
+    [
+     0.39,
+     0.85
+    ],
+    [
+     0.46,
+     0.85
+    ],
+    [
+     0.53,
+     0.87
+    ],
+    [
+     0.58,
+     0.89
+    ],
+    [
+     0.66,
+     0.92
+    ],
+    [
+     0.54,
+     0.94
+    ],
+    [
+     0.53,
+     0.96
+    ],
+    [
+     0.68,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.18,
+   "far_y": 0.85,
+   "person_h_far": 0.03,
+   "spawn": [
+    0.42,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.822,
+     "foot_y": 0.935,
+     "x": 0.209
+    },
+    {
+     "head_top_y": 0.828,
+     "foot_y": 0.88,
+     "x": 0.404
+    },
+    {
+     "head_top_y": 0.815,
+     "foot_y": 0.899,
+     "x": 0.54
+    },
+    {
+     "head_top_y": 0.822,
+     "foot_y": 0.896,
+     "x": 0.556
+    }
+   ],
+   "horizon_people": 0.825,
+   "person_k": 1.035,
+   "cam_yaw_deg": 42,
+   "cam_conf": "medium",
+   "cam_reason": "Looking northeast (~42°) along the plaza from near 汇文楼/D楼 towards C楼 (38° NE) puts 红楼B楼 (319° NW) on the left foreground as the reddish building, D楼 on the right foreground as the grey louvered building with exterior stairs, and C楼/northeastern buildings ahead, matching both the campus layout and the SE-to-NW shadow directions."
+  },
+  "depth": true,
+  "prev": "汇文楼",
+  "next": "C楼",
+  "links": [
+   {
+    "id": "红楼B楼",
+    "dist": 67,
+    "dx": -0.655,
+    "dz": -0.756
+   },
+   {
+    "id": "汇文楼",
+    "dist": 43,
+    "dx": -0.475,
+    "dz": 0.88
+   },
+   {
+    "id": "C楼",
+    "dist": 40,
+    "dx": 0.611,
+    "dz": -0.792
+   },
+   {
+    "id": "衷和楼",
+    "dist": 137,
+    "dx": 0.947,
+    "dz": 0.32
+   }
+  ]
+ },
+ {
+  "id": "C楼",
+  "name": "建筑城规学院 C楼",
+  "en": "CAUP · B / C / D 楼",
+  "desc": "红楼（B 楼）、C 楼、D 楼与文远楼围合成建筑与城市规划学院。同济建筑的\"老派\"与\"新派\"，在这里一墙之隔。",
+  "pos": [
+   356.0,
+   -269.3
+  ],
+  "meta": {
+   "horizon_y": 0.88,
+   "walk_polygon": [
+    [
+     0.15,
+     1.0
+    ],
+    [
+     0.15,
+     0.965
+    ],
+    [
+     0.24,
+     0.955
+    ],
+    [
+     0.35,
+     0.95
+    ],
+    [
+     0.41,
+     0.945
+    ],
+    [
+     0.54,
+     0.925
+    ],
+    [
+     0.6,
+     0.91
+    ],
+    [
+     0.65,
+     0.92
+    ],
+    [
+     0.76,
+     0.93
+    ],
+    [
+     0.87,
+     0.94
+    ],
+    [
+     0.89,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.125,
+   "far_y": 0.91,
+   "person_h_far": 0.024,
+   "spawn": [
+    0.5,
+    0.965
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.878,
+     "foot_y": 0.935,
+     "x": 0.414
+    },
+    {
+     "head_top_y": 0.88,
+     "foot_y": 0.935,
+     "x": 0.427
+    },
+    {
+     "head_top_y": 0.878,
+     "foot_y": 0.923,
+     "x": 0.461
+    },
+    {
+     "head_top_y": 0.882,
+     "foot_y": 0.923,
+     "x": 0.469
+    },
+    {
+     "head_top_y": 0.878,
+     "foot_y": 0.905,
+     "x": 0.54
+    },
+    {
+     "head_top_y": 0.873,
+     "foot_y": 0.96,
+     "x": 0.697
+    },
+    {
+     "head_top_y": 0.882,
+     "foot_y": 0.96,
+     "x": 0.715
+    }
+   ],
+   "horizon_people": 0.88,
+   "person_k": 1.036,
+   "cam_yaw_deg": 90,
+   "cam_conf": "medium",
+   "cam_reason": "Facing East from the courtyard near B楼 (to the West behind the camera), C楼 extends along the left (North side) with its South-facing facade sunlit from the right (South), while the skybridge and glass tower associated with D楼 (to the SW/South) appear on the right."
+  },
+  "depth": true,
+  "prev": "D楼",
+  "next": "红楼B楼",
+  "links": [
+   {
+    "id": "红楼B楼",
+    "dist": 71,
+    "dx": -0.965,
+    "dz": -0.263
+   },
+   {
+    "id": "D楼",
+    "dist": 40,
+    "dx": -0.611,
+    "dz": 0.792
+   },
+   {
+    "id": "衷和楼",
+    "dist": 129,
+    "dx": 0.81,
+    "dz": 0.586
+   }
+  ]
+ },
+ {
+  "id": "红楼B楼",
+  "name": "红楼（B楼）",
+  "en": "",
+  "desc": "同济大学四平路校区的红楼（B楼）。",
+  "pos": [
+   287.4,
+   -288.0
+  ],
+  "meta": {
+   "horizon_y": 0.845,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.925
+    ],
+    [
+     0.15,
+     0.92
+    ],
+    [
+     0.22,
+     0.885
+    ],
+    [
+     0.45,
+     0.885
+    ],
+    [
+     0.6,
+     0.885
+    ],
+    [
+     0.64,
+     0.895
+    ],
+    [
+     0.7,
+     0.885
+    ],
+    [
+     0.76,
+     0.885
+    ],
+    [
+     0.85,
+     0.89
+    ],
+    [
+     0.83,
+     0.94
+    ],
+    [
+     0.88,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.17,
+   "far_y": 0.885,
+   "person_h_far": 0.05,
+   "spawn": [
+    0.5,
+    0.96
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.828,
+     "foot_y": 0.953,
+     "x": 0.089
+    },
+    {
+     "head_top_y": 0.805,
+     "foot_y": 0.88,
+     "x": 0.262
+    },
+    {
+     "head_top_y": 0.836,
+     "foot_y": 0.921,
+     "x": 0.558
+    },
+    {
+     "head_top_y": 0.84,
+     "foot_y": 0.903,
+     "x": 0.651
+    },
+    {
+     "head_top_y": 0.836,
+     "foot_y": 0.916,
+     "x": 0.688
+    }
+   ],
+   "horizon_people": 0.845,
+   "person_k": 1.127,
+   "cam_yaw_deg": 70,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands in the plaza southwest of Red Building (Building B) looking east-northeast (~70 deg): Building B with its red cylindrical towers and curved entrance occupies the left foreground, Building C (71m East at 105 deg from B) rises in the center-right background behind B's wing, and Building D (67m Southeast at 139 deg from B) appears behind the trees on the far right."
+  },
+  "depth": true,
+  "prev": "C楼",
+  "next": "衷和楼",
+  "links": [
+   {
+    "id": "文远楼",
+    "dist": 69,
+    "dx": -0.884,
+    "dz": 0.467
+   },
+   {
+    "id": "D楼",
+    "dist": 67,
+    "dx": 0.655,
+    "dz": 0.756
+   },
+   {
+    "id": "C楼",
+    "dist": 71,
+    "dx": 0.965,
+    "dz": 0.263
+   }
+  ]
+ },
+ {
+  "id": "衷和楼",
+  "name": "衷和楼",
+  "en": "Zhonghe Building",
+  "desc": "高约 98 米，原名\"教学科研综合楼\"，2007 年百年校庆前落成。每三层构成一个 L 形单元，七个单元层层旋转叠加。名字取自\"同寅协恭和衷哉\"。",
+  "pos": [
+   460.8,
+   -193.5
+  ],
+  "meta": {
+   "horizon_y": 0.885,
+   "walk_polygon": [
+    [
+     0.14,
+     1.0
+    ],
+    [
+     0.12,
+     0.95
+    ],
+    [
+     0.22,
+     0.92
+    ],
+    [
+     0.35,
+     0.9
+    ],
+    [
+     0.48,
+     0.9
+    ],
+    [
+     0.55,
+     0.91
+    ],
+    [
+     0.64,
+     0.92
+    ],
+    [
+     0.73,
+     0.915
+    ],
+    [
+     0.85,
+     0.925
+    ],
+    [
+     0.95,
+     0.945
+    ],
+    [
+     1.0,
+     0.96
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.17,
+   "far_y": 0.9,
+   "person_h_far": 0.022,
+   "spawn": [
+    0.5,
+    0.96
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [],
+   "horizon_people": 0.86,
+   "cam_yaw_deg": 25,
+   "cam_conf": "medium",
+   "cam_reason": "Looking NNE (25°) from the lawn near 校史馆/马克思主义学院 toward 衷和楼: the sunlit wide South facade with the main entrance appears on the center-right and the shaded foreshortened West facade on the center-left, with campus buildings toward the NW/W (马克思主义学院, C/D楼 direction, and distant towers beyond 国康路) on the left and trees bordering 四平路 on the right."
+  },
+  "depth": true,
+  "prev": "红楼B楼",
+  "next": "校史馆",
+  "links": [
+   {
+    "id": "D楼",
+    "dist": 137,
+    "dx": -0.947,
+    "dz": -0.32
+   },
+   {
+    "id": "C楼",
+    "dist": 129,
+    "dx": -0.81,
+    "dz": -0.586
+   },
+   {
+    "id": "校史馆",
+    "dist": 73,
+    "dx": -0.095,
+    "dz": 0.996
+   }
+  ]
+ },
+ {
+  "id": "校史馆",
+  "name": "校史馆",
+  "en": "",
+  "desc": "同济大学四平路校区的校史馆。",
+  "pos": [
+   453.9,
+   -121.0
+  ],
+  "meta": {
+   "horizon_y": 0.68,
+   "walk_polygon": [
+    [
+     0.365,
+     1.0
+    ],
+    [
+     0.365,
+     0.905
+    ],
+    [
+     0.295,
+     0.875
+    ],
+    [
+     0.365,
+     0.86
+    ],
+    [
+     0.43,
+     0.845
+    ],
+    [
+     0.59,
+     0.845
+    ],
+    [
+     0.64,
+     0.865
+    ],
+    [
+     0.71,
+     0.87
+    ],
+    [
+     0.79,
+     0.88
+    ],
+    [
+     0.79,
+     0.935
+    ],
+    [
+     0.72,
+     0.96
+    ],
+    [
+     0.68,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.16,
+   "far_y": 0.845,
+   "person_h_far": 0.036,
+   "spawn": [
+    0.5,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.818,
+     "foot_y": 0.892,
+     "x": 0.405
+    },
+    {
+     "head_top_y": 0.82,
+     "foot_y": 0.891,
+     "x": 0.422
+    },
+    {
+     "head_top_y": 0.817,
+     "foot_y": 0.903,
+     "x": 0.602
+    },
+    {
+     "head_top_y": 0.814,
+     "foot_y": 0.899,
+     "x": 0.619
+    }
+   ],
+   "horizon_people": 0.68,
+   "person_k": 0.367,
+   "cam_yaw_deg": 330,
+   "cam_conf": "high",
+   "cam_reason": "The camera faces north-northwest (around 330 degrees) toward the front of the University History Museum (校史馆). Zonghe Building (衷和楼), the tall glass skyscraper located 73m to the north (5 degrees) of 校史馆, rises clearly in the right background, while the plaza trees and pergola toward 北大道 and 行政楼 appear on the left."
+  },
+  "depth": true,
+  "prev": "衷和楼",
+  "next": "行政楼",
+  "links": [
+   {
+    "id": "汇文楼",
+    "dist": 163,
+    "dx": -0.878,
+    "dz": -0.479
+   },
+   {
+    "id": "行政楼",
+    "dist": 70,
+    "dx": -0.583,
+    "dz": 0.812
+   },
+   {
+    "id": "衷和楼",
+    "dist": 73,
+    "dx": 0.095,
+    "dz": -0.996
+   },
+   {
+    "id": "经管学院",
+    "dist": 144,
+    "dx": 0.383,
+    "dz": 0.924
+   }
+  ]
+ },
+ {
+  "id": "行政楼",
+  "name": "行政楼",
+  "en": "Administration Building",
+  "desc": "学校行政办公楼，紧挨着正门。",
+  "pos": [
+   413.0,
+   -64.0
+  ],
+  "meta": {
+   "horizon_y": 0.72,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.79
+    ],
+    [
+     0.19,
+     0.78
+    ],
+    [
+     0.36,
+     0.765
+    ],
+    [
+     0.43,
+     0.775
+    ],
+    [
+     0.27,
+     0.805
+    ],
+    [
+     0.223,
+     0.855
+    ],
+    [
+     0.29,
+     0.91
+    ],
+    [
+     0.5,
+     0.945
+    ],
+    [
+     0.71,
+     0.915
+    ],
+    [
+     0.795,
+     0.855
+    ],
+    [
+     0.74,
+     0.805
+    ],
+    [
+     0.57,
+     0.775
+    ],
+    [
+     0.65,
+     0.765
+    ],
+    [
+     0.85,
+     0.78
+    ],
+    [
+     1.0,
+     0.79
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.295,
+   "far_y": 0.765,
+   "person_h_far": 0.047,
+   "spawn": [
+    0.5,
+    0.97
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.716,
+     "foot_y": 0.782,
+     "x": 0.068
+    },
+    {
+     "head_top_y": 0.722,
+     "foot_y": 0.768,
+     "x": 0.29
+    },
+    {
+     "head_top_y": 0.722,
+     "foot_y": 0.759,
+     "x": 0.36
+    },
+    {
+     "head_top_y": 0.713,
+     "foot_y": 0.787,
+     "x": 0.922
+    }
+   ],
+   "horizon_people": 0.72,
+   "person_k": 1.011,
+   "cam_yaw_deg": 90,
+   "cam_conf": "medium",
+   "cam_reason": "The camera faces East (90 deg) from Dong Dadao (41m West of 行政楼) toward the U-shaped front facade and circular lawn, with the N-S road running left-to-right across the foreground, open sky to the East (avoiding the tall Zhonghe Building 138m North behind it), and afternoon sunlight from the South-Southwest casting shadows to the left."
+  },
+  "depth": true,
+  "prev": "校史馆",
+  "next": "经管学院",
+  "links": [
+   {
+    "id": "毛主席像",
+    "dist": 130,
+    "dx": -0.991,
+    "dz": 0.137
+   },
+   {
+    "id": "正门",
+    "dist": 75,
+    "dx": 0.027,
+    "dz": 1.0
+   },
+   {
+    "id": "校史馆",
+    "dist": 70,
+    "dx": 0.583,
+    "dz": -0.812
+   },
+   {
+    "id": "经管学院",
+    "dist": 123,
+    "dx": 0.784,
+    "dz": 0.621
+   }
+  ]
+ },
+ {
+  "id": "经管学院",
+  "name": "经济与管理学院",
+  "en": "",
+  "desc": "同济大学四平路校区的经济与管理学院。",
+  "pos": [
+   509.2,
+   12.2
+  ],
+  "meta": {
+   "horizon_y": 0.81,
+   "walk_polygon": [
+    [
+     0.0,
+     0.89
+    ],
+    [
+     0.06,
+     0.91
+    ],
+    [
+     0.15,
+     0.9
+    ],
+    [
+     0.18,
+     0.86
+    ],
+    [
+     0.22,
+     0.91
+    ],
+    [
+     0.3,
+     0.9
+    ],
+    [
+     0.34,
+     0.885
+    ],
+    [
+     0.68,
+     0.885
+    ],
+    [
+     0.73,
+     0.91
+    ],
+    [
+     0.8,
+     0.94
+    ],
+    [
+     0.87,
+     0.9
+    ],
+    [
+     0.93,
+     0.94
+    ],
+    [
+     1.0,
+     0.96
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.15,
+   "far_y": 0.86,
+   "person_h_far": 0.055,
+   "spawn": [
+    0.5,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.835,
+     "foot_y": 0.985,
+     "x": 0.054
+    },
+    {
+     "head_top_y": 0.793,
+     "foot_y": 0.865,
+     "x": 0.177
+    }
+   ],
+   "horizon_people": 0.81,
+   "person_k": 1.083,
+   "cam_yaw_deg": 70,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands near the SW corner of Tongji Building A along Siping Road facing ENE (~70°), placing the rusted-orange School of Economics and Management sign and tower corner in the center, the Siping Road pedestrian path and trees receding to the left (N/NNW), and the lower glass wing extending toward Zhangwu Road and McDonald's on the right (S/SSE)."
+  },
+  "depth": true,
+  "prev": "行政楼",
+  "next": "设计创意学院",
+  "links": [
+   {
+    "id": "正门",
+    "dist": 94,
+    "dx": -1.0,
+    "dz": -0.016
+   },
+   {
+    "id": "行政楼",
+    "dist": 123,
+    "dx": -0.784,
+    "dz": -0.621
+   },
+   {
+    "id": "设计创意学院",
+    "dist": 107,
+    "dx": -0.501,
+    "dz": 0.866
+   },
+   {
+    "id": "校史馆",
+    "dist": 144,
+    "dx": -0.383,
+    "dz": -0.924
+   }
+  ]
+ },
+ {
+  "id": "设计创意学院",
+  "name": "设计创意学院",
+  "en": "",
+  "desc": "同济大学四平路校区的设计创意学院。",
+  "pos": [
+   455.8,
+   104.5
+  ],
+  "meta": {
+   "horizon_y": 0.735,
+   "walk_polygon": [
+    [
+     0.31,
+     1.0
+    ],
+    [
+     0.75,
+     1.0
+    ],
+    [
+     0.82,
+     0.93
+    ],
+    [
+     0.91,
+     0.87
+    ],
+    [
+     0.96,
+     0.81
+    ],
+    [
+     0.94,
+     0.78
+    ],
+    [
+     0.82,
+     0.775
+    ],
+    [
+     0.61,
+     0.775
+    ],
+    [
+     0.57,
+     0.8
+    ],
+    [
+     0.46,
+     0.835
+    ],
+    [
+     0.28,
+     0.845
+    ],
+    [
+     0.17,
+     0.86
+    ],
+    [
+     0.23,
+     0.9
+    ],
+    [
+     0.3,
+     0.94
+    ]
+   ],
+   "person_h_bottom": 0.2,
+   "far_y": 0.775,
+   "person_h_far": 0.022,
+   "spawn": [
+    0.55,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.763,
+     "foot_y": 0.837,
+     "x": 0.818
+    },
+    {
+     "head_top_y": 0.752,
+     "foot_y": 0.786,
+     "x": 0.873
+    },
+    {
+     "head_top_y": 0.75,
+     "foot_y": 0.785,
+     "x": 0.882
+    },
+    {
+     "head_top_y": 0.757,
+     "foot_y": 0.785,
+     "x": 0.892
+    }
+   ],
+   "horizon_people": 0.735,
+   "person_k": 0.683,
+   "cam_yaw_deg": 15,
+   "cam_conf": "high",
+   "cam_reason": "The camera faces north-northeast (~15 deg) along the Siping Road walkway. The prominent modern gray high-rise and slanted glass podium on the right-center match the School of Economics and Management (Tongji Building A) located at 30 deg NE (107m), while the red brick Siping Open Space wall and background red-roofed campus buildings on the left align toward the northwest and north (Old Main Gate at 336 deg NW, main campus at 0 deg N)."
+  },
+  "depth": true,
+  "prev": "经管学院",
+  "next": "正门",
+  "links": [
+   {
+    "id": "中法中心",
+    "dist": 172,
+    "dx": -0.895,
+    "dz": 0.447
+   },
+   {
+    "id": "正门",
+    "dist": 102,
+    "dx": -0.399,
+    "dz": -0.917
+   },
+   {
+    "id": "经管学院",
+    "dist": 107,
+    "dx": 0.501,
+    "dz": -0.866
+   }
+  ]
+ }
+]

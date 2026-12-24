@@ -1,0 +1,100 @@
+{
+ "horizon_y": 0.755,
+ "walk_polygon": [
+  [
+   0.0,
+   0.832
+  ],
+  [
+   0.18,
+   0.826
+  ],
+  [
+   0.354,
+   0.818
+  ],
+  [
+   0.362,
+   0.815
+  ],
+  [
+   0.485,
+   0.815
+  ],
+  [
+   0.56,
+   0.812
+  ],
+  [
+   0.745,
+   0.815
+  ],
+  [
+   0.775,
+   0.825
+  ],
+  [
+   0.88,
+   0.838
+  ],
+  [
+   1.0,
+   0.852
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.24,
+ "far_y": 0.812,
+ "person_h_far": 0.044,
+ "spawn": [
+  0.5,
+  0.91
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.771,
+   "foot_y": 0.877,
+   "x": 0.153
+  },
+  {
+   "head_top_y": 0.761,
+   "foot_y": 0.878,
+   "x": 0.177
+  },
+  {
+   "head_top_y": 0.768,
+   "foot_y": 0.822,
+   "x": 0.442
+  },
+  {
+   "head_top_y": 0.763,
+   "foot_y": 0.822,
+   "x": 0.448
+  },
+  {
+   "head_top_y": 0.772,
+   "foot_y": 0.855,
+   "x": 0.835
+  },
+  {
+   "head_top_y": 0.765,
+   "foot_y": 0.856,
+   "x": 0.846
+  }
+ ],
+ "horizon_people": 0.755,
+ "person_k": 0.875,
+ "cam_yaw_deg": 25,
+ "cam_conf": "high",
+ "cam_reason": "The camera stands in the plaza facing NNE toward 校史馆 (center, with its arched entrance and sign), with 蒙民伟音乐厅 (256° W from 校史馆) on the left and the curved diamond-windowed 新清华学堂 (158° S from 校史馆) on the right."
+}

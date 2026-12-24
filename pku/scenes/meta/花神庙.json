@@ -1,0 +1,84 @@
+{
+ "horizon_y": 0.61,
+ "walk_polygon": [
+  [
+   0.0,
+   0.84
+  ],
+  [
+   0.15,
+   0.82
+  ],
+  [
+   0.35,
+   0.795
+  ],
+  [
+   0.41,
+   0.785
+  ],
+  [
+   0.53,
+   0.765
+  ],
+  [
+   0.618,
+   0.748
+  ],
+  [
+   0.615,
+   0.705
+  ],
+  [
+   0.645,
+   0.69
+  ],
+  [
+   0.71,
+   0.71
+  ],
+  [
+   0.79,
+   0.74
+  ],
+  [
+   0.84,
+   0.785
+  ],
+  [
+   0.795,
+   0.845
+  ],
+  [
+   0.77,
+   0.9
+  ],
+  [
+   0.8,
+   0.96
+  ],
+  [
+   0.835,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.39,
+ "far_y": 0.69,
+ "person_h_far": 0.085,
+ "spawn": [
+  0.45,
+  0.9
+ ],
+ "sakura": false,
+ "water": true,
+ "willow": true,
+ "people": [],
+ "horizon_people": 0.6,
+ "cam_yaw_deg": 88,
+ "cam_conf": "medium",
+ "cam_reason": "The camera stands just west-southwest of the pavilion (花神庙) looking roughly east: the pavilion occupies the left-center foreground (~70-75 deg) while Boya Pagoda (博雅塔, 107 deg ESE of the pavilion) appears across Weiming Lake in the right-center distance (~103-105 deg), centering the view near 88 deg."
+}

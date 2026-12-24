@@ -1,0 +1,120 @@
+{
+ "horizon_y": 0.785,
+ "walk_polygon": [
+  [
+   0.15,
+   1.0
+  ],
+  [
+   0.18,
+   0.92
+  ],
+  [
+   0.23,
+   0.86
+  ],
+  [
+   0.29,
+   0.825
+  ],
+  [
+   0.35,
+   0.805
+  ],
+  [
+   0.42,
+   0.79
+  ],
+  [
+   0.63,
+   0.79
+  ],
+  [
+   0.72,
+   0.805
+  ],
+  [
+   0.83,
+   0.815
+  ],
+  [
+   0.94,
+   0.825
+  ],
+  [
+   1.0,
+   0.835
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.21,
+ "far_y": 0.79,
+ "person_h_far": 0.022,
+ "spawn": [
+  0.42,
+  0.93
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.791,
+   "foot_y": 0.856,
+   "x": 0.298
+  },
+  {
+   "head_top_y": 0.791,
+   "foot_y": 0.856,
+   "x": 0.307
+  },
+  {
+   "head_top_y": 0.786,
+   "foot_y": 0.818,
+   "x": 0.354
+  },
+  {
+   "head_top_y": 0.787,
+   "foot_y": 0.817,
+   "x": 0.365
+  },
+  {
+   "head_top_y": 0.788,
+   "foot_y": 0.815,
+   "x": 0.662
+  },
+  {
+   "head_top_y": 0.786,
+   "foot_y": 0.818,
+   "x": 0.703
+  },
+  {
+   "head_top_y": 0.788,
+   "foot_y": 0.826,
+   "x": 0.88
+  },
+  {
+   "head_top_y": 0.787,
+   "foot_y": 0.826,
+   "x": 0.885
+  },
+  {
+   "head_top_y": 0.786,
+   "foot_y": 0.827,
+   "x": 0.892
+  },
+  {
+   "head_top_y": 0.787,
+   "foot_y": 0.825,
+   "x": 0.914
+  }
+ ],
+ "horizon_people": 0.785,
+ "person_k": 0.944,
+ "cam_yaw_deg": 0,
+ "cam_conf": "medium",
+ "cam_reason": "The painting depicts the twin towers of Guanghua Building from across the large southern lawn (光华楼前草坪, located at 162° SSE from the building). Looking back from the lawn toward the front facade points roughly NNW (342°), and because the left (western) side faces of both towers are visible, the camera is positioned slightly to the west of the center axis, yielding a compass heading close to due North (0°)."
+}

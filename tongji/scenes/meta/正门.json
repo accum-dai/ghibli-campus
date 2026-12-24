@@ -1,0 +1,108 @@
+{
+ "horizon_y": 0.76,
+ "walk_polygon": [
+  [
+   0.11,
+   1.0
+  ],
+  [
+   0.18,
+   0.94
+  ],
+  [
+   0.0,
+   0.89
+  ],
+  [
+   0.0,
+   0.845
+  ],
+  [
+   0.28,
+   0.845
+  ],
+  [
+   0.39,
+   0.835
+  ],
+  [
+   0.46,
+   0.785
+  ],
+  [
+   0.55,
+   0.785
+  ],
+  [
+   0.61,
+   0.835
+  ],
+  [
+   0.72,
+   0.845
+  ],
+  [
+   1.0,
+   0.845
+  ],
+  [
+   1.0,
+   0.89
+  ],
+  [
+   0.83,
+   0.94
+  ],
+  [
+   0.9,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.22,
+ "far_y": 0.785,
+ "person_h_far": 0.02,
+ "spawn": [
+  0.5,
+  0.92
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.752,
+   "foot_y": 0.858,
+   "x": 0.422
+  },
+  {
+   "head_top_y": 0.759,
+   "foot_y": 0.83,
+   "x": 0.443
+  },
+  {
+   "head_top_y": 0.767,
+   "foot_y": 0.818,
+   "x": 0.468
+  },
+  {
+   "head_top_y": 0.763,
+   "foot_y": 0.811,
+   "x": 0.538
+  },
+  {
+   "head_top_y": 0.769,
+   "foot_y": 0.808,
+   "x": 0.547
+  },
+  {
+   "head_top_y": 0.762,
+   "foot_y": 0.831,
+   "x": 0.654
+  }
+ ],
+ "horizon_people": 0.76,
+ "person_k": 0.957,
+ "cam_yaw_deg": 305,
+ "cam_conf": "high",
+ "cam_reason": "The camera faces straight into the Tongji University main gate (正门) looking northwest along the central tree-lined avenue toward 门卫室 (20m NW), 东大道 (95m NW), and 毛泽东像 (142m NW), with 逸夫楼 (83m SW) on the left and 行政楼 (75m N, 358°) on the right."
+}

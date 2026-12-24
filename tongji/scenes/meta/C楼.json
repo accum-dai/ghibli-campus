@@ -1,0 +1,101 @@
+{
+ "horizon_y": 0.88,
+ "walk_polygon": [
+  [
+   0.15,
+   1.0
+  ],
+  [
+   0.15,
+   0.965
+  ],
+  [
+   0.24,
+   0.955
+  ],
+  [
+   0.35,
+   0.95
+  ],
+  [
+   0.41,
+   0.945
+  ],
+  [
+   0.54,
+   0.925
+  ],
+  [
+   0.6,
+   0.91
+  ],
+  [
+   0.65,
+   0.92
+  ],
+  [
+   0.76,
+   0.93
+  ],
+  [
+   0.87,
+   0.94
+  ],
+  [
+   0.89,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.125,
+ "far_y": 0.91,
+ "person_h_far": 0.024,
+ "spawn": [
+  0.5,
+  0.965
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.878,
+   "foot_y": 0.935,
+   "x": 0.414
+  },
+  {
+   "head_top_y": 0.88,
+   "foot_y": 0.935,
+   "x": 0.427
+  },
+  {
+   "head_top_y": 0.878,
+   "foot_y": 0.923,
+   "x": 0.461
+  },
+  {
+   "head_top_y": 0.882,
+   "foot_y": 0.923,
+   "x": 0.469
+  },
+  {
+   "head_top_y": 0.878,
+   "foot_y": 0.905,
+   "x": 0.54
+  },
+  {
+   "head_top_y": 0.873,
+   "foot_y": 0.96,
+   "x": 0.697
+  },
+  {
+   "head_top_y": 0.882,
+   "foot_y": 0.96,
+   "x": 0.715
+  }
+ ],
+ "horizon_people": 0.88,
+ "person_k": 1.036,
+ "cam_yaw_deg": 90,
+ "cam_conf": "medium",
+ "cam_reason": "Facing East from the courtyard near B楼 (to the West behind the camera), C楼 extends along the left (North side) with its South-facing facade sunlit from the right (South), while the skybridge and glass tower associated with D楼 (to the SW/South) appear on the right."
+}

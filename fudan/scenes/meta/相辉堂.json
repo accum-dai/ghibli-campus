@@ -1,0 +1,95 @@
+{
+ "horizon_y": 0.666,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.71
+  ],
+  [
+   0.13,
+   0.73
+  ],
+  [
+   0.28,
+   0.73
+  ],
+  [
+   0.41,
+   0.72
+  ],
+  [
+   0.47,
+   0.71
+  ],
+  [
+   0.485,
+   0.74
+  ],
+  [
+   0.84,
+   0.75
+  ],
+  [
+   0.87,
+   0.74
+  ],
+  [
+   0.92,
+   0.8
+  ],
+  [
+   1.0,
+   0.82
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.35,
+ "far_y": 0.71,
+ "person_h_far": 0.055,
+ "spawn": [
+  0.45,
+  0.9
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.646,
+   "foot_y": 0.764,
+   "x": 0.1
+  },
+  {
+   "head_top_y": 0.654,
+   "foot_y": 0.768,
+   "x": 0.125
+  },
+  {
+   "head_top_y": 0.658,
+   "foot_y": 0.741,
+   "x": 0.283
+  },
+  {
+   "head_top_y": 0.655,
+   "foot_y": 0.728,
+   "x": 0.561
+  },
+  {
+   "head_top_y": 0.659,
+   "foot_y": 0.728,
+   "x": 0.577
+  }
+ ],
+ "horizon_people": 0.666,
+ "person_k": 1.118,
+ "cam_yaw_deg": 335,
+ "cam_conf": "high",
+ "cam_reason": "The painting shows the south-facing main entrance of 相辉堂 from slightly to the right (southeast, near 相辉堂草坪), looking north-northwest; the eastern (right) end of the hall is closer in perspective while the white stage tower of 郑裕彤剧场 (32m NW) rises behind the western (left) end."
+}

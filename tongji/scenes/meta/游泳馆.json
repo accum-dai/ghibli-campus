@@ -1,0 +1,98 @@
+{
+ "horizon_y": 0.748,
+ "walk_polygon": [
+  [
+   0.13,
+   1.0
+  ],
+  [
+   0.24,
+   0.95
+  ],
+  [
+   0.27,
+   0.91
+  ],
+  [
+   0.2,
+   0.83
+  ],
+  [
+   0.1,
+   0.76
+  ],
+  [
+   0.15,
+   0.76
+  ],
+  [
+   0.28,
+   0.78
+  ],
+  [
+   0.5,
+   0.84
+  ],
+  [
+   0.73,
+   0.83
+  ],
+  [
+   0.93,
+   0.77
+  ],
+  [
+   0.92,
+   0.81
+  ],
+  [
+   0.83,
+   0.89
+  ],
+  [
+   0.7,
+   0.95
+  ],
+  [
+   0.59,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.265,
+ "far_y": 0.76,
+ "person_h_far": 0.028,
+ "spawn": [
+  0.42,
+  0.92
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.748,
+   "foot_y": 0.775,
+   "x": 0.118
+  },
+  {
+   "head_top_y": 0.747,
+   "foot_y": 0.778,
+   "x": 0.135
+  },
+  {
+   "head_top_y": 0.743,
+   "foot_y": 0.81,
+   "x": 0.165
+  },
+  {
+   "head_top_y": 0.749,
+   "foot_y": 0.835,
+   "x": 0.812
+  }
+ ],
+ "horizon_people": 0.748,
+ "person_k": 1.017,
+ "cam_yaw_deg": 315,
+ "cam_conf": "high",
+ "cam_reason": "Camera stands at the SE corner of the East-West oriented Swimming Pool facing NW (315 deg): the long curved South facade and main East-West campus road recede to the left (West toward 校医院 82m W and 南门 137m W), the flat East gable wall with diagonal slit windows and the North-South path go to the right (North/NE toward 青年楼 193m N and 解放楼 148m NE), and 医学楼 (59m NW, 324 deg) with taller buildings appears behind the pool on the center-left, consistent with afternoon SW sun lighting the South facade and shading the East gable."
+}

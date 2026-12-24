@@ -1,0 +1,90 @@
+{
+ "horizon_y": 0.825,
+ "walk_polygon": [
+  [
+   0.18,
+   1.0
+  ],
+  [
+   0.18,
+   0.96
+  ],
+  [
+   0.38,
+   0.955
+  ],
+  [
+   0.43,
+   0.97
+  ],
+  [
+   0.57,
+   0.96
+  ],
+  [
+   0.67,
+   0.93
+  ],
+  [
+   0.75,
+   0.895
+  ],
+  [
+   0.84,
+   0.865
+  ],
+  [
+   0.91,
+   0.855
+  ],
+  [
+   0.94,
+   0.89
+  ],
+  [
+   0.95,
+   0.96
+  ],
+  [
+   0.96,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.135,
+ "far_y": 0.855,
+ "person_h_far": 0.035,
+ "spawn": [
+  0.56,
+  0.98
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.825,
+   "foot_y": 0.896,
+   "x": 0.673
+  },
+  {
+   "head_top_y": 0.822,
+   "foot_y": 0.872,
+   "x": 0.728
+  },
+  {
+   "head_top_y": 0.823,
+   "foot_y": 0.869,
+   "x": 0.741
+  },
+  {
+   "head_top_y": 0.818,
+   "foot_y": 0.866,
+   "x": 0.849
+  }
+ ],
+ "horizon_people": 0.825,
+ "person_k": 1.055,
+ "cam_yaw_deg": 255,
+ "cam_conf": "medium",
+ "cam_reason": "Facing WSW (~255 deg), 生态楼 sits on the left/center (South side of the road) with its East end wall lit on the left and its North facade receding westward toward the right; 工程中心 (34m West) appears in the right background along the road, 明净楼 (61m South) is behind 生态楼 to the left, and the open trees/sky on the right face North toward 密云路."
+}

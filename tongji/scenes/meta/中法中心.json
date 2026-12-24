@@ -1,0 +1,80 @@
+{
+ "horizon_y": 0.815,
+ "walk_polygon": [
+  [
+   0.25,
+   1.0
+  ],
+  [
+   0.24,
+   0.93
+  ],
+  [
+   0.15,
+   0.91
+  ],
+  [
+   0.15,
+   0.865
+  ],
+  [
+   0.39,
+   0.895
+  ],
+  [
+   0.55,
+   0.865
+  ],
+  [
+   0.62,
+   0.86
+  ],
+  [
+   0.71,
+   0.845
+  ],
+  [
+   0.78,
+   0.84
+  ],
+  [
+   0.87,
+   0.865
+  ],
+  [
+   0.85,
+   0.91
+  ],
+  [
+   0.8,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.175,
+ "far_y": 0.84,
+ "person_h_far": 0.022,
+ "spawn": [
+  0.57,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.837,
+   "foot_y": 0.901,
+   "x": 0.622
+  },
+  {
+   "head_top_y": 0.84,
+   "foot_y": 0.896,
+   "x": 0.643
+  }
+ ],
+ "horizon_people": 0.815,
+ "person_k": 0.718,
+ "cam_yaw_deg": 30,
+ "cam_conf": "high",
+ "cam_reason": "The camera stands on the south-southwest lawn looking north-northeast (approx. 30 deg). The Corten steel teaching wing is on the left (west side) with its west-facing finned facade in shadow and its south-southeast triangular wall brightly lit by morning sun, while the cantilevered concrete office wing extends to the right toward Siping Road (northeast). Trees and a faint building silhouette on the far left correspond to the direction of 129 Auditorium (WNW)."
+}

@@ -1,0 +1,138 @@
+{
+ "horizon_y": 0.82,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.93
+  ],
+  [
+   0.25,
+   0.91
+  ],
+  [
+   0.45,
+   0.895
+  ],
+  [
+   0.515,
+   0.92
+  ],
+  [
+   0.49,
+   0.875
+  ],
+  [
+   0.52,
+   0.862
+  ],
+  [
+   0.63,
+   0.862
+  ],
+  [
+   0.7,
+   0.88
+  ],
+  [
+   0.83,
+   0.905
+  ],
+  [
+   0.95,
+   0.935
+  ],
+  [
+   1.0,
+   0.945
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.8,
+   1.0
+  ],
+  [
+   0.66,
+   0.955
+  ],
+  [
+   0.545,
+   0.92
+  ],
+  [
+   0.535,
+   0.93
+  ],
+  [
+   0.62,
+   0.965
+  ],
+  [
+   0.73,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.16,
+ "far_y": 0.862,
+ "person_h_far": 0.034,
+ "spawn": [
+  0.62,
+  0.92
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.848,
+   "foot_y": 0.893,
+   "x": 0.184
+  },
+  {
+   "head_top_y": 0.847,
+   "foot_y": 0.893,
+   "x": 0.194
+  },
+  {
+   "head_top_y": 0.843,
+   "foot_y": 0.881,
+   "x": 0.365
+  },
+  {
+   "head_top_y": 0.838,
+   "foot_y": 0.873,
+   "x": 0.465
+  },
+  {
+   "head_top_y": 0.839,
+   "foot_y": 0.875,
+   "x": 0.474
+  },
+  {
+   "head_top_y": 0.825,
+   "foot_y": 0.86,
+   "x": 0.575
+  },
+  {
+   "head_top_y": 0.841,
+   "foot_y": 0.903,
+   "x": 0.735
+  },
+  {
+   "head_top_y": 0.842,
+   "foot_y": 0.903,
+   "x": 0.747
+  }
+ ],
+ "horizon_people": 0.82,
+ "person_k": 0.657,
+ "cam_yaw_deg": 310,
+ "cam_conf": "high",
+ "cam_reason": "The painting shows the main entrance of the Tongji Library podium (facing ESE towards the Mao Zedong statue at 115 deg and Guoli Column at 135 deg) with the South tower closer on the left and the North tower further on the right. The camera stands on the southeast plaza/lawn looking northwest (~310 deg) diagonally across the facade."
+}

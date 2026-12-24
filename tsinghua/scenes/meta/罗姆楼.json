@@ -1,0 +1,107 @@
+{
+ "horizon_y": 0.82,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.89
+  ],
+  [
+   0.16,
+   0.86
+  ],
+  [
+   0.28,
+   0.845
+  ],
+  [
+   0.36,
+   0.835
+  ],
+  [
+   0.55,
+   0.835
+  ],
+  [
+   0.6,
+   0.845
+  ],
+  [
+   0.625,
+   0.872
+  ],
+  [
+   0.748,
+   0.875
+  ],
+  [
+   0.78,
+   0.845
+  ],
+  [
+   0.86,
+   0.855
+  ],
+  [
+   0.95,
+   0.88
+  ],
+  [
+   0.82,
+   0.92
+  ],
+  [
+   0.72,
+   0.98
+  ],
+  [
+   0.7,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.162,
+ "far_y": 0.835,
+ "person_h_far": 0.035,
+ "spawn": [
+  0.45,
+  0.93
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.815,
+   "foot_y": 0.875,
+   "x": 0.163
+  },
+  {
+   "head_top_y": 0.812,
+   "foot_y": 0.855,
+   "x": 0.389
+  },
+  {
+   "head_top_y": 0.812,
+   "foot_y": 0.855,
+   "x": 0.396
+  },
+  {
+   "head_top_y": 0.814,
+   "foot_y": 0.853,
+   "x": 0.587
+  },
+  {
+   "head_top_y": 0.809,
+   "foot_y": 0.854,
+   "x": 0.78
+  }
+ ],
+ "horizon_people": 0.82,
+ "person_k": 1.229,
+ "cam_yaw_deg": 45,
+ "cam_conf": "high",
+ "cam_reason": "Rohm Building's iconic curved glass corner entrance sits at the southwest corner of the L-shaped building, facing the southwest plaza with the ornamental rock and pine lawn. From the symmetric perspective of the west-facing left wing (lit by late-afternoon western sun) and south-facing right wing (in shadow), the camera is positioned on the southwest plaza looking northeast at approximately 45 degrees."
+}

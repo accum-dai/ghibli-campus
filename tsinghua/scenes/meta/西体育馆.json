@@ -1,0 +1,112 @@
+{
+ "horizon_y": 0.715,
+ "walk_polygon": [
+  [
+   0.06,
+   1.0
+  ],
+  [
+   0.26,
+   0.93
+  ],
+  [
+   0.47,
+   0.87
+  ],
+  [
+   0.46,
+   0.84
+  ],
+  [
+   0.25,
+   0.81
+  ],
+  [
+   0.26,
+   0.79
+  ],
+  [
+   0.59,
+   0.78
+  ],
+  [
+   0.63,
+   0.77
+  ],
+  [
+   0.83,
+   0.76
+  ],
+  [
+   0.91,
+   0.75
+  ],
+  [
+   0.99,
+   0.75
+  ],
+  [
+   0.99,
+   0.79
+  ],
+  [
+   0.92,
+   0.83
+  ],
+  [
+   0.87,
+   0.9
+  ],
+  [
+   0.82,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.29,
+ "far_y": 0.75,
+ "person_h_far": 0.038,
+ "spawn": [
+  0.5,
+  0.92
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.717,
+   "foot_y": 0.753,
+   "x": 0.694
+  },
+  {
+   "head_top_y": 0.714,
+   "foot_y": 0.779,
+   "x": 0.701
+  },
+  {
+   "head_top_y": 0.714,
+   "foot_y": 0.816,
+   "x": 0.848
+  },
+  {
+   "head_top_y": 0.72,
+   "foot_y": 0.793,
+   "x": 0.863
+  },
+  {
+   "head_top_y": 0.718,
+   "foot_y": 0.768,
+   "x": 0.905
+  },
+  {
+   "head_top_y": 0.714,
+   "foot_y": 0.764,
+   "x": 0.914
+  }
+ ],
+ "horizon_people": 0.715,
+ "person_k": 0.979,
+ "cam_yaw_deg": 325,
+ "cam_conf": "high",
+ "cam_reason": "The painting depicts the east-facing front facade of Tsinghua's West Gymnasium (西体育馆) with its two-story south wing on the left and the central colonnade with three arched windows receding northward to the right. Viewing from the southeast plaza near the Ma Yuehan statue looking across the south-facing corner toward the east facade places the camera heading northwest at approximately 325°."
+}

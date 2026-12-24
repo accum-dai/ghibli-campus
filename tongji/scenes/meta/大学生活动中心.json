@@ -1,0 +1,89 @@
+{
+ "horizon_y": 0.685,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.79
+  ],
+  [
+   0.12,
+   0.75
+  ],
+  [
+   0.2,
+   0.73
+  ],
+  [
+   0.29,
+   0.725
+  ],
+  [
+   0.39,
+   0.73
+  ],
+  [
+   0.46,
+   0.725
+  ],
+  [
+   0.505,
+   0.743
+  ],
+  [
+   0.73,
+   0.74
+  ],
+  [
+   0.87,
+   0.76
+  ],
+  [
+   0.96,
+   0.79
+  ],
+  [
+   1.0,
+   0.8
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.31,
+ "far_y": 0.725,
+ "person_h_far": 0.033,
+ "spawn": [
+  0.45,
+  0.9
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.685,
+   "foot_y": 0.737,
+   "x": 0.422
+  },
+  {
+   "head_top_y": 0.689,
+   "foot_y": 0.752,
+   "x": 0.484
+  },
+  {
+   "head_top_y": 0.687,
+   "foot_y": 0.751,
+   "x": 0.495
+  }
+ ],
+ "horizon_people": 0.685,
+ "person_k": 0.97,
+ "cam_yaw_deg": 355,
+ "cam_conf": "medium",
+ "cam_reason": "Facing roughly North (355 deg) along the stone walkway toward Heisonglin (55m N) and the Auditorium axis (354 deg): the Student Activity Center (red-brick LED wing and 3-story white-and-brick wing) with its wooden deck sits on the right/center-right, the pine grove sits straight ahead, the lawn, wooden pavilion, and tall white buildings in the NW/W sit on the left, and morning sunlight from the ESE (back-right) illuminates the south-facing walls while casting shadows to the left."
+}

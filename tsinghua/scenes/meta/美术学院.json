@@ -1,0 +1,86 @@
+{
+ "horizon_y": 0.855,
+ "walk_polygon": [
+  [
+   0.0,
+   0.87
+  ],
+  [
+   0.12,
+   0.875
+  ],
+  [
+   0.23,
+   0.882
+  ],
+  [
+   0.35,
+   0.892
+  ],
+  [
+   0.46,
+   0.9
+  ],
+  [
+   0.59,
+   0.918
+  ],
+  [
+   0.68,
+   0.938
+  ],
+  [
+   0.79,
+   0.965
+  ],
+  [
+   0.9,
+   1.0
+  ],
+  [
+   0.5,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.165,
+ "far_y": 0.87,
+ "person_h_far": 0.027,
+ "spawn": [
+  0.45,
+  0.95
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.837,
+   "foot_y": 0.881,
+   "x": 0.163
+  },
+  {
+   "head_top_y": 0.838,
+   "foot_y": 0.884,
+   "x": 0.244
+  },
+  {
+   "head_top_y": 0.841,
+   "foot_y": 0.885,
+   "x": 0.251
+  },
+  {
+   "head_top_y": 0.84,
+   "foot_y": 0.891,
+   "x": 0.275
+  }
+ ],
+ "horizon_people": 0.855,
+ "person_k": 1.526,
+ "cam_yaw_deg": 208,
+ "cam_conf": "medium",
+ "cam_reason": "The camera is positioned on the east plaza of the Academy of Arts & Design (美术学院, 46m W). The east facade with its curved entrance canopy and slanted glass atrium is on the right, receding toward a vanishing point on the left (south, ~180 deg) with an open plaza and distant viaduct to the south/southeast, indicating a south-southwest heading around 208 deg."
+}

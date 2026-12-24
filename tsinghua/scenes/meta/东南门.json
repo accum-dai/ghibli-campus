@@ -1,0 +1,124 @@
+{
+ "horizon_y": 0.705,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.82
+  ],
+  [
+   0.1,
+   0.785
+  ],
+  [
+   0.21,
+   0.77
+  ],
+  [
+   0.26,
+   0.77
+  ],
+  [
+   0.26,
+   0.785
+  ],
+  [
+   0.225,
+   0.815
+  ],
+  [
+   0.32,
+   0.86
+  ],
+  [
+   0.47,
+   0.88
+  ],
+  [
+   0.53,
+   0.88
+  ],
+  [
+   0.68,
+   0.86
+  ],
+  [
+   0.775,
+   0.815
+  ],
+  [
+   0.73,
+   0.785
+  ],
+  [
+   0.73,
+   0.77
+  ],
+  [
+   0.78,
+   0.77
+  ],
+  [
+   0.89,
+   0.78
+  ],
+  [
+   1.0,
+   0.8
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.3,
+ "far_y": 0.77,
+ "person_h_far": 0.08,
+ "spawn": [
+  0.5,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.695,
+   "foot_y": 0.838,
+   "x": 0.135
+  },
+  {
+   "head_top_y": 0.691,
+   "foot_y": 0.84,
+   "x": 0.155
+  },
+  {
+   "head_top_y": 0.703,
+   "foot_y": 0.789,
+   "x": 0.246
+  },
+  {
+   "head_top_y": 0.694,
+   "foot_y": 0.783,
+   "x": 0.268
+  },
+  {
+   "head_top_y": 0.695,
+   "foot_y": 0.78,
+   "x": 0.737
+  },
+  {
+   "head_top_y": 0.696,
+   "foot_y": 0.78,
+   "x": 0.75
+  }
+ ],
+ "horizon_people": 0.705,
+ "person_k": 1.112,
+ "cam_yaw_deg": 358,
+ "cam_conf": "high",
+ "cam_reason": "The camera stands directly in front of the Southeast Gate (主校门) facing the '清华大学' tablet and looking straight along the central axis toward the Main Building (主楼, 358° N) visible between the two pillars."
+}

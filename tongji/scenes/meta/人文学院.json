@@ -1,0 +1,118 @@
+{
+ "horizon_y": 0.765,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.975
+  ],
+  [
+   0.23,
+   0.96
+  ],
+  [
+   0.555,
+   0.865
+  ],
+  [
+   0.635,
+   0.835
+  ],
+  [
+   0.64,
+   0.82
+  ],
+  [
+   0.57,
+   0.745
+  ],
+  [
+   0.64,
+   0.75
+  ],
+  [
+   0.75,
+   0.81
+  ],
+  [
+   0.83,
+   0.81
+  ],
+  [
+   0.84,
+   0.765
+  ],
+  [
+   0.96,
+   0.765
+  ],
+  [
+   1.0,
+   0.81
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.242,
+ "far_y": 0.745,
+ "person_h_far": 0.048,
+ "spawn": [
+  0.52,
+  0.92
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.703,
+   "foot_y": 0.746,
+   "x": 0.611
+  },
+  {
+   "head_top_y": 0.706,
+   "foot_y": 0.749,
+   "x": 0.621
+  },
+  {
+   "head_top_y": 0.733,
+   "foot_y": 0.778,
+   "x": 0.66
+  },
+  {
+   "head_top_y": 0.754,
+   "foot_y": 0.829,
+   "x": 0.701
+  },
+  {
+   "head_top_y": 0.761,
+   "foot_y": 0.818,
+   "x": 0.792
+  },
+  {
+   "head_top_y": 0.76,
+   "foot_y": 0.818,
+   "x": 0.801
+  },
+  {
+   "head_top_y": 0.743,
+   "foot_y": 0.778,
+   "x": 0.904
+  },
+  {
+   "head_top_y": 0.748,
+   "foot_y": 0.796,
+   "x": 0.946
+  }
+ ],
+ "horizon_people": 0.765,
+ "person_k": 1.133,
+ "cam_yaw_deg": 32,
+ "cam_conf": "high",
+ "cam_reason": "The camera stands on the southern/southwestern plaza near Chifeng Road (SW) looking north-northeast toward the Humanities Building (Yuntong Building): the rock inscribed '人文学院' and the main wing are on the left-center, while the cylindrical rotunda and neighboring buildings toward 中德学部 (37° NE, 37m) and 德文图书馆 (NE, 52m) appear to the right, with the plaza opening eastward toward 爱校路 (E, 57m)."
+}

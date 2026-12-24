@@ -1,0 +1,85 @@
+{
+ "horizon_y": 0.805,
+ "walk_polygon": [
+  [
+   0.09,
+   1.0
+  ],
+  [
+   0.09,
+   0.94
+  ],
+  [
+   0.21,
+   0.93
+  ],
+  [
+   0.34,
+   0.87
+  ],
+  [
+   0.42,
+   0.87
+  ],
+  [
+   0.43,
+   0.852
+  ],
+  [
+   0.57,
+   0.852
+  ],
+  [
+   0.58,
+   0.87
+  ],
+  [
+   0.67,
+   0.87
+  ],
+  [
+   0.82,
+   0.94
+  ],
+  [
+   0.94,
+   0.95
+  ],
+  [
+   0.94,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.2,
+ "far_y": 0.852,
+ "person_h_far": 0.056,
+ "spawn": [
+  0.5,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.793,
+   "foot_y": 0.849,
+   "x": 0.491
+  },
+  {
+   "head_top_y": 0.79,
+   "foot_y": 0.852,
+   "x": 0.521
+  },
+  {
+   "head_top_y": 0.802,
+   "foot_y": 0.884,
+   "x": 0.561
+  }
+ ],
+ "horizon_people": 0.805,
+ "person_k": 1.273,
+ "cam_yaw_deg": 0,
+ "cam_conf": "high",
+ "cam_reason": "The painting looks directly at the iconic south-facing main entrance of 教学北楼 (with its twin square lattice screens and central canopy) from its paved forecourt along the east-west central axis. Since 教学北楼 sits on the north side of the central axis (with 毛主席像 and 教学南楼 to the south), facing its front facade squarely means the camera is looking North (0°)."
+}

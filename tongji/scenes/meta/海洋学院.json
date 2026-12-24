@@ -1,0 +1,92 @@
+{
+ "horizon_y": 0.798,
+ "walk_polygon": [
+  [
+   0.06,
+   1.0
+  ],
+  [
+   0.06,
+   0.92
+  ],
+  [
+   0.0,
+   0.9
+  ],
+  [
+   0.0,
+   0.86
+  ],
+  [
+   0.18,
+   0.86
+  ],
+  [
+   0.28,
+   0.855
+  ],
+  [
+   0.38,
+   0.825
+  ],
+  [
+   0.42,
+   0.812
+  ],
+  [
+   0.47,
+   0.812
+  ],
+  [
+   0.53,
+   0.83
+  ],
+  [
+   0.68,
+   0.84
+  ],
+  [
+   0.69,
+   0.89
+  ],
+  [
+   0.8,
+   0.92
+  ],
+  [
+   1.0,
+   0.97
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.19,
+ "far_y": 0.812,
+ "person_h_far": 0.018,
+ "spawn": [
+  0.45,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": true,
+ "people": [
+  {
+   "head_top_y": 0.797,
+   "foot_y": 0.842,
+   "x": 0.295
+  },
+  {
+   "head_top_y": 0.798,
+   "foot_y": 0.822,
+   "x": 0.415
+  }
+ ],
+ "horizon_people": 0.798,
+ "person_k": 1.011,
+ "cam_yaw_deg": 274,
+ "cam_conf": "high",
+ "cam_reason": "Looking straight west down the tree-lined avenue toward the distinctive arched roof of Tongji Auditorium (大礼堂, 271° W) near center-left, with the Ocean College building (海洋学院) and its foreground sculpture on the right (North side of the road) and trees with a small booth on the left (South)."
+}

@@ -1,0 +1,172 @@
+{
+ "horizon_y": 0.45,
+ "walk_polygon": [
+  [
+   0.19,
+   0.73
+  ],
+  [
+   0.26,
+   0.68
+  ],
+  [
+   0.42,
+   0.61
+  ],
+  [
+   0.57,
+   0.55
+  ],
+  [
+   0.63,
+   0.52
+  ],
+  [
+   0.73,
+   0.52
+  ],
+  [
+   0.84,
+   0.55
+  ],
+  [
+   0.92,
+   0.6
+  ],
+  [
+   0.91,
+   0.67
+  ],
+  [
+   0.84,
+   0.77
+  ],
+  [
+   0.74,
+   0.85
+  ],
+  [
+   0.62,
+   0.88
+  ],
+  [
+   0.58,
+   0.79
+  ],
+  [
+   0.5,
+   0.78
+  ],
+  [
+   0.45,
+   0.85
+  ],
+  [
+   0.44,
+   0.94
+  ],
+  [
+   0.33,
+   0.92
+  ],
+  [
+   0.23,
+   0.86
+  ],
+  [
+   0.19,
+   0.8
+  ]
+ ],
+ "person_h_bottom": 0.055,
+ "far_y": 0.52,
+ "person_h_far": 0.01,
+ "spawn": [
+  0.4,
+  0.86
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.727,
+   "foot_y": 0.761,
+   "x": 0.198
+  },
+  {
+   "head_top_y": 0.729,
+   "foot_y": 0.761,
+   "x": 0.207
+  },
+  {
+   "head_top_y": 0.725,
+   "foot_y": 0.758,
+   "x": 0.215
+  },
+  {
+   "head_top_y": 0.655,
+   "foot_y": 0.68,
+   "x": 0.219
+  },
+  {
+   "head_top_y": 0.656,
+   "foot_y": 0.68,
+   "x": 0.224
+  },
+  {
+   "head_top_y": 0.713,
+   "foot_y": 0.742,
+   "x": 0.296
+  },
+  {
+   "head_top_y": 0.813,
+   "foot_y": 0.844,
+   "x": 0.34
+  },
+  {
+   "head_top_y": 0.83,
+   "foot_y": 0.865,
+   "x": 0.376
+  },
+  {
+   "head_top_y": 0.834,
+   "foot_y": 0.868,
+   "x": 0.388
+  },
+  {
+   "head_top_y": 0.692,
+   "foot_y": 0.718,
+   "x": 0.842
+  },
+  {
+   "head_top_y": 0.693,
+   "foot_y": 0.719,
+   "x": 0.848
+  },
+  {
+   "head_top_y": 0.761,
+   "foot_y": 0.784,
+   "x": 0.841
+  },
+  {
+   "head_top_y": 0.55,
+   "foot_y": 0.566,
+   "x": 0.495
+  },
+  {
+   "head_top_y": 0.515,
+   "foot_y": 0.529,
+   "x": 0.627
+  },
+  {
+   "head_top_y": 0.514,
+   "foot_y": 0.528,
+   "x": 0.635
+  }
+ ],
+ "horizon_people": 0.39,
+ "cam_yaw_deg": 340,
+ "cam_conf": "high",
+ "cam_reason": "The 129 Gymnasium with its grandstand and rooftop tennis courts (map direction NW 299°) is on the left side of the frame, the football field (N) extends from bottom-left toward center-right, and the tall campus buildings and flagpole toward the NE (25°-45°) appear on the right, indicating the camera faces North-Northwest (~340°)."
+}

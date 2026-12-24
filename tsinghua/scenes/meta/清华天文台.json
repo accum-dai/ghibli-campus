@@ -1,0 +1,123 @@
+{
+ "horizon_y": 0.8,
+ "walk_polygon": [
+  [
+   0.12,
+   1.0
+  ],
+  [
+   0.18,
+   0.93
+  ],
+  [
+   0.22,
+   0.875
+  ],
+  [
+   0.29,
+   0.855
+  ],
+  [
+   0.35,
+   0.845
+  ],
+  [
+   0.4,
+   0.855
+  ],
+  [
+   0.43,
+   0.868
+  ],
+  [
+   0.53,
+   0.875
+  ],
+  [
+   0.65,
+   0.878
+  ],
+  [
+   0.77,
+   0.872
+  ],
+  [
+   0.82,
+   0.88
+  ],
+  [
+   0.86,
+   0.92
+  ],
+  [
+   0.9,
+   0.96
+  ],
+  [
+   0.91,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.225,
+ "far_y": 0.845,
+ "person_h_far": 0.045,
+ "spawn": [
+  0.5,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.784,
+   "foot_y": 0.94,
+   "x": 0.238
+  },
+  {
+   "head_top_y": 0.775,
+   "foot_y": 0.942,
+   "x": 0.268
+  },
+  {
+   "head_top_y": 0.794,
+   "foot_y": 0.876,
+   "x": 0.298
+  },
+  {
+   "head_top_y": 0.799,
+   "foot_y": 0.876,
+   "x": 0.312
+  },
+  {
+   "head_top_y": 0.806,
+   "foot_y": 0.868,
+   "x": 0.376
+  },
+  {
+   "head_top_y": 0.805,
+   "foot_y": 0.874,
+   "x": 0.391
+  },
+  {
+   "head_top_y": 0.784,
+   "foot_y": 0.888,
+   "x": 0.72
+  },
+  {
+   "head_top_y": 0.781,
+   "foot_y": 0.888,
+   "x": 0.742
+  },
+  {
+   "head_top_y": 0.793,
+   "foot_y": 0.871,
+   "x": 0.773
+  }
+ ],
+ "horizon_people": 0.8,
+ "person_k": 1.099,
+ "cam_yaw_deg": 315,
+ "cam_conf": "medium",
+ "cam_reason": "High-angle sunlight from the left illuminates the left faces of the octagonal observatory tower and right-side brick wall, indicating a southwest afternoon sun while the camera faces northwest toward the observatory on the right and the Medical Science Building peeking above the trees on the left."
+}

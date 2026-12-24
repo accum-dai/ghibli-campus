@@ -1,0 +1,89 @@
+{
+ "horizon_y": 0.76,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.845
+  ],
+  [
+   0.05,
+   0.84
+  ],
+  [
+   0.11,
+   0.83
+  ],
+  [
+   0.23,
+   0.84
+  ],
+  [
+   0.24,
+   0.895
+  ],
+  [
+   0.45,
+   0.89
+  ],
+  [
+   0.68,
+   0.88
+  ],
+  [
+   0.86,
+   0.865
+  ],
+  [
+   0.89,
+   0.84
+  ],
+  [
+   0.93,
+   0.83
+  ],
+  [
+   0.8,
+   0.895
+  ],
+  [
+   0.6,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.25,
+ "far_y": 0.83,
+ "person_h_far": 0.085,
+ "spawn": [
+  0.45,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.751,
+   "foot_y": 0.875,
+   "x": 0.114
+  },
+  {
+   "head_top_y": 0.752,
+   "foot_y": 0.848,
+   "x": 0.869
+  },
+  {
+   "head_top_y": 0.756,
+   "foot_y": 0.836,
+   "x": 0.924
+  }
+ ],
+ "horizon_people": 0.76,
+ "person_k": 1.078,
+ "cam_yaw_deg": 190,
+ "cam_conf": "high",
+ "cam_reason": "The painting shows the north-facing main entrance portico of Xueyuan Dining Plaza (学苑饮食广场 TONGJI) viewed from near South Avenue (南大道, 38m NE), so the camera faces south-southwest (~190 deg) with the taller east wing on the left (toward 南北楼, 128m E) and the ramp, trees, and grassy slope on the right (toward 青年楼, 46m W and 解放楼, 65m SW)."
+}

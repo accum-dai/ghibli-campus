@@ -1,0 +1,137 @@
+{
+ "horizon_y": 0.695,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   1.0,
+   0.91
+  ],
+  [
+   0.82,
+   0.835
+  ],
+  [
+   0.84,
+   0.78
+  ],
+  [
+   0.7,
+   0.77
+  ],
+  [
+   0.635,
+   0.77
+  ],
+  [
+   0.61,
+   0.765
+  ],
+  [
+   0.44,
+   0.765
+  ],
+  [
+   0.43,
+   0.772
+  ],
+  [
+   0.35,
+   0.772
+  ],
+  [
+   0.31,
+   0.77
+  ],
+  [
+   0.16,
+   0.775
+  ],
+  [
+   0.14,
+   0.83
+  ],
+  [
+   0.0,
+   0.85
+  ]
+ ],
+ "person_h_bottom": 0.34,
+ "far_y": 0.765,
+ "person_h_far": 0.08,
+ "spawn": [
+  0.5,
+  0.9
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": true,
+ "people": [
+  {
+   "head_top_y": 0.676,
+   "foot_y": 0.812,
+   "x": 0.035
+  },
+  {
+   "head_top_y": 0.682,
+   "foot_y": 0.79,
+   "x": 0.315
+  },
+  {
+   "head_top_y": 0.685,
+   "foot_y": 0.775,
+   "x": 0.351
+  },
+  {
+   "head_top_y": 0.68,
+   "foot_y": 0.778,
+   "x": 0.363
+  },
+  {
+   "head_top_y": 0.687,
+   "foot_y": 0.774,
+   "x": 0.44
+  },
+  {
+   "head_top_y": 0.684,
+   "foot_y": 0.776,
+   "x": 0.451
+  },
+  {
+   "head_top_y": 0.689,
+   "foot_y": 0.771,
+   "x": 0.585
+  },
+  {
+   "head_top_y": 0.692,
+   "foot_y": 0.769,
+   "x": 0.597
+  },
+  {
+   "head_top_y": 0.691,
+   "foot_y": 0.768,
+   "x": 0.662
+  },
+  {
+   "head_top_y": 0.676,
+   "foot_y": 0.786,
+   "x": 0.781
+  },
+  {
+   "head_top_y": 0.683,
+   "foot_y": 0.787,
+   "x": 0.8
+  }
+ ],
+ "horizon_people": 0.695,
+ "person_k": 1.13,
+ "cam_yaw_deg": 0,
+ "cam_conf": "high",
+ "cam_reason": "The camera is positioned directly outside Tsinghua University's South Gate (南门), facing the '清华大学' plaque on the gate pillar and looking straight north along the tree-lined avenue into the campus."
+}

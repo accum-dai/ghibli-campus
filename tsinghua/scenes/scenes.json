@@ -1,0 +1,4543 @@
+[
+ {
+  "id": "二校门",
+  "name": "二校门",
+  "en": "Second Gate (Old Gate)",
+  "desc": "建于 1909 年的青白石三孔拱门，清华园最具代表性的精神地标，匾额由那桐题写“清华园”。",
+  "pos": [
+   -157.4,
+   219.5
+  ],
+  "meta": {
+   "horizon_y": 0.76,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.915
+    ],
+    [
+     0.13,
+     0.905
+    ],
+    [
+     0.13,
+     0.835
+    ],
+    [
+     0.31,
+     0.835
+    ],
+    [
+     0.32,
+     0.85
+    ],
+    [
+     0.465,
+     0.845
+    ],
+    [
+     0.47,
+     0.79
+    ],
+    [
+     0.53,
+     0.79
+    ],
+    [
+     0.545,
+     0.845
+    ],
+    [
+     0.69,
+     0.845
+    ],
+    [
+     0.7,
+     0.835
+    ],
+    [
+     0.87,
+     0.835
+    ],
+    [
+     0.87,
+     0.895
+    ],
+    [
+     1.0,
+     0.9
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.245,
+   "far_y": 0.79,
+   "person_h_far": 0.035,
+   "spawn": [
+    0.5,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.75,
+     "foot_y": 0.842,
+     "x": 0.182
+    },
+    {
+     "head_top_y": 0.748,
+     "foot_y": 0.84,
+     "x": 0.194
+    },
+    {
+     "head_top_y": 0.746,
+     "foot_y": 0.856,
+     "x": 0.3
+    },
+    {
+     "head_top_y": 0.753,
+     "foot_y": 0.84,
+     "x": 0.382
+    },
+    {
+     "head_top_y": 0.762,
+     "foot_y": 0.822,
+     "x": 0.486
+    },
+    {
+     "head_top_y": 0.746,
+     "foot_y": 0.835,
+     "x": 0.526
+    },
+    {
+     "head_top_y": 0.753,
+     "foot_y": 0.826,
+     "x": 0.625
+    },
+    {
+     "head_top_y": 0.751,
+     "foot_y": 0.826,
+     "x": 0.635
+    },
+    {
+     "head_top_y": 0.755,
+     "foot_y": 0.826,
+     "x": 0.692
+    }
+   ],
+   "horizon_people": 0.76,
+   "person_k": 1.122,
+   "cam_yaw_deg": 7,
+   "cam_conf": "high",
+   "cam_reason": "The camera faces the front facade of the Old Gate (Erxiaomen) bearing the '清華園' plaque, which faces south, looking straight north along the central campus axis toward the Sundial (at 7 degrees)."
+  },
+  "depth": true,
+  "prev": "东南门",
+  "next": "清华学堂",
+  "links": [
+   {
+    "id": "荷塘月色",
+    "dist": 396,
+    "dx": -0.963,
+    "dz": -0.271
+   },
+   {
+    "id": "日晷",
+    "dist": 119,
+    "dx": 0.116,
+    "dz": -0.993
+   },
+   {
+    "id": "清华学堂",
+    "dist": 190,
+    "dx": 0.518,
+    "dz": -0.856
+   },
+   {
+    "id": "南门",
+    "dist": 385,
+    "dx": 0.569,
+    "dz": 0.823
+   }
+  ]
+ },
+ {
+  "id": "清华学堂",
+  "name": "清华学堂",
+  "en": "Tsinghua Xuetang",
+  "desc": "1911 年落成的德国古典风格两层红砖建筑，清华早期四大建筑之一，见证清华百年学术薪火。",
+  "pos": [
+   -59.0,
+   56.9
+  ],
+  "meta": {
+   "horizon_y": 0.79,
+   "walk_polygon": [
+    [
+     0.0,
+     0.84
+    ],
+    [
+     0.11,
+     0.848
+    ],
+    [
+     0.23,
+     0.853
+    ],
+    [
+     0.38,
+     0.858
+    ],
+    [
+     0.55,
+     0.862
+    ],
+    [
+     0.67,
+     0.862
+    ],
+    [
+     0.71,
+     0.852
+    ],
+    [
+     0.76,
+     0.86
+    ],
+    [
+     0.88,
+     0.862
+    ],
+    [
+     0.92,
+     0.858
+    ],
+    [
+     0.96,
+     0.84
+    ],
+    [
+     1.0,
+     0.835
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.215,
+   "far_y": 0.835,
+   "person_h_far": 0.04,
+   "spawn": [
+    0.5,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.796,
+     "foot_y": 0.855,
+     "x": 0.076
+    },
+    {
+     "head_top_y": 0.798,
+     "foot_y": 0.856,
+     "x": 0.085
+    },
+    {
+     "head_top_y": 0.792,
+     "foot_y": 0.861,
+     "x": 0.163
+    },
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.867,
+     "x": 0.33
+    },
+    {
+     "head_top_y": 0.796,
+     "foot_y": 0.865,
+     "x": 0.341
+    },
+    {
+     "head_top_y": 0.792,
+     "foot_y": 0.877,
+     "x": 0.873
+    }
+   ],
+   "horizon_people": 0.79,
+   "person_k": 0.946,
+   "cam_yaw_deg": 330,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows the iconic south-facing main facade of Tsinghua Xuetang (with the entrance portico on the east/right side and the longer wing extending west/left), viewed from the southeast plaza so the east side wall recedes to the right, indicating a north-northwest viewing direction around 330 degrees."
+  },
+  "depth": true,
+  "prev": "二校门",
+  "next": "日晷",
+  "links": [
+   {
+    "id": "大草坪",
+    "dist": 91,
+    "dx": -0.939,
+    "dz": -0.345
+   },
+   {
+    "id": "日晷",
+    "dist": 96,
+    "dx": -0.884,
+    "dz": 0.468
+   },
+   {
+    "id": "二校门",
+    "dist": 190,
+    "dx": -0.518,
+    "dz": 0.856
+   }
+  ]
+ },
+ {
+  "id": "日晷",
+  "name": "日晷",
+  "en": "Tsinghua Sundial",
+  "desc": "大礼堂前草坪南端由 1920 级校友捐建的石刻日晷，底座镌刻“行胜于言”清华校风。",
+  "pos": [
+   -143.6,
+   101.7
+  ],
+  "meta": {
+   "horizon_y": 0.64,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.83
+    ],
+    [
+     0.09,
+     0.77
+    ],
+    [
+     0.08,
+     0.675
+    ],
+    [
+     0.18,
+     0.665
+    ],
+    [
+     0.28,
+     0.655
+    ],
+    [
+     0.435,
+     0.655
+    ],
+    [
+     0.56,
+     0.66
+    ],
+    [
+     0.78,
+     0.665
+    ],
+    [
+     0.88,
+     0.675
+    ],
+    [
+     0.93,
+     0.75
+    ],
+    [
+     1.0,
+     0.8
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.3,
+   "far_y": 0.655,
+   "person_h_far": 0.028,
+   "spawn": [
+    0.5,
+    0.91
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.643,
+     "foot_y": 0.675,
+     "x": 0.114
+    },
+    {
+     "head_top_y": 0.64,
+     "foot_y": 0.674,
+     "x": 0.122
+    },
+    {
+     "head_top_y": 0.68,
+     "foot_y": 0.793,
+     "x": 0.144
+    },
+    {
+     "head_top_y": 0.638,
+     "foot_y": 0.671,
+     "x": 0.787
+    },
+    {
+     "head_top_y": 0.64,
+     "foot_y": 0.672,
+     "x": 0.793
+    },
+    {
+     "head_top_y": 0.668,
+     "foot_y": 0.757,
+     "x": 0.854
+    },
+    {
+     "head_top_y": 0.674,
+     "foot_y": 0.789,
+     "x": 0.908
+    }
+   ],
+   "horizon_people": 0.64,
+   "person_k": 0.914,
+   "cam_yaw_deg": 12,
+   "cam_conf": "high",
+   "cam_reason": "From the Sundial (日晷), the Great Lawn (大草坪) and Tsinghua Auditorium (大礼堂) lie due North (around 0°). In the painting, the distinctive domed Auditorium across the lawn appears left of the center axis while the Sundial is in the foreground right, indicating the camera is facing slightly east of North (about 12°)."
+  },
+  "depth": true,
+  "prev": "清华学堂",
+  "next": "大草坪",
+  "links": [
+   {
+    "id": "二校门",
+    "dist": 119,
+    "dx": -0.116,
+    "dz": 0.993
+   },
+   {
+    "id": "大草坪",
+    "dist": 76,
+    "dx": -0.007,
+    "dz": -1.0
+   },
+   {
+    "id": "土木馆",
+    "dist": 87,
+    "dx": 0.674,
+    "dz": 0.739
+   },
+   {
+    "id": "清华学堂",
+    "dist": 96,
+    "dx": 0.884,
+    "dz": -0.468
+   }
+  ]
+ },
+ {
+  "id": "大草坪",
+  "name": "大草坪",
+  "en": "The Grand Lawn",
+  "desc": "被清华学堂、日晷、大礼堂与科学馆环抱的中央绿地，晴日树影斑驳，游人常驻足于此。",
+  "pos": [
+   -144.1,
+   25.6
+  ],
+  "meta": {
+   "horizon_y": 0.672,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.75
+    ],
+    [
+     0.06,
+     0.76
+    ],
+    [
+     0.1,
+     0.79
+    ],
+    [
+     0.28,
+     0.785
+    ],
+    [
+     0.28,
+     0.715
+    ],
+    [
+     0.35,
+     0.7
+    ],
+    [
+     0.45,
+     0.685
+    ],
+    [
+     0.65,
+     0.685
+    ],
+    [
+     0.75,
+     0.685
+    ],
+    [
+     0.87,
+     0.69
+    ],
+    [
+     1.0,
+     0.7
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.33,
+   "far_y": 0.685,
+   "person_h_far": 0.018,
+   "spawn": [
+    0.5,
+    0.88
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.671,
+     "foot_y": 0.697,
+     "x": 0.474
+    },
+    {
+     "head_top_y": 0.675,
+     "foot_y": 0.695,
+     "x": 0.547
+    },
+    {
+     "head_top_y": 0.669,
+     "foot_y": 0.711,
+     "x": 0.579
+    },
+    {
+     "head_top_y": 0.671,
+     "foot_y": 0.695,
+     "x": 0.686
+    },
+    {
+     "head_top_y": 0.673,
+     "foot_y": 0.695,
+     "x": 0.692
+    },
+    {
+     "head_top_y": 0.658,
+     "foot_y": 0.73,
+     "x": 0.916
+    }
+   ],
+   "horizon_people": 0.672,
+   "person_k": 1.042,
+   "cam_yaw_deg": 342,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands at the southern edge of the Great Lawn looking north-northwest: the Great Auditorium (大礼堂, due north at 353°) appears slightly right of center, while the Science Building (科学馆) flanks the left side of the lawn."
+  },
+  "depth": true,
+  "prev": "日晷",
+  "next": "大礼堂",
+  "links": [
+   {
+    "id": "科学馆",
+    "dist": 54,
+    "dx": -0.997,
+    "dz": -0.079
+   },
+   {
+    "id": "大礼堂",
+    "dist": 108,
+    "dx": -0.122,
+    "dz": -0.993
+   },
+   {
+    "id": "日晷",
+    "dist": 76,
+    "dx": 0.007,
+    "dz": 1.0
+   },
+   {
+    "id": "清华学堂",
+    "dist": 91,
+    "dx": 0.939,
+    "dz": 0.345
+   }
+  ]
+ },
+ {
+  "id": "大礼堂",
+  "name": "大礼堂",
+  "en": "Tsinghua Auditorium",
+  "desc": "1920 年建成的罗马风格铜顶红砖礼堂，四根爱奥尼克大理石柱庄严典雅，位居四大建筑之首。",
+  "pos": [
+   -157.3,
+   -81.6
+  ],
+  "meta": {
+   "horizon_y": 0.71,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.765
+    ],
+    [
+     0.12,
+     0.762
+    ],
+    [
+     0.25,
+     0.752
+    ],
+    [
+     0.39,
+     0.745
+    ],
+    [
+     0.41,
+     0.71
+    ],
+    [
+     0.59,
+     0.71
+    ],
+    [
+     0.61,
+     0.745
+    ],
+    [
+     0.76,
+     0.75
+    ],
+    [
+     0.84,
+     0.758
+    ],
+    [
+     0.94,
+     0.764
+    ],
+    [
+     1.0,
+     0.768
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.15,
+   "far_y": 0.71,
+   "person_h_far": 0.038,
+   "spawn": [
+    0.5,
+    0.9
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.717,
+     "foot_y": 0.752,
+     "x": 0.544
+    },
+    {
+     "head_top_y": 0.718,
+     "foot_y": 0.752,
+     "x": 0.552
+    },
+    {
+     "head_top_y": 0.717,
+     "foot_y": 0.749,
+     "x": 0.722
+    },
+    {
+     "head_top_y": 0.717,
+     "foot_y": 0.749,
+     "x": 0.73
+    }
+   ],
+   "horizon_people": 0.71,
+   "person_k": 0.821,
+   "cam_yaw_deg": 355,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows a straight-on frontal view of the Tsinghua Auditorium (大礼堂) from across the Great Lawn (大草坪). Since the Great Lawn lies directly south of the Auditorium (173° from it) and the Auditorium's main portico faces south, viewing it head-on requires looking almost due north (~353°–0°)."
+  },
+  "depth": true,
+  "prev": "大草坪",
+  "next": "老图书馆",
+  "links": [
+   {
+    "id": "科学馆",
+    "dist": 111,
+    "dx": -0.37,
+    "dz": 0.929
+   },
+   {
+    "id": "大草坪",
+    "dist": 108,
+    "dx": 0.122,
+    "dz": 0.993
+   },
+   {
+    "id": "土木馆",
+    "dist": 258,
+    "dx": 0.281,
+    "dz": 0.96
+   },
+   {
+    "id": "老图书馆",
+    "dist": 127,
+    "dx": 0.336,
+    "dz": -0.942
+   }
+  ]
+ },
+ {
+  "id": "老图书馆",
+  "name": "老图书馆",
+  "en": "Old Library",
+  "desc": "建于 1919 年、后经梁思成等扩建的红砖攀爬山虎老馆，红砖绿蔓与拱窗是清华园经典画卷。",
+  "pos": [
+   -114.6,
+   -201.1
+  ],
+  "meta": {
+   "horizon_y": 0.743,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.885
+    ],
+    [
+     0.24,
+     0.855
+    ],
+    [
+     0.18,
+     0.84
+    ],
+    [
+     0.42,
+     0.832
+    ],
+    [
+     0.52,
+     0.812
+    ],
+    [
+     0.58,
+     0.8
+    ],
+    [
+     0.66,
+     0.805
+    ],
+    [
+     0.74,
+     0.815
+    ],
+    [
+     0.85,
+     0.82
+    ],
+    [
+     0.84,
+     0.855
+    ],
+    [
+     0.89,
+     0.88
+    ],
+    [
+     1.0,
+     0.9
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.27,
+   "far_y": 0.8,
+   "person_h_far": 0.065,
+   "spawn": [
+    0.5,
+    0.91
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.742,
+     "foot_y": 0.835,
+     "x": 0.252
+    },
+    {
+     "head_top_y": 0.741,
+     "foot_y": 0.838,
+     "x": 0.351
+    },
+    {
+     "head_top_y": 0.742,
+     "foot_y": 0.812,
+     "x": 0.641
+    },
+    {
+     "head_top_y": 0.639,
+     "foot_y": 0.688,
+     "x": 0.733
+    }
+   ],
+   "horizon_people": 0.743,
+   "person_k": 1.014,
+   "cam_yaw_deg": 55,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands in the southwest plaza looking northeast at the Old Library: the shaded west-facing end wall of the 1931 reading room wing recedes to the left, while its south-facing arched-window facade and the main ivy-covered south entrance with stone stairs recede to the right."
+  },
+  "depth": true,
+  "prev": "大礼堂",
+  "next": "李文正馆",
+  "links": [
+   {
+    "id": "清华大学图书馆",
+    "dist": 107,
+    "dx": -0.986,
+    "dz": -0.166
+   },
+   {
+    "id": "校河",
+    "dist": 176,
+    "dx": -0.938,
+    "dz": 0.347
+   },
+   {
+    "id": "李文正馆",
+    "dist": 119,
+    "dx": -0.803,
+    "dz": -0.596
+   },
+   {
+    "id": "大礼堂",
+    "dist": 127,
+    "dx": -0.336,
+    "dz": 0.942
+   }
+  ]
+ },
+ {
+  "id": "李文正馆",
+  "name": "图书馆北馆（李文正馆）",
+  "en": "Li Wenzheng Library (North)",
+  "desc": "清华大学图书馆北馆，庄重大气的现代砖石与玻璃庭院阅览空间，安静开阔。",
+  "pos": [
+   -210.3,
+   -272.2
+  ],
+  "meta": {
+   "horizon_y": 0.725,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.85
+    ],
+    [
+     0.16,
+     0.845
+    ],
+    [
+     0.24,
+     0.82
+    ],
+    [
+     0.31,
+     0.815
+    ],
+    [
+     0.39,
+     0.8
+    ],
+    [
+     0.43,
+     0.78
+    ],
+    [
+     0.56,
+     0.78
+    ],
+    [
+     0.59,
+     0.805
+    ],
+    [
+     0.69,
+     0.815
+    ],
+    [
+     0.78,
+     0.835
+    ],
+    [
+     0.86,
+     0.85
+    ],
+    [
+     1.0,
+     0.865
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.28,
+   "far_y": 0.78,
+   "person_h_far": 0.052,
+   "spawn": [
+    0.5,
+    0.91
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.733,
+     "foot_y": 0.788,
+     "x": 0.443
+    },
+    {
+     "head_top_y": 0.733,
+     "foot_y": 0.788,
+     "x": 0.454
+    },
+    {
+     "head_top_y": 0.736,
+     "foot_y": 0.802,
+     "x": 0.572
+    },
+    {
+     "head_top_y": 0.734,
+     "foot_y": 0.802,
+     "x": 0.585
+    },
+    {
+     "head_top_y": 0.735,
+     "foot_y": 0.838,
+     "x": 0.763
+    },
+    {
+     "head_top_y": 0.744,
+     "foot_y": 0.873,
+     "x": 0.876
+    },
+    {
+     "head_top_y": 0.752,
+     "foot_y": 0.873,
+     "x": 0.905
+    }
+   ],
+   "horizon_people": 0.725,
+   "person_k": 0.873,
+   "cam_yaw_deg": 180,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows the main north entrance facade of Tsinghua University Library North Building (李文正馆) across the east-west campus road, with the building's name plaque to the left of the central glass entrance and sunken courtyard railings on both sides; since 逸夫馆 (54m, 191°) is attached to the south side, the camera is north of the building facing due south."
+  },
+  "depth": true,
+  "prev": "老图书馆",
+  "next": "校河",
+  "links": [
+   {
+    "id": "清华大学图书馆",
+    "dist": 54,
+    "dx": -0.19,
+    "dz": 0.982
+   },
+   {
+    "id": "紫荆操场",
+    "dist": 676,
+    "dx": 0.705,
+    "dz": -0.709
+   },
+   {
+    "id": "老图书馆",
+    "dist": 119,
+    "dx": 0.803,
+    "dz": 0.596
+   }
+  ]
+ },
+ {
+  "id": "校河",
+  "name": "校河（万泉河）",
+  "en": "Xiaohe Campus Canal",
+  "desc": "万泉河蜿蜒穿流清华园，白石拱桥与垂柳红叶沿河两岸舒展，远望大礼堂铜顶如画。",
+  "pos": [
+   -280.0,
+   -140.0
+  ],
+  "meta": {
+   "horizon_y": 0.62,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.75
+    ],
+    [
+     0.09,
+     0.725
+    ],
+    [
+     0.16,
+     0.695
+    ],
+    [
+     0.23,
+     0.665
+    ],
+    [
+     0.28,
+     0.64
+    ],
+    [
+     0.3,
+     0.64
+    ],
+    [
+     0.295,
+     0.69
+    ],
+    [
+     0.3,
+     0.74
+    ],
+    [
+     0.325,
+     0.82
+    ],
+    [
+     0.365,
+     0.92
+    ],
+    [
+     0.405,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.39,
+   "far_y": 0.64,
+   "person_h_far": 0.032,
+   "spawn": [
+    0.18,
+    0.86
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.613,
+     "foot_y": 0.695,
+     "x": 0.175
+    },
+    {
+     "head_top_y": 0.616,
+     "foot_y": 0.694,
+     "x": 0.193
+    },
+    {
+     "head_top_y": 0.614,
+     "foot_y": 0.666,
+     "x": 0.249
+    },
+    {
+     "head_top_y": 0.618,
+     "foot_y": 0.718,
+     "x": 0.278
+    }
+   ],
+   "horizon_people": 0.62,
+   "person_k": 1.074,
+   "cam_yaw_deg": 40,
+   "cam_conf": "medium",
+   "cam_reason": "Looking northeast along 校河 with the West bank walkway on the left and the red-brick domed library/auditorium-style buildings (清华大学图书馆 at 37° NE and 老图书馆 at 70° E) visible across the river on the right."
+  },
+  "depth": true,
+  "prev": "李文正馆",
+  "next": "水木清华",
+  "links": [
+   {
+    "id": "水木清华",
+    "dist": 115,
+    "dx": 0.038,
+    "dz": 0.999
+   },
+   {
+    "id": "清华大学图书馆",
+    "dist": 99,
+    "dx": 0.601,
+    "dz": -0.799
+   },
+   {
+    "id": "老图书馆",
+    "dist": 176,
+    "dx": 0.938,
+    "dz": -0.347
+   }
+  ]
+ },
+ {
+  "id": "水木清华",
+  "name": "水木清华",
+  "en": "Shui Mu Qing Hua",
+  "desc": "工字厅北侧清幽池畔园林，荷风垂柳、水榭回廊，“水木清华”匾额为李鸿章次子李经方题写。",
+  "pos": [
+   -275.6,
+   -25.0
+  ],
+  "meta": {
+   "horizon_y": 0.635,
+   "walk_polygon": [
+    [
+     0.0,
+     0.82
+    ],
+    [
+     0.15,
+     0.82
+    ],
+    [
+     0.25,
+     0.83
+    ],
+    [
+     0.42,
+     0.84
+    ],
+    [
+     0.58,
+     0.84
+    ],
+    [
+     0.72,
+     0.83
+    ],
+    [
+     0.81,
+     0.79
+    ],
+    [
+     0.89,
+     0.75
+    ],
+    [
+     0.95,
+     0.72
+    ],
+    [
+     1.0,
+     0.72
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.36,
+   "far_y": 0.72,
+   "person_h_far": 0.11,
+   "spawn": [
+    0.5,
+    0.92
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.627,
+     "foot_y": 0.687,
+     "x": 0.043
+    },
+    {
+     "head_top_y": 0.625,
+     "foot_y": 0.681,
+     "x": 0.082
+    },
+    {
+     "head_top_y": 0.617,
+     "foot_y": 0.667,
+     "x": 0.193
+    },
+    {
+     "head_top_y": 0.598,
+     "foot_y": 0.66,
+     "x": 0.538
+    },
+    {
+     "head_top_y": 0.602,
+     "foot_y": 0.66,
+     "x": 0.685
+    },
+    {
+     "head_top_y": 0.608,
+     "foot_y": 0.66,
+     "x": 0.703
+    },
+    {
+     "head_top_y": 0.618,
+     "foot_y": 0.753,
+     "x": 0.95
+    }
+   ],
+   "horizon_people": 0.635,
+   "person_k": 1.562,
+   "cam_yaw_deg": 150,
+   "cam_conf": "high",
+   "cam_reason": "The camera looks across the lotus pond at the north-facing front facade of the Shuimu Qinghua hall (with Gongziting behind it at 184 degrees South). Because the west (right) side of the hall and terrace appears closer and taller while the east (left) side recedes into the distance, the camera is positioned on the northwest bank looking south-southeast (~150 degrees)."
+  },
+  "depth": true,
+  "prev": "校河",
+  "next": "荷塘月色",
+  "links": [
+   {
+    "id": "荷塘月色",
+    "dist": 297,
+    "dx": -0.887,
+    "dz": 0.462
+   },
+   {
+    "id": "校河",
+    "dist": 115,
+    "dx": -0.038,
+    "dz": -0.999
+   },
+   {
+    "id": "科学馆",
+    "dist": 90,
+    "dx": 0.858,
+    "dz": 0.514
+   }
+  ]
+ },
+ {
+  "id": "荷塘月色",
+  "name": "近春园·荷塘月色",
+  "en": "Jinchunyuan Lotus Pond",
+  "desc": "朱自清笔下《荷塘月色》原型所在，近春园遗址旁夏日田田荷叶与木桥亭影交织成画。",
+  "pos": [
+   -538.7,
+   112.1
+  ],
+  "meta": {
+   "horizon_y": 0.6,
+   "walk_polygon": [
+    [
+     0.22,
+     1.0
+    ],
+    [
+     0.12,
+     0.94
+    ],
+    [
+     0.0,
+     0.9
+    ],
+    [
+     0.0,
+     0.77
+    ],
+    [
+     0.07,
+     0.77
+    ],
+    [
+     0.14,
+     0.86
+    ],
+    [
+     0.26,
+     0.89
+    ],
+    [
+     0.42,
+     0.87
+    ],
+    [
+     0.63,
+     0.88
+    ],
+    [
+     0.76,
+     0.89
+    ],
+    [
+     0.88,
+     0.87
+    ],
+    [
+     1.0,
+     0.86
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.18,
+   "far_y": 0.77,
+   "person_h_far": 0.09,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.728,
+     "foot_y": 0.864,
+     "x": 0.029
+    },
+    {
+     "head_top_y": 0.739,
+     "foot_y": 0.863,
+     "x": 0.05
+    },
+    {
+     "head_top_y": 0.774,
+     "foot_y": 0.903,
+     "x": 0.125
+    },
+    {
+     "head_top_y": 0.768,
+     "foot_y": 0.903,
+     "x": 0.147
+    },
+    {
+     "head_top_y": 0.774,
+     "foot_y": 0.935,
+     "x": 0.793
+    },
+    {
+     "head_top_y": 0.578,
+     "foot_y": 0.638,
+     "x": 0.036
+    },
+    {
+     "head_top_y": 0.58,
+     "foot_y": 0.638,
+     "x": 0.044
+    },
+    {
+     "head_top_y": 0.579,
+     "foot_y": 0.635,
+     "x": 0.062
+    },
+    {
+     "head_top_y": 0.578,
+     "foot_y": 0.625,
+     "x": 0.094
+    },
+    {
+     "head_top_y": 0.58,
+     "foot_y": 0.625,
+     "x": 0.102
+    },
+    {
+     "head_top_y": 0.591,
+     "foot_y": 0.63,
+     "x": 0.955
+    },
+    {
+     "head_top_y": 0.593,
+     "foot_y": 0.632,
+     "x": 0.966
+    }
+   ],
+   "horizon_people": 0.6,
+   "person_k": 1.259,
+   "cam_yaw_deg": 205,
+   "cam_conf": "high",
+   "cam_reason": "Standing on the lakeside stone promenade at 荷塘月色, looking south-southwest across the lotus pond places 临漪榭 (SW, 66m) on the right side of the frame and the stone arch bridge toward 近春园遗址 (S, 55m) on the left."
+  },
+  "depth": true,
+  "prev": "水木清华",
+  "next": "西校门",
+  "links": [
+   {
+    "id": "西校门",
+    "dist": 445,
+    "dx": -0.855,
+    "dz": 0.518
+   },
+   {
+    "id": "清华天文台",
+    "dist": 282,
+    "dx": -0.257,
+    "dz": -0.966
+   },
+   {
+    "id": "水木清华",
+    "dist": 297,
+    "dx": 0.887,
+    "dz": -0.462
+   },
+   {
+    "id": "二校门",
+    "dist": 396,
+    "dx": 0.963,
+    "dz": 0.271
+   }
+  ]
+ },
+ {
+  "id": "西校门",
+  "name": "西校门（正对圆明园）",
+  "en": "West Gate (opp. Yuanmingyuan)",
+  "desc": "清华大学标志性三孔花岗岩西校门，紧邻西侧圆明园遗址南门，门楣“清华大学”四字苍劲庄重。",
+  "pos": [
+   -919.3,
+   342.6
+  ],
+  "meta": {
+   "horizon_y": 0.775,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.86
+    ],
+    [
+     0.22,
+     0.86
+    ],
+    [
+     0.26,
+     0.858
+    ],
+    [
+     0.35,
+     0.858
+    ],
+    [
+     0.37,
+     0.835
+    ],
+    [
+     0.395,
+     0.835
+    ],
+    [
+     0.405,
+     0.855
+    ],
+    [
+     0.6,
+     0.855
+    ],
+    [
+     0.62,
+     0.84
+    ],
+    [
+     0.645,
+     0.84
+    ],
+    [
+     0.655,
+     0.858
+    ],
+    [
+     0.78,
+     0.858
+    ],
+    [
+     1.0,
+     0.86
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.225,
+   "far_y": 0.835,
+   "person_h_far": 0.053,
+   "spawn": [
+    0.5,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.778,
+     "foot_y": 0.865,
+     "x": 0.077
+    },
+    {
+     "head_top_y": 0.766,
+     "foot_y": 0.865,
+     "x": 0.094
+    },
+    {
+     "head_top_y": 0.777,
+     "foot_y": 0.872,
+     "x": 0.346
+    },
+    {
+     "head_top_y": 0.772,
+     "foot_y": 0.875,
+     "x": 0.362
+    },
+    {
+     "head_top_y": 0.785,
+     "foot_y": 0.848,
+     "x": 0.388
+    },
+    {
+     "head_top_y": 0.786,
+     "foot_y": 0.835,
+     "x": 0.459
+    },
+    {
+     "head_top_y": 0.782,
+     "foot_y": 0.836,
+     "x": 0.471
+    },
+    {
+     "head_top_y": 0.782,
+     "foot_y": 0.836,
+     "x": 0.481
+    },
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.832,
+     "x": 0.49
+    },
+    {
+     "head_top_y": 0.785,
+     "foot_y": 0.832,
+     "x": 0.529
+    },
+    {
+     "head_top_y": 0.78,
+     "foot_y": 0.834,
+     "x": 0.542
+    },
+    {
+     "head_top_y": 0.782,
+     "foot_y": 0.858,
+     "x": 0.634
+    },
+    {
+     "head_top_y": 0.764,
+     "foot_y": 0.873,
+     "x": 0.889
+    },
+    {
+     "head_top_y": 0.773,
+     "foot_y": 0.875,
+     "x": 0.909
+    }
+   ],
+   "horizon_people": 0.775,
+   "person_k": 0.915,
+   "cam_yaw_deg": 80,
+   "cam_conf": "medium",
+   "cam_reason": "The camera stands on the entrance plaza outside Tsinghua University's West Gate looking straight through the gate into the campus. Because the West Gate sits along the western perimeter facing west-southwest, looking directly inward along the gate axis corresponds to an east-northeast heading around 80 degrees, placing Lotus Pond (NE 43 degrees) ahead to the left."
+  },
+  "depth": true,
+  "prev": "荷塘月色",
+  "next": "清华天文台",
+  "links": [
+   {
+    "id": "荷塘月色",
+    "dist": 445,
+    "dx": 0.855,
+    "dz": -0.518
+   }
+  ]
+ },
+ {
+  "id": "清华天文台",
+  "name": "清华天文台",
+  "en": "Tsinghua Observatory",
+  "desc": "建于 1931 年的八角形红砖气象台与银色观象圆顶，坐落在西校河畔苍翠林荫之中。",
+  "pos": [
+   -611.1,
+   -160.3
+  ],
+  "meta": {
+   "horizon_y": 0.8,
+   "walk_polygon": [
+    [
+     0.12,
+     1.0
+    ],
+    [
+     0.18,
+     0.93
+    ],
+    [
+     0.22,
+     0.875
+    ],
+    [
+     0.29,
+     0.855
+    ],
+    [
+     0.35,
+     0.845
+    ],
+    [
+     0.4,
+     0.855
+    ],
+    [
+     0.43,
+     0.868
+    ],
+    [
+     0.53,
+     0.875
+    ],
+    [
+     0.65,
+     0.878
+    ],
+    [
+     0.77,
+     0.872
+    ],
+    [
+     0.82,
+     0.88
+    ],
+    [
+     0.86,
+     0.92
+    ],
+    [
+     0.9,
+     0.96
+    ],
+    [
+     0.91,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.225,
+   "far_y": 0.845,
+   "person_h_far": 0.045,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.784,
+     "foot_y": 0.94,
+     "x": 0.238
+    },
+    {
+     "head_top_y": 0.775,
+     "foot_y": 0.942,
+     "x": 0.268
+    },
+    {
+     "head_top_y": 0.794,
+     "foot_y": 0.876,
+     "x": 0.298
+    },
+    {
+     "head_top_y": 0.799,
+     "foot_y": 0.876,
+     "x": 0.312
+    },
+    {
+     "head_top_y": 0.806,
+     "foot_y": 0.868,
+     "x": 0.376
+    },
+    {
+     "head_top_y": 0.805,
+     "foot_y": 0.874,
+     "x": 0.391
+    },
+    {
+     "head_top_y": 0.784,
+     "foot_y": 0.888,
+     "x": 0.72
+    },
+    {
+     "head_top_y": 0.781,
+     "foot_y": 0.888,
+     "x": 0.742
+    },
+    {
+     "head_top_y": 0.793,
+     "foot_y": 0.871,
+     "x": 0.773
+    }
+   ],
+   "horizon_people": 0.8,
+   "person_k": 1.099,
+   "cam_yaw_deg": 315,
+   "cam_conf": "medium",
+   "cam_reason": "High-angle sunlight from the left illuminates the left faces of the octagonal observatory tower and right-side brick wall, indicating a southwest afternoon sun while the camera faces northwest toward the observatory on the right and the Medical Science Building peeking above the trees on the left."
+  },
+  "depth": true,
+  "prev": "西校门",
+  "next": "西体育馆",
+  "links": [
+   {
+    "id": "荷塘月色",
+    "dist": 282,
+    "dx": 0.257,
+    "dz": 0.966
+   },
+   {
+    "id": "西体育馆",
+    "dist": 197,
+    "dx": 0.947,
+    "dz": -0.321
+   }
+  ]
+ },
+ {
+  "id": "西体育馆",
+  "name": "西体育馆",
+  "en": "West Gymnasium",
+  "desc": "1919 年建成的西方古典风格红砖体育馆，“为祖国健康工作五十年”的体育传统由此薪火相传。",
+  "pos": [
+   -424.3,
+   -223.7
+  ],
+  "meta": {
+   "horizon_y": 0.715,
+   "walk_polygon": [
+    [
+     0.06,
+     1.0
+    ],
+    [
+     0.26,
+     0.93
+    ],
+    [
+     0.47,
+     0.87
+    ],
+    [
+     0.46,
+     0.84
+    ],
+    [
+     0.25,
+     0.81
+    ],
+    [
+     0.26,
+     0.79
+    ],
+    [
+     0.59,
+     0.78
+    ],
+    [
+     0.63,
+     0.77
+    ],
+    [
+     0.83,
+     0.76
+    ],
+    [
+     0.91,
+     0.75
+    ],
+    [
+     0.99,
+     0.75
+    ],
+    [
+     0.99,
+     0.79
+    ],
+    [
+     0.92,
+     0.83
+    ],
+    [
+     0.87,
+     0.9
+    ],
+    [
+     0.82,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.29,
+   "far_y": 0.75,
+   "person_h_far": 0.038,
+   "spawn": [
+    0.5,
+    0.92
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.717,
+     "foot_y": 0.753,
+     "x": 0.694
+    },
+    {
+     "head_top_y": 0.714,
+     "foot_y": 0.779,
+     "x": 0.701
+    },
+    {
+     "head_top_y": 0.714,
+     "foot_y": 0.816,
+     "x": 0.848
+    },
+    {
+     "head_top_y": 0.72,
+     "foot_y": 0.793,
+     "x": 0.863
+    },
+    {
+     "head_top_y": 0.718,
+     "foot_y": 0.768,
+     "x": 0.905
+    },
+    {
+     "head_top_y": 0.714,
+     "foot_y": 0.764,
+     "x": 0.914
+    }
+   ],
+   "horizon_people": 0.715,
+   "person_k": 0.979,
+   "cam_yaw_deg": 325,
+   "cam_conf": "high",
+   "cam_reason": "The painting depicts the east-facing front facade of Tsinghua's West Gymnasium (西体育馆) with its two-story south wing on the left and the central colonnade with three arched windows receding northward to the right. Viewing from the southeast plaza near the Ma Yuehan statue looking across the south-facing corner toward the east facade places the camera heading northwest at approximately 325°."
+  },
+  "depth": true,
+  "prev": "清华天文台",
+  "next": "清华大学图书馆",
+  "links": [
+   {
+    "id": "清华天文台",
+    "dist": 197,
+    "dx": -0.947,
+    "dz": 0.321
+   },
+   {
+    "id": "清华大学图书馆",
+    "dist": 204,
+    "dx": 1.0,
+    "dz": 0.024
+   }
+  ]
+ },
+ {
+  "id": "清华大学图书馆",
+  "name": "图书馆西馆（逸夫馆）",
+  "en": "Yifu Library (West Section)",
+  "desc": "紧邻老馆西侧而建的现代化红砖花岗岩图书馆群，与老馆及北馆连廊相通，藏书宏富。",
+  "pos": [
+   -220.6,
+   -218.9
+  ],
+  "meta": {
+   "horizon_y": 0.745,
+   "walk_polygon": [
+    [
+     0.37,
+     1.0
+    ],
+    [
+     0.565,
+     0.855
+    ],
+    [
+     0.565,
+     0.83
+    ],
+    [
+     0.35,
+     0.835
+    ],
+    [
+     0.0,
+     0.855
+    ],
+    [
+     0.0,
+     0.815
+    ],
+    [
+     0.3,
+     0.795
+    ],
+    [
+     0.35,
+     0.765
+    ],
+    [
+     0.53,
+     0.76
+    ],
+    [
+     0.63,
+     0.765
+    ],
+    [
+     0.62,
+     0.79
+    ],
+    [
+     0.575,
+     0.815
+    ],
+    [
+     0.68,
+     0.84
+    ],
+    [
+     0.77,
+     0.845
+    ],
+    [
+     0.84,
+     0.9
+    ],
+    [
+     0.83,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.18,
+   "far_y": 0.76,
+   "person_h_far": 0.046,
+   "spawn": [
+    0.62,
+    0.93
+   ],
+   "sakura": false,
+   "water": true,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.75,
+     "foot_y": 0.822,
+     "x": 0.061
+    },
+    {
+     "head_top_y": 0.718,
+     "foot_y": 0.766,
+     "x": 0.496
+    },
+    {
+     "head_top_y": 0.713,
+     "foot_y": 0.762,
+     "x": 0.538
+    }
+   ],
+   "horizon_people": 0.745,
+   "cam_yaw_deg": 18,
+   "cam_conf": "high",
+   "cam_reason": "The painting depicts the south-facing arched main entrance of Tsinghua University Yifu Library (逸夫馆) with its east wing extending forward on the right (toward 老馆) and open tree-lined grounds on the left (toward 西大操场). The perspective of the east wing and foreground pool converges left of center, indicating the camera looks north-northeast at about 18 degrees.",
+   "person_k": 1.61
+  },
+  "depth": true,
+  "prev": "西体育馆",
+  "next": "科学馆",
+  "links": [
+   {
+    "id": "西体育馆",
+    "dist": 204,
+    "dx": -1.0,
+    "dz": -0.024
+   },
+   {
+    "id": "校河",
+    "dist": 99,
+    "dx": -0.601,
+    "dz": 0.799
+   },
+   {
+    "id": "李文正馆",
+    "dist": 54,
+    "dx": 0.19,
+    "dz": -0.982
+   },
+   {
+    "id": "老图书馆",
+    "dist": 107,
+    "dx": 0.986,
+    "dz": 0.166
+   }
+  ]
+ },
+ {
+  "id": "科学馆",
+  "name": "科学馆",
+  "en": "Science Building",
+  "desc": "建于 1919 年的三层红砖建筑，当年曾是全国设备最完善的理科教学与实验中心之一。",
+  "pos": [
+   -198.3,
+   21.3
+  ],
+  "meta": {
+   "horizon_y": 0.82,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.935
+    ],
+    [
+     0.1,
+     0.915
+    ],
+    [
+     0.22,
+     0.9
+    ],
+    [
+     0.35,
+     0.895
+    ],
+    [
+     0.48,
+     0.88
+    ],
+    [
+     0.58,
+     0.865
+    ],
+    [
+     0.65,
+     0.85
+    ],
+    [
+     0.75,
+     0.84
+    ],
+    [
+     0.82,
+     0.85
+    ],
+    [
+     0.9,
+     0.845
+    ],
+    [
+     1.0,
+     0.845
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.16,
+   "far_y": 0.84,
+   "person_h_far": 0.028,
+   "spawn": [
+    0.48,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.813,
+     "foot_y": 0.873,
+     "x": 0.631
+    },
+    {
+     "head_top_y": 0.813,
+     "foot_y": 0.87,
+     "x": 0.647
+    },
+    {
+     "head_top_y": 0.813,
+     "foot_y": 0.858,
+     "x": 0.713
+    },
+    {
+     "head_top_y": 0.815,
+     "foot_y": 0.858,
+     "x": 0.722
+    }
+   ],
+   "horizon_people": 0.82,
+   "person_k": 1.136,
+   "cam_yaw_deg": 330,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows the east-facing main facade of 科学馆 (Science Building) on the left receding northward, with its south end wall visible on the far left and 大草坪 (the Great Lawn) to the right. Perspective convergence places North (~0°) roughly 30° right of center, giving a camera heading of about 330° (NNW)."
+  },
+  "depth": true,
+  "prev": "清华大学图书馆",
+  "next": "土木馆",
+  "links": [
+   {
+    "id": "水木清华",
+    "dist": 90,
+    "dx": -0.858,
+    "dz": -0.514
+   },
+   {
+    "id": "大礼堂",
+    "dist": 111,
+    "dx": 0.37,
+    "dz": -0.929
+   },
+   {
+    "id": "土木馆",
+    "dist": 184,
+    "dx": 0.617,
+    "dz": 0.787
+   },
+   {
+    "id": "大草坪",
+    "dist": 54,
+    "dx": 0.997,
+    "dz": 0.079
+   }
+  ]
+ },
+ {
+  "id": "土木馆",
+  "name": "老土木馆（土木工程馆）",
+  "en": "Old Civil Engineering Hall",
+  "desc": "始建于1920年代的青砖古典二层土木工程馆，毗邻科学馆与西体育馆，见证百年清华土木薪火相传。",
+  "pos": [
+   -84.9,
+   166.0
+  ],
+  "meta": {
+   "horizon_y": 0.768,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.925
+    ],
+    [
+     0.15,
+     0.9
+    ],
+    [
+     0.25,
+     0.875
+    ],
+    [
+     0.32,
+     0.862
+    ],
+    [
+     0.45,
+     0.85
+    ],
+    [
+     0.46,
+     0.84
+    ],
+    [
+     0.54,
+     0.84
+    ],
+    [
+     0.55,
+     0.85
+    ],
+    [
+     0.72,
+     0.858
+    ],
+    [
+     0.82,
+     0.872
+    ],
+    [
+     0.92,
+     0.882
+    ],
+    [
+     1.0,
+     0.89
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.24,
+   "far_y": 0.84,
+   "person_h_far": 0.075,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.753,
+     "foot_y": 0.863,
+     "x": 0.308
+    },
+    {
+     "head_top_y": 0.758,
+     "foot_y": 0.868,
+     "x": 0.585
+    },
+    {
+     "head_top_y": 0.765,
+     "foot_y": 0.848,
+     "x": 0.651
+    }
+   ],
+   "horizon_people": 0.768,
+   "person_k": 1.1,
+   "cam_yaw_deg": 0,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows a straight-on frontal view of the south-facing main entrance of Old Civil Engineering Building (老土木馆), aligned with Tsinghua's north-south campus axis; looking directly at this south facade places the camera heading due North (0 degrees), with Qinghua Xuetang and the Century Tripod directly behind the building to the north."
+  },
+  "depth": true,
+  "prev": "科学馆",
+  "next": "蒙民伟音乐厅",
+  "links": [
+   {
+    "id": "日晷",
+    "dist": 87,
+    "dx": -0.674,
+    "dz": -0.739
+   },
+   {
+    "id": "科学馆",
+    "dist": 184,
+    "dx": -0.617,
+    "dz": -0.787
+   },
+   {
+    "id": "大礼堂",
+    "dist": 258,
+    "dx": -0.281,
+    "dz": -0.96
+   }
+  ]
+ },
+ {
+  "id": "蒙民伟音乐厅",
+  "name": "蒙民伟音乐厅",
+  "en": "Mong Man Wai Concert Hall",
+  "desc": "紧邻新清华学堂的现代化专业交响音乐厅，浅色石材与玻璃幕墙尽显雅致声学空间。",
+  "pos": [
+   187.9,
+   118.8
+  ],
+  "meta": {
+   "horizon_y": 0.785,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.932
+    ],
+    [
+     0.138,
+     0.845
+    ],
+    [
+     0.165,
+     0.835
+    ],
+    [
+     0.245,
+     0.835
+    ],
+    [
+     0.248,
+     0.855
+    ],
+    [
+     0.525,
+     0.85
+    ],
+    [
+     0.68,
+     0.866
+    ],
+    [
+     1.0,
+     0.895
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.23,
+   "far_y": 0.835,
+   "person_h_far": 0.048,
+   "spawn": [
+    0.5,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.783,
+     "foot_y": 0.886,
+     "x": 0.186
+    },
+    {
+     "head_top_y": 0.785,
+     "foot_y": 0.846,
+     "x": 0.207
+    },
+    {
+     "head_top_y": 0.786,
+     "foot_y": 0.847,
+     "x": 0.224
+    },
+    {
+     "head_top_y": 0.773,
+     "foot_y": 0.855,
+     "x": 0.517
+    },
+    {
+     "head_top_y": 0.761,
+     "foot_y": 0.892,
+     "x": 0.697
+    }
+   ],
+   "horizon_people": 0.785,
+   "person_k": 1.02,
+   "cam_yaw_deg": 30,
+   "cam_conf": "high",
+   "cam_reason": "The camera is positioned south-southwest of Mong Man Wai Concert Hall, viewing its west pleated wall receding steeply to the left (north) and its south facade with inverted triangle windows receding gently to the right (east), with New Tsinghua Xuetang (located to the east/southeast) partially visible at the far right edge."
+  },
+  "depth": true,
+  "prev": "土木馆",
+  "next": "校史馆",
+  "links": [
+   {
+    "id": "校史馆",
+    "dist": 66,
+    "dx": 0.971,
+    "dz": -0.237
+   }
+  ]
+ },
+ {
+  "id": "校史馆",
+  "name": "校史馆",
+  "en": "University History Museum",
+  "desc": "坐落于新清华学堂西侧的现代石材弧形建筑，系统珍藏并展陈清华大学百余年发展历程。",
+  "pos": [
+   251.8,
+   103.2
+  ],
+  "meta": {
+   "horizon_y": 0.755,
+   "walk_polygon": [
+    [
+     0.0,
+     0.832
+    ],
+    [
+     0.18,
+     0.826
+    ],
+    [
+     0.354,
+     0.818
+    ],
+    [
+     0.362,
+     0.815
+    ],
+    [
+     0.485,
+     0.815
+    ],
+    [
+     0.56,
+     0.812
+    ],
+    [
+     0.745,
+     0.815
+    ],
+    [
+     0.775,
+     0.825
+    ],
+    [
+     0.88,
+     0.838
+    ],
+    [
+     1.0,
+     0.852
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.24,
+   "far_y": 0.812,
+   "person_h_far": 0.044,
+   "spawn": [
+    0.5,
+    0.91
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.771,
+     "foot_y": 0.877,
+     "x": 0.153
+    },
+    {
+     "head_top_y": 0.761,
+     "foot_y": 0.878,
+     "x": 0.177
+    },
+    {
+     "head_top_y": 0.768,
+     "foot_y": 0.822,
+     "x": 0.442
+    },
+    {
+     "head_top_y": 0.763,
+     "foot_y": 0.822,
+     "x": 0.448
+    },
+    {
+     "head_top_y": 0.772,
+     "foot_y": 0.855,
+     "x": 0.835
+    },
+    {
+     "head_top_y": 0.765,
+     "foot_y": 0.856,
+     "x": 0.846
+    }
+   ],
+   "horizon_people": 0.755,
+   "person_k": 0.875,
+   "cam_yaw_deg": 25,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands in the plaza facing NNE toward 校史馆 (center, with its arched entrance and sign), with 蒙民伟音乐厅 (256° W from 校史馆) on the left and the curved diamond-windowed 新清华学堂 (158° S from 校史馆) on the right."
+  },
+  "depth": true,
+  "prev": "蒙民伟音乐厅",
+  "next": "新清华学堂",
+  "links": [
+   {
+    "id": "蒙民伟音乐厅",
+    "dist": 66,
+    "dx": -0.971,
+    "dz": 0.237
+   },
+   {
+    "id": "新清华学堂",
+    "dist": 53,
+    "dx": 0.372,
+    "dz": 0.928
+   },
+   {
+    "id": "第六教学楼",
+    "dist": 128,
+    "dx": 0.413,
+    "dz": -0.911
+   }
+  ]
+ },
+ {
+  "id": "新清华学堂",
+  "name": "新清华学堂",
+  "en": "New Tsinghua Xuetang",
+  "desc": "清华百年校庆落成的现代红砖圆柱形大剧场，宽阔扇形石阶面向蒙民伟楼与主楼前广场。",
+  "pos": [
+   271.7,
+   152.8
+  ],
+  "meta": {
+   "horizon_y": 0.744,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.84
+    ],
+    [
+     0.08,
+     0.835
+    ],
+    [
+     0.15,
+     0.81
+    ],
+    [
+     0.21,
+     0.775
+    ],
+    [
+     0.33,
+     0.77
+    ],
+    [
+     0.55,
+     0.768
+    ],
+    [
+     0.655,
+     0.768
+    ],
+    [
+     0.66,
+     0.78
+    ],
+    [
+     0.79,
+     0.788
+    ],
+    [
+     0.86,
+     0.82
+    ],
+    [
+     0.95,
+     0.85
+    ],
+    [
+     1.0,
+     0.86
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.25,
+   "far_y": 0.768,
+   "person_h_far": 0.032,
+   "spawn": [
+    0.48,
+    0.88
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.742,
+     "foot_y": 0.854,
+     "x": 0.136
+    },
+    {
+     "head_top_y": 0.742,
+     "foot_y": 0.773,
+     "x": 0.21
+    },
+    {
+     "head_top_y": 0.743,
+     "foot_y": 0.816,
+     "x": 0.306
+    },
+    {
+     "head_top_y": 0.744,
+     "foot_y": 0.793,
+     "x": 0.326
+    },
+    {
+     "head_top_y": 0.742,
+     "foot_y": 0.777,
+     "x": 0.391
+    },
+    {
+     "head_top_y": 0.743,
+     "foot_y": 0.778,
+     "x": 0.4
+    },
+    {
+     "head_top_y": 0.739,
+     "foot_y": 0.8,
+     "x": 0.535
+    },
+    {
+     "head_top_y": 0.731,
+     "foot_y": 0.842,
+     "x": 0.764
+    },
+    {
+     "head_top_y": 0.739,
+     "foot_y": 0.824,
+     "x": 0.798
+    },
+    {
+     "head_top_y": 0.741,
+     "foot_y": 0.816,
+     "x": 0.827
+    }
+   ],
+   "horizon_people": 0.744,
+   "person_k": 1.051,
+   "cam_yaw_deg": 355,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands on the main southern plaza of Xin Tsinghua Xuetang looking north toward the circular red-brick entrance facade, with the west wing toward Mengminwei Concert Hall on the left, eastern campus buildings visible beyond the right trees, and morning sunlight from the east-southeast casting shadows leftward."
+  },
+  "depth": true,
+  "prev": "校史馆",
+  "next": "第六教学楼",
+  "links": [
+   {
+    "id": "南门",
+    "dist": 437,
+    "dx": -0.48,
+    "dz": 0.877
+   },
+   {
+    "id": "校史馆",
+    "dist": 53,
+    "dx": -0.372,
+    "dz": -0.928
+   },
+   {
+    "id": "法律图书馆",
+    "dist": 259,
+    "dx": -0.188,
+    "dz": 0.982
+   },
+   {
+    "id": "主楼",
+    "dist": 263,
+    "dx": 0.988,
+    "dz": -0.156
+   }
+  ]
+ },
+ {
+  "id": "第六教学楼",
+  "name": "第六教学楼",
+  "en": "Sixth Teaching Building",
+  "desc": "清华东区体量最大的现代教学综合体（A/B/C 区），下沉广场与自行车流极具清华日常氛围。",
+  "pos": [
+   304.8,
+   -13.7
+  ],
+  "meta": {
+   "horizon_y": 0.785,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.86
+    ],
+    [
+     0.12,
+     0.855
+    ],
+    [
+     0.25,
+     0.855
+    ],
+    [
+     0.41,
+     0.845
+    ],
+    [
+     0.46,
+     0.83
+    ],
+    [
+     0.51,
+     0.83
+    ],
+    [
+     0.54,
+     0.86
+    ],
+    [
+     0.58,
+     0.83
+    ],
+    [
+     0.63,
+     0.83
+    ],
+    [
+     0.63,
+     0.89
+    ],
+    [
+     0.81,
+     0.89
+    ],
+    [
+     0.84,
+     0.855
+    ],
+    [
+     1.0,
+     0.86
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.155,
+   "far_y": 0.83,
+   "person_h_far": 0.035,
+   "spawn": [
+    0.45,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.787,
+     "foot_y": 0.858,
+     "x": 0.068
+    },
+    {
+     "head_top_y": 0.793,
+     "foot_y": 0.859,
+     "x": 0.083
+    },
+    {
+     "head_top_y": 0.817,
+     "foot_y": 0.935,
+     "x": 0.154
+    },
+    {
+     "head_top_y": 0.81,
+     "foot_y": 0.944,
+     "x": 0.175
+    },
+    {
+     "head_top_y": 0.797,
+     "foot_y": 0.878,
+     "x": 0.268
+    },
+    {
+     "head_top_y": 0.793,
+     "foot_y": 0.878,
+     "x": 0.283
+    },
+    {
+     "head_top_y": 0.805,
+     "foot_y": 0.848,
+     "x": 0.431
+    },
+    {
+     "head_top_y": 0.797,
+     "foot_y": 0.848,
+     "x": 0.447
+    },
+    {
+     "head_top_y": 0.804,
+     "foot_y": 0.836,
+     "x": 0.484
+    },
+    {
+     "head_top_y": 0.805,
+     "foot_y": 0.836,
+     "x": 0.491
+    },
+    {
+     "head_top_y": 0.836,
+     "foot_y": 0.98,
+     "x": 0.826
+    },
+    {
+     "head_top_y": 0.837,
+     "foot_y": 0.98,
+     "x": 0.851
+    }
+   ],
+   "horizon_people": 0.785,
+   "person_k": 0.798,
+   "cam_yaw_deg": 48,
+   "cam_conf": "high",
+   "cam_reason": "Viewed from the southwest plaza near 永安观 looking northeast: the 4-story A区 entrance with wide steps and the 第六教学楼 裕元楼 stone sits on the right (south/southeast of the complex), while the C区 white wing and tall B区 wedge tower rise on the left (northwest/north of A区), connected by the central skybridge, with afternoon sunlight coming from the left/back-left (west-southwest)."
+  },
+  "depth": true,
+  "prev": "新清华学堂",
+  "next": "人文社科图书馆",
+  "links": [
+   {
+    "id": "人文社科图书馆",
+    "dist": 171,
+    "dx": -0.697,
+    "dz": -0.718
+   },
+   {
+    "id": "校史馆",
+    "dist": 128,
+    "dx": -0.413,
+    "dz": 0.911
+   },
+   {
+    "id": "综合体育馆",
+    "dist": 249,
+    "dx": 0.85,
+    "dz": -0.526
+   }
+  ]
+ },
+ {
+  "id": "人文社科图书馆",
+  "name": "人文社科图书馆（凯风楼）",
+  "en": "Humanities Library (Kaifeng)",
+  "desc": "由瑞士建筑师博塔设计的现代砖石图书馆，外立面富有韵律感，为文科师生静谧治学之所。",
+  "pos": [
+   185.6,
+   -136.5
+  ],
+  "meta": {
+   "horizon_y": 0.785,
+   "walk_polygon": [
+    [
+     0.16,
+     1.0
+    ],
+    [
+     0.48,
+     0.93
+    ],
+    [
+     0.46,
+     0.905
+    ],
+    [
+     0.13,
+     0.87
+    ],
+    [
+     0.03,
+     0.84
+    ],
+    [
+     0.03,
+     0.815
+    ],
+    [
+     0.25,
+     0.82
+    ],
+    [
+     0.36,
+     0.82
+    ],
+    [
+     0.56,
+     0.82
+    ],
+    [
+     0.78,
+     0.825
+    ],
+    [
+     0.83,
+     0.845
+    ],
+    [
+     0.7,
+     0.865
+    ],
+    [
+     0.73,
+     0.92
+    ],
+    [
+     0.67,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.25,
+   "far_y": 0.815,
+   "person_h_far": 0.04,
+   "spawn": [
+    0.55,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.82,
+     "x": 0.068
+    },
+    {
+     "head_top_y": 0.778,
+     "foot_y": 0.831,
+     "x": 0.178
+    },
+    {
+     "head_top_y": 0.782,
+     "foot_y": 0.824,
+     "x": 0.348
+    },
+    {
+     "head_top_y": 0.78,
+     "foot_y": 0.822,
+     "x": 0.505
+    },
+    {
+     "head_top_y": 0.778,
+     "foot_y": 0.822,
+     "x": 0.512
+    },
+    {
+     "head_top_y": 0.784,
+     "foot_y": 0.832,
+     "x": 0.799
+    }
+   ],
+   "horizon_people": 0.785,
+   "person_k": 1.106,
+   "cam_yaw_deg": 335,
+   "cam_conf": "medium",
+   "cam_reason": "The painting depicts Tsinghua Humanities and Social Sciences Library (凯风楼) from the brick-paved plaza on its south-southeast side (near 0304广场, 39m SE), looking north-northwest so that the cylindrical rotunda sits on the right and the rectangular wing on the left with its south-facing wall nearly face-on and east-facing wall foreshortened."
+  },
+  "depth": true,
+  "prev": "第六教学楼",
+  "next": "综合体育馆",
+  "links": [
+   {
+    "id": "紫荆操场",
+    "dist": 621,
+    "dx": 0.13,
+    "dz": -0.992
+   },
+   {
+    "id": "第六教学楼",
+    "dist": 171,
+    "dx": 0.697,
+    "dz": 0.718
+   }
+  ]
+ },
+ {
+  "id": "综合体育馆",
+  "name": "综合体育馆（曹光彪馆）",
+  "en": "Comprehensive Gymnasium",
+  "desc": "东大操场旁银白色流线穹顶大型体育馆，校内重大典礼与体育赛事的重要主场馆。",
+  "pos": [
+   516.8,
+   -144.9
+  ],
+  "meta": {
+   "horizon_y": 0.672,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.775
+    ],
+    [
+     0.12,
+     0.75
+    ],
+    [
+     0.29,
+     0.72
+    ],
+    [
+     0.42,
+     0.715
+    ],
+    [
+     0.45,
+     0.705
+    ],
+    [
+     0.55,
+     0.705
+    ],
+    [
+     0.58,
+     0.715
+    ],
+    [
+     0.71,
+     0.72
+    ],
+    [
+     0.88,
+     0.745
+    ],
+    [
+     1.0,
+     0.77
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.35,
+   "far_y": 0.705,
+   "person_h_far": 0.045,
+   "spawn": [
+    0.5,
+    0.88
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.674,
+     "foot_y": 0.755,
+     "x": 0.324
+    },
+    {
+     "head_top_y": 0.671,
+     "foot_y": 0.75,
+     "x": 0.351
+    },
+    {
+     "head_top_y": 0.673,
+     "foot_y": 0.728,
+     "x": 0.391
+    },
+    {
+     "head_top_y": 0.672,
+     "foot_y": 0.728,
+     "x": 0.4
+    },
+    {
+     "head_top_y": 0.675,
+     "foot_y": 0.717,
+     "x": 0.537
+    },
+    {
+     "head_top_y": 0.675,
+     "foot_y": 0.725,
+     "x": 0.548
+    },
+    {
+     "head_top_y": 0.675,
+     "foot_y": 0.725,
+     "x": 0.556
+    },
+    {
+     "head_top_y": 0.672,
+     "foot_y": 0.756,
+     "x": 0.652
+    },
+    {
+     "head_top_y": 0.663,
+     "foot_y": 0.761,
+     "x": 0.673
+    },
+    {
+     "head_top_y": 0.662,
+     "foot_y": 0.77,
+     "x": 0.74
+    }
+   ],
+   "horizon_people": 0.672,
+   "person_k": 0.991,
+   "cam_yaw_deg": 0,
+   "cam_conf": "high",
+   "cam_reason": "The painting shows a frontal view of the south-facing main entrance and twin staircases of Tsinghua Comprehensive Gymnasium (Cao Guangbiao Gymnasium) from its south plaza, facing due north toward the building (with East Sports Field directly behind it to the north and the Main Building behind the viewer to the south)."
+  },
+  "depth": true,
+  "prev": "人文社科图书馆",
+  "next": "主楼",
+  "links": [
+   {
+    "id": "第六教学楼",
+    "dist": 249,
+    "dx": -0.85,
+    "dz": 0.526
+   },
+   {
+    "id": "紫荆操场",
+    "dist": 657,
+    "dx": -0.382,
+    "dz": -0.924
+   },
+   {
+    "id": "主楼",
+    "dist": 257,
+    "dx": 0.056,
+    "dz": 0.998
+   },
+   {
+    "id": "罗姆楼",
+    "dist": 350,
+    "dx": 0.938,
+    "dz": -0.347
+   }
+  ]
+ },
+ {
+  "id": "主楼",
+  "name": "中央主楼",
+  "en": "Central Main Building",
+  "desc": "建于 1966 年的苏式宏伟对称大楼，居清华东区中轴线上，迎面是辽阔庄严的主楼前广场。",
+  "pos": [
+   531.2,
+   111.7
+  ],
+  "meta": {
+   "horizon_y": 0.748,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.785
+    ],
+    [
+     0.17,
+     0.782
+    ],
+    [
+     0.34,
+     0.78
+    ],
+    [
+     0.355,
+     0.74
+    ],
+    [
+     0.652,
+     0.74
+    ],
+    [
+     0.668,
+     0.78
+    ],
+    [
+     0.84,
+     0.784
+    ],
+    [
+     1.0,
+     0.785
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.25,
+   "far_y": 0.74,
+   "person_h_far": 0.032,
+   "spawn": [
+    0.5,
+    0.91
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.746,
+     "foot_y": 0.778,
+     "x": 0.094
+    },
+    {
+     "head_top_y": 0.747,
+     "foot_y": 0.779,
+     "x": 0.175
+    },
+    {
+     "head_top_y": 0.746,
+     "foot_y": 0.782,
+     "x": 0.435
+    },
+    {
+     "head_top_y": 0.753,
+     "foot_y": 0.781,
+     "x": 0.573
+    },
+    {
+     "head_top_y": 0.753,
+     "foot_y": 0.781,
+     "x": 0.579
+    },
+    {
+     "head_top_y": 0.748,
+     "foot_y": 0.829,
+     "x": 0.625
+    },
+    {
+     "head_top_y": 0.743,
+     "foot_y": 0.83,
+     "x": 0.638
+    },
+    {
+     "head_top_y": 0.746,
+     "foot_y": 0.778,
+     "x": 0.855
+    },
+    {
+     "head_top_y": 0.748,
+     "foot_y": 0.777,
+     "x": 0.876
+    },
+    {
+     "head_top_y": 0.75,
+     "foot_y": 0.776,
+     "x": 0.896
+    }
+   ],
+   "horizon_people": 0.748,
+   "person_k": 1.016,
+   "cam_yaw_deg": 0,
+   "cam_conf": "high",
+   "cam_reason": "The camera is positioned on the south plaza directly along the central axis facing the symmetrical front facade and flagpole of the Main Building (中央主楼), which faces south. Looking straight at it corresponds to facing due North (0 degrees), with East Main Building visible to the right."
+  },
+  "depth": true,
+  "prev": "综合体育馆",
+  "next": "建筑馆",
+  "links": [
+   {
+    "id": "新清华学堂",
+    "dist": 263,
+    "dx": -0.988,
+    "dz": 0.156
+   },
+   {
+    "id": "综合体育馆",
+    "dist": 257,
+    "dx": -0.056,
+    "dz": -0.998
+   },
+   {
+    "id": "东南门",
+    "dist": 607,
+    "dx": 0.039,
+    "dz": 0.999
+   },
+   {
+    "id": "艺术博物馆",
+    "dist": 284,
+    "dx": 1.0,
+    "dz": 0.025
+   }
+  ]
+ },
+ {
+  "id": "建筑馆",
+  "name": "建筑馆",
+  "en": "Architecture Hall",
+  "desc": "梁思成创办清华建筑系以来的学术殿堂，红砖石砌立面沉稳洗练，位于东区主楼南侧。",
+  "pos": [
+   620.6,
+   377.9
+  ],
+  "meta": {
+   "horizon_y": 0.79,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.935
+    ],
+    [
+     0.25,
+     0.895
+    ],
+    [
+     0.18,
+     0.87
+    ],
+    [
+     0.18,
+     0.83
+    ],
+    [
+     0.35,
+     0.825
+    ],
+    [
+     0.41,
+     0.825
+    ],
+    [
+     0.41,
+     0.845
+    ],
+    [
+     0.61,
+     0.845
+    ],
+    [
+     0.61,
+     0.865
+    ],
+    [
+     0.78,
+     0.88
+    ],
+    [
+     0.8,
+     0.855
+    ],
+    [
+     0.88,
+     0.85
+    ],
+    [
+     0.84,
+     0.9
+    ],
+    [
+     0.79,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.23,
+   "far_y": 0.825,
+   "person_h_far": 0.045,
+   "spawn": [
+    0.48,
+    0.92
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.794,
+     "foot_y": 0.836,
+     "x": 0.184
+    },
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.858,
+     "x": 0.23
+    },
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.866,
+     "x": 0.281
+    },
+    {
+     "head_top_y": 0.782,
+     "foot_y": 0.867,
+     "x": 0.293
+    },
+    {
+     "head_top_y": 0.784,
+     "foot_y": 0.853,
+     "x": 0.386
+    },
+    {
+     "head_top_y": 0.786,
+     "foot_y": 0.85,
+     "x": 0.394
+    },
+    {
+     "head_top_y": 0.785,
+     "foot_y": 0.875,
+     "x": 0.583
+    },
+    {
+     "head_top_y": 0.78,
+     "foot_y": 0.878,
+     "x": 0.599
+    }
+   ],
+   "horizon_people": 0.79,
+   "person_k": 1.063,
+   "cam_yaw_deg": 342,
+   "cam_conf": "high",
+   "cam_reason": "The main stone portico of Tsinghua University's Architecture Building (建筑馆) faces south toward the plaza and the Dongliang sculpture (60m S), with the white-tiled School of Architecture wing (建筑学院, 32m W) visible on the left. The perspective shows the front facade slightly angled away to the left and the east side wall receding to the right, indicating the camera is in the southern plaza looking north-northwest."
+  },
+  "depth": true,
+  "prev": "主楼",
+  "next": "美术学院",
+  "links": [
+   {
+    "id": "东南门",
+    "dist": 347,
+    "dx": -0.189,
+    "dz": 0.982
+   },
+   {
+    "id": "美术学院",
+    "dist": 166,
+    "dx": 0.988,
+    "dz": -0.155
+   }
+  ]
+ },
+ {
+  "id": "美术学院",
+  "name": "美术学院",
+  "en": "Academy of Arts & Design",
+  "desc": "原中央工艺美术学院并入清华后的东区大楼，雕塑广场与红砖立面洋溢浓厚艺术气息。",
+  "pos": [
+   784.8,
+   352.2
+  ],
+  "meta": {
+   "horizon_y": 0.855,
+   "walk_polygon": [
+    [
+     0.0,
+     0.87
+    ],
+    [
+     0.12,
+     0.875
+    ],
+    [
+     0.23,
+     0.882
+    ],
+    [
+     0.35,
+     0.892
+    ],
+    [
+     0.46,
+     0.9
+    ],
+    [
+     0.59,
+     0.918
+    ],
+    [
+     0.68,
+     0.938
+    ],
+    [
+     0.79,
+     0.965
+    ],
+    [
+     0.9,
+     1.0
+    ],
+    [
+     0.5,
+     1.0
+    ],
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.165,
+   "far_y": 0.87,
+   "person_h_far": 0.027,
+   "spawn": [
+    0.45,
+    0.95
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.837,
+     "foot_y": 0.881,
+     "x": 0.163
+    },
+    {
+     "head_top_y": 0.838,
+     "foot_y": 0.884,
+     "x": 0.244
+    },
+    {
+     "head_top_y": 0.841,
+     "foot_y": 0.885,
+     "x": 0.251
+    },
+    {
+     "head_top_y": 0.84,
+     "foot_y": 0.891,
+     "x": 0.275
+    }
+   ],
+   "horizon_people": 0.855,
+   "person_k": 1.526,
+   "cam_yaw_deg": 208,
+   "cam_conf": "medium",
+   "cam_reason": "The camera is positioned on the east plaza of the Academy of Arts & Design (美术学院, 46m W). The east facade with its curved entrance canopy and slanted glass atrium is on the right, receding toward a vanishing point on the left (south, ~180 deg) with an open plaza and distant viaduct to the south/southeast, indicating a south-southwest heading around 208 deg."
+  },
+  "depth": true,
+  "prev": "建筑馆",
+  "next": "艺术博物馆",
+  "links": [
+   {
+    "id": "建筑馆",
+    "dist": 166,
+    "dx": -0.988,
+    "dz": 0.155
+   },
+   {
+    "id": "艺术博物馆",
+    "dist": 235,
+    "dx": 0.128,
+    "dz": -0.992
+   }
+  ]
+ },
+ {
+  "id": "艺术博物馆",
+  "name": "艺术博物馆",
+  "en": "Tsinghua University Art Museum",
+  "desc": "由瑞士建筑师马里奥·博塔设计的方正巨构，外立面飞梯与米色砂岩墙体极富雕塑感。",
+  "pos": [
+   814.9,
+   118.8
+  ],
+  "meta": {
+   "horizon_y": 0.798,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.84
+    ],
+    [
+     0.13,
+     0.85
+    ],
+    [
+     0.33,
+     0.855
+    ],
+    [
+     0.48,
+     0.835
+    ],
+    [
+     0.51,
+     0.82
+    ],
+    [
+     0.67,
+     0.822
+    ],
+    [
+     0.78,
+     0.82
+    ],
+    [
+     0.83,
+     0.818
+    ],
+    [
+     0.91,
+     0.812
+    ],
+    [
+     1.0,
+     0.812
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.215,
+   "far_y": 0.812,
+   "person_h_far": 0.027,
+   "spawn": [
+    0.5,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.785,
+     "foot_y": 0.901,
+     "x": 0.088
+    },
+    {
+     "head_top_y": 0.785,
+     "foot_y": 0.818,
+     "x": 0.555
+    },
+    {
+     "head_top_y": 0.781,
+     "foot_y": 0.854,
+     "x": 0.633
+    },
+    {
+     "head_top_y": 0.78,
+     "foot_y": 0.857,
+     "x": 0.646
+    },
+    {
+     "head_top_y": 0.793,
+     "foot_y": 0.88,
+     "x": 0.703
+    },
+    {
+     "head_top_y": 0.789,
+     "foot_y": 0.88,
+     "x": 0.718
+    },
+    {
+     "head_top_y": 0.789,
+     "foot_y": 0.813,
+     "x": 0.858
+    },
+    {
+     "head_top_y": 0.79,
+     "foot_y": 0.844,
+     "x": 0.919
+    },
+    {
+     "head_top_y": 0.788,
+     "foot_y": 0.827,
+     "x": 0.926
+    }
+   ],
+   "horizon_people": 0.798,
+   "person_k": 1.174,
+   "cam_yaw_deg": 133,
+   "cam_conf": "high",
+   "cam_reason": "The camera views the Tsinghua University Art Museum from the northwest plaza looking southeast: the north end wall with the cantilevered glass corner is on the left, while the long west main facade with the TAM sign, nine protruding bays, and southwest colonnade extends toward the right."
+  },
+  "depth": true,
+  "prev": "美术学院",
+  "next": "罗姆楼",
+  "links": [
+   {
+    "id": "主楼",
+    "dist": 284,
+    "dx": -1.0,
+    "dz": -0.025
+   },
+   {
+    "id": "美术学院",
+    "dist": 235,
+    "dx": -0.128,
+    "dz": 0.992
+   },
+   {
+    "id": "罗姆楼",
+    "dist": 386,
+    "dx": 0.078,
+    "dz": -0.997
+   }
+  ]
+ },
+ {
+  "id": "罗姆楼",
+  "name": "罗姆楼（电子工程馆）",
+  "en": "Rohm Building",
+  "desc": "清华为数不多的红砖石材现代科研方楼，电子工程系所在，立面简洁厚重。",
+  "pos": [
+   844.9,
+   -266.3
+  ],
+  "meta": {
+   "horizon_y": 0.82,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.89
+    ],
+    [
+     0.16,
+     0.86
+    ],
+    [
+     0.28,
+     0.845
+    ],
+    [
+     0.36,
+     0.835
+    ],
+    [
+     0.55,
+     0.835
+    ],
+    [
+     0.6,
+     0.845
+    ],
+    [
+     0.625,
+     0.872
+    ],
+    [
+     0.748,
+     0.875
+    ],
+    [
+     0.78,
+     0.845
+    ],
+    [
+     0.86,
+     0.855
+    ],
+    [
+     0.95,
+     0.88
+    ],
+    [
+     0.82,
+     0.92
+    ],
+    [
+     0.72,
+     0.98
+    ],
+    [
+     0.7,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.162,
+   "far_y": 0.835,
+   "person_h_far": 0.035,
+   "spawn": [
+    0.45,
+    0.93
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.815,
+     "foot_y": 0.875,
+     "x": 0.163
+    },
+    {
+     "head_top_y": 0.812,
+     "foot_y": 0.855,
+     "x": 0.389
+    },
+    {
+     "head_top_y": 0.812,
+     "foot_y": 0.855,
+     "x": 0.396
+    },
+    {
+     "head_top_y": 0.814,
+     "foot_y": 0.853,
+     "x": 0.587
+    },
+    {
+     "head_top_y": 0.809,
+     "foot_y": 0.854,
+     "x": 0.78
+    }
+   ],
+   "horizon_people": 0.82,
+   "person_k": 1.229,
+   "cam_yaw_deg": 45,
+   "cam_conf": "high",
+   "cam_reason": "Rohm Building's iconic curved glass corner entrance sits at the southwest corner of the L-shaped building, facing the southwest plaza with the ornamental rock and pine lawn. From the symmetric perspective of the west-facing left wing (lit by late-afternoon western sun) and south-facing right wing (in shadow), the camera is positioned on the southwest plaza looking northeast at approximately 45 degrees."
+  },
+  "depth": true,
+  "prev": "艺术博物馆",
+  "next": "紫荆操场",
+  "links": [
+   {
+    "id": "综合体育馆",
+    "dist": 350,
+    "dx": -0.938,
+    "dz": 0.347
+   },
+   {
+    "id": "艺术博物馆",
+    "dist": 386,
+    "dx": -0.078,
+    "dz": 0.997
+   }
+  ]
+ },
+ {
+  "id": "紫荆操场",
+  "name": "紫荆操场",
+  "en": "Zijing Sports Field",
+  "desc": "北区紫荆学生公寓群环抱的红绿标准田径场，傍晚与夏夜常充满奔跑的清华学子身影。",
+  "pos": [
+   266.2,
+   -751.9
+  ],
+  "meta": {
+   "horizon_y": 0.625,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.75
+    ],
+    [
+     0.045,
+     0.73
+    ],
+    [
+     0.08,
+     0.65
+    ],
+    [
+     0.18,
+     0.65
+    ],
+    [
+     0.2,
+     0.71
+    ],
+    [
+     0.28,
+     0.73
+    ],
+    [
+     0.33,
+     0.665
+    ],
+    [
+     0.55,
+     0.655
+    ],
+    [
+     0.85,
+     0.66
+    ],
+    [
+     1.0,
+     0.665
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.22,
+   "far_y": 0.65,
+   "person_h_far": 0.018,
+   "spawn": [
+    0.35,
+    0.9
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.66,
+     "foot_y": 0.724,
+     "x": 0.057
+    },
+    {
+     "head_top_y": 0.653,
+     "foot_y": 0.7,
+     "x": 0.109
+    },
+    {
+     "head_top_y": 0.685,
+     "foot_y": 0.761,
+     "x": 0.226
+    },
+    {
+     "head_top_y": 0.665,
+     "foot_y": 0.735,
+     "x": 0.367
+    },
+    {
+     "head_top_y": 0.639,
+     "foot_y": 0.668,
+     "x": 0.36
+    },
+    {
+     "head_top_y": 0.634,
+     "foot_y": 0.657,
+     "x": 0.525
+    },
+    {
+     "head_top_y": 0.637,
+     "foot_y": 0.662,
+     "x": 0.84
+    },
+    {
+     "head_top_y": 0.639,
+     "foot_y": 0.662,
+     "x": 0.848
+    },
+    {
+     "head_top_y": 0.638,
+     "foot_y": 0.662,
+     "x": 0.861
+    },
+    {
+     "head_top_y": 0.637,
+     "foot_y": 0.662,
+     "x": 0.87
+    }
+   ],
+   "horizon_people": 0.625,
+   "person_k": 0.648,
+   "cam_yaw_deg": 28,
+   "cam_conf": "high",
+   "cam_reason": "Viewed from the west/southwest walkway alongside Zijing Sports Field looking north-northeast: the north-south road and track straightaway converge toward north on the left side of the frame, while the red-roofed 6-story Zijing dormitories (Buildings 8 and 11) and taller white high-rise dormitories behind them lie across the north and northeast edges of the field."
+  },
+  "depth": true,
+  "prev": "罗姆楼",
+  "next": "法律图书馆",
+  "links": [
+   {
+    "id": "李文正馆",
+    "dist": 676,
+    "dx": -0.705,
+    "dz": 0.709
+   },
+   {
+    "id": "人文社科图书馆",
+    "dist": 621,
+    "dx": -0.13,
+    "dz": 0.992
+   },
+   {
+    "id": "综合体育馆",
+    "dist": 657,
+    "dx": 0.382,
+    "dz": 0.924
+   }
+  ]
+ },
+ {
+  "id": "法律图书馆",
+  "name": "法律图书馆",
+  "en": "Law Library",
+  "desc": "明理楼与廖凯原法律图书馆广场，温润石材与通透玻璃中庭尽显端庄法学气象。",
+  "pos": [
+   222.9,
+   407.4
+  ],
+  "meta": {
+   "horizon_y": 0.81,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.97
+    ],
+    [
+     0.236,
+     0.935
+    ],
+    [
+     0.236,
+     0.88
+    ],
+    [
+     0.12,
+     0.865
+    ],
+    [
+     0.365,
+     0.865
+    ],
+    [
+     0.43,
+     0.85
+    ],
+    [
+     0.51,
+     0.86
+    ],
+    [
+     0.61,
+     0.86
+    ],
+    [
+     0.68,
+     0.86
+    ],
+    [
+     0.72,
+     0.87
+    ],
+    [
+     0.72,
+     0.91
+    ],
+    [
+     0.805,
+     0.915
+    ],
+    [
+     0.905,
+     0.865
+    ],
+    [
+     0.93,
+     0.855
+    ],
+    [
+     0.95,
+     0.855
+    ],
+    [
+     0.905,
+     0.915
+    ],
+    [
+     1.0,
+     0.925
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.185,
+   "far_y": 0.85,
+   "person_h_far": 0.035,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.81,
+     "foot_y": 0.943,
+     "x": 0.292
+    },
+    {
+     "head_top_y": 0.811,
+     "foot_y": 0.871,
+     "x": 0.44
+    },
+    {
+     "head_top_y": 0.806,
+     "foot_y": 0.869,
+     "x": 0.464
+    },
+    {
+     "head_top_y": 0.738,
+     "foot_y": 0.773,
+     "x": 0.612
+    },
+    {
+     "head_top_y": 0.726,
+     "foot_y": 0.775,
+     "x": 0.626
+    },
+    {
+     "head_top_y": 0.812,
+     "foot_y": 0.925,
+     "x": 0.646
+    },
+    {
+     "head_top_y": 0.806,
+     "foot_y": 0.925,
+     "x": 0.663
+    },
+    {
+     "head_top_y": 0.805,
+     "foot_y": 0.854,
+     "x": 0.715
+    },
+    {
+     "head_top_y": 0.809,
+     "foot_y": 0.854,
+     "x": 0.725
+    }
+   ],
+   "horizon_people": 0.81,
+   "person_k": 1.023,
+   "cam_yaw_deg": 53,
+   "cam_conf": "high",
+   "cam_reason": "Viewed from the southwest plaza looking northeast (~53°): the wider west facade is sunlit on the left with its exterior staircase rising toward the corner terrace, the narrower south facade is shaded on the right alongside the eastbound road north of Nano Science Building (83m S), and the SEM building (62m NE) is largely occluded behind the library."
+  },
+  "depth": true,
+  "prev": "紫荆操场",
+  "next": "南门",
+  "links": [
+   {
+    "id": "南门",
+    "dist": 207,
+    "dx": -0.78,
+    "dz": 0.626
+   },
+   {
+    "id": "新清华学堂",
+    "dist": 259,
+    "dx": 0.188,
+    "dz": -0.982
+   },
+   {
+    "id": "东南门",
+    "dist": 455,
+    "dx": 0.73,
+    "dz": 0.684
+   }
+  ]
+ },
+ {
+  "id": "南门",
+  "name": "南门（学堂路南口）",
+  "en": "South Gate",
+  "desc": "清华园南侧学堂路入口大道，梧桐掩映的主干道向北直通二校门与中心区。",
+  "pos": [
+   61.8,
+   536.6
+  ],
+  "meta": {
+   "horizon_y": 0.695,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.91
+    ],
+    [
+     0.82,
+     0.835
+    ],
+    [
+     0.84,
+     0.78
+    ],
+    [
+     0.7,
+     0.77
+    ],
+    [
+     0.635,
+     0.77
+    ],
+    [
+     0.61,
+     0.765
+    ],
+    [
+     0.44,
+     0.765
+    ],
+    [
+     0.43,
+     0.772
+    ],
+    [
+     0.35,
+     0.772
+    ],
+    [
+     0.31,
+     0.77
+    ],
+    [
+     0.16,
+     0.775
+    ],
+    [
+     0.14,
+     0.83
+    ],
+    [
+     0.0,
+     0.85
+    ]
+   ],
+   "person_h_bottom": 0.34,
+   "far_y": 0.765,
+   "person_h_far": 0.08,
+   "spawn": [
+    0.5,
+    0.9
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": true,
+   "people": [
+    {
+     "head_top_y": 0.676,
+     "foot_y": 0.812,
+     "x": 0.035
+    },
+    {
+     "head_top_y": 0.682,
+     "foot_y": 0.79,
+     "x": 0.315
+    },
+    {
+     "head_top_y": 0.685,
+     "foot_y": 0.775,
+     "x": 0.351
+    },
+    {
+     "head_top_y": 0.68,
+     "foot_y": 0.778,
+     "x": 0.363
+    },
+    {
+     "head_top_y": 0.687,
+     "foot_y": 0.774,
+     "x": 0.44
+    },
+    {
+     "head_top_y": 0.684,
+     "foot_y": 0.776,
+     "x": 0.451
+    },
+    {
+     "head_top_y": 0.689,
+     "foot_y": 0.771,
+     "x": 0.585
+    },
+    {
+     "head_top_y": 0.692,
+     "foot_y": 0.769,
+     "x": 0.597
+    },
+    {
+     "head_top_y": 0.691,
+     "foot_y": 0.768,
+     "x": 0.662
+    },
+    {
+     "head_top_y": 0.676,
+     "foot_y": 0.786,
+     "x": 0.781
+    },
+    {
+     "head_top_y": 0.683,
+     "foot_y": 0.787,
+     "x": 0.8
+    }
+   ],
+   "horizon_people": 0.695,
+   "person_k": 1.13,
+   "cam_yaw_deg": 0,
+   "cam_conf": "high",
+   "cam_reason": "The camera is positioned directly outside Tsinghua University's South Gate (南门), facing the '清华大学' plaque on the gate pillar and looking straight north along the tree-lined avenue into the campus."
+  },
+  "depth": true,
+  "prev": "法律图书馆",
+  "next": "东南门",
+  "links": [
+   {
+    "id": "二校门",
+    "dist": 385,
+    "dx": -0.569,
+    "dz": -0.823
+   },
+   {
+    "id": "新清华学堂",
+    "dist": 437,
+    "dx": 0.48,
+    "dz": -0.877
+   },
+   {
+    "id": "法律图书馆",
+    "dist": 207,
+    "dx": 0.78,
+    "dz": -0.626
+   }
+  ]
+ },
+ {
+  "id": "东南门",
+  "name": "东南门（主校门）",
+  "en": "Southeast Main Gate",
+  "desc": "清华大学东南主校门，对称石柱门廊与大字校名碑静立主轴线南端，向北遥望中央主楼。",
+  "pos": [
+   555.0,
+   718.6
+  ],
+  "meta": {
+   "horizon_y": 0.705,
+   "walk_polygon": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.82
+    ],
+    [
+     0.1,
+     0.785
+    ],
+    [
+     0.21,
+     0.77
+    ],
+    [
+     0.26,
+     0.77
+    ],
+    [
+     0.26,
+     0.785
+    ],
+    [
+     0.225,
+     0.815
+    ],
+    [
+     0.32,
+     0.86
+    ],
+    [
+     0.47,
+     0.88
+    ],
+    [
+     0.53,
+     0.88
+    ],
+    [
+     0.68,
+     0.86
+    ],
+    [
+     0.775,
+     0.815
+    ],
+    [
+     0.73,
+     0.785
+    ],
+    [
+     0.73,
+     0.77
+    ],
+    [
+     0.78,
+     0.77
+    ],
+    [
+     0.89,
+     0.78
+    ],
+    [
+     1.0,
+     0.8
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "person_h_bottom": 0.3,
+   "far_y": 0.77,
+   "person_h_far": 0.08,
+   "spawn": [
+    0.5,
+    0.94
+   ],
+   "sakura": false,
+   "water": false,
+   "willow": false,
+   "people": [
+    {
+     "head_top_y": 0.695,
+     "foot_y": 0.838,
+     "x": 0.135
+    },
+    {
+     "head_top_y": 0.691,
+     "foot_y": 0.84,
+     "x": 0.155
+    },
+    {
+     "head_top_y": 0.703,
+     "foot_y": 0.789,
+     "x": 0.246
+    },
+    {
+     "head_top_y": 0.694,
+     "foot_y": 0.783,
+     "x": 0.268
+    },
+    {
+     "head_top_y": 0.695,
+     "foot_y": 0.78,
+     "x": 0.737
+    },
+    {
+     "head_top_y": 0.696,
+     "foot_y": 0.78,
+     "x": 0.75
+    }
+   ],
+   "horizon_people": 0.705,
+   "person_k": 1.112,
+   "cam_yaw_deg": 358,
+   "cam_conf": "high",
+   "cam_reason": "The camera stands directly in front of the Southeast Gate (主校门) facing the '清华大学' tablet and looking straight along the central axis toward the Main Building (主楼, 358° N) visible between the two pillars."
+  },
+  "depth": true,
+  "prev": "南门",
+  "next": "二校门",
+  "links": [
+   {
+    "id": "法律图书馆",
+    "dist": 455,
+    "dx": -0.73,
+    "dz": -0.684
+   },
+   {
+    "id": "主楼",
+    "dist": 607,
+    "dx": -0.039,
+    "dz": -0.999
+   },
+   {
+    "id": "建筑馆",
+    "dist": 347,
+    "dx": 0.189,
+    "dz": -0.982
+   }
+  ]
+ }
+]

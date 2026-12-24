@@ -1,0 +1,138 @@
+{
+ "horizon_y": 0.74,
+ "walk_polygon": [
+  [
+   0.0,
+   0.805
+  ],
+  [
+   0.06,
+   0.812
+  ],
+  [
+   0.14,
+   0.812
+  ],
+  [
+   0.5,
+   0.812
+  ],
+  [
+   0.86,
+   0.812
+  ],
+  [
+   0.96,
+   0.812
+  ],
+  [
+   1.0,
+   0.805
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.66,
+   1.0
+  ],
+  [
+   0.6,
+   0.94
+  ],
+  [
+   0.5,
+   0.93
+  ],
+  [
+   0.4,
+   0.94
+  ],
+  [
+   0.34,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.2,
+ "far_y": 0.805,
+ "person_h_far": 0.038,
+ "spawn": [
+  0.5,
+  0.88
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.779,
+   "foot_y": 0.815,
+   "x": 0.051
+  },
+  {
+   "head_top_y": 0.778,
+   "foot_y": 0.815,
+   "x": 0.058
+  },
+  {
+   "head_top_y": 0.781,
+   "foot_y": 0.817,
+   "x": 0.079
+  },
+  {
+   "head_top_y": 0.781,
+   "foot_y": 0.817,
+   "x": 0.086
+  },
+  {
+   "head_top_y": 0.783,
+   "foot_y": 0.892,
+   "x": 0.22
+  },
+  {
+   "head_top_y": 0.781,
+   "foot_y": 0.825,
+   "x": 0.471
+  },
+  {
+   "head_top_y": 0.782,
+   "foot_y": 0.826,
+   "x": 0.477
+  },
+  {
+   "head_top_y": 0.781,
+   "foot_y": 0.825,
+   "x": 0.588
+  },
+  {
+   "head_top_y": 0.776,
+   "foot_y": 0.828,
+   "x": 0.76
+  },
+  {
+   "head_top_y": 0.776,
+   "foot_y": 0.829,
+   "x": 0.772
+  },
+  {
+   "head_top_y": 0.787,
+   "foot_y": 0.879,
+   "x": 0.846
+  },
+  {
+   "head_top_y": 0.789,
+   "foot_y": 0.881,
+   "x": 0.863
+  }
+ ],
+ "horizon_people": 0.74,
+ "person_k": 0.518,
+ "cam_yaw_deg": 270,
+ "cam_conf": "medium",
+ "cam_reason": "This frontal symmetric view looks directly at the main entrance facade of 百周年纪念讲堂 from its eastern plaza, where 百讲售票处 lies to the NE (52m), 百讲广场喷泉 to the SE (45m), 电化教学楼 to the E (108m), and 54/56号楼 directly behind the hall to the W, indicating a camera heading due West (~270°)."
+}

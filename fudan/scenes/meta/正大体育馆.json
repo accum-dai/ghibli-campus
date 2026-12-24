@@ -1,0 +1,126 @@
+{
+ "horizon_y": 0.76,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.895
+  ],
+  [
+   0.125,
+   0.865
+  ],
+  [
+   0.07,
+   0.83
+  ],
+  [
+   0.08,
+   0.795
+  ],
+  [
+   0.15,
+   0.785
+  ],
+  [
+   0.25,
+   0.795
+  ],
+  [
+   0.28,
+   0.81
+  ],
+  [
+   0.45,
+   0.845
+  ],
+  [
+   0.65,
+   0.805
+  ],
+  [
+   0.64,
+   0.785
+  ],
+  [
+   0.78,
+   0.78
+  ],
+  [
+   0.87,
+   0.79
+  ],
+  [
+   0.8,
+   0.84
+  ],
+  [
+   1.0,
+   0.895
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.235,
+ "far_y": 0.78,
+ "person_h_far": 0.025,
+ "spawn": [
+  0.48,
+  0.92
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.752,
+   "foot_y": 0.793,
+   "x": 0.088
+  },
+  {
+   "head_top_y": 0.753,
+   "foot_y": 0.792,
+   "x": 0.095
+  },
+  {
+   "head_top_y": 0.76,
+   "foot_y": 0.822,
+   "x": 0.13
+  },
+  {
+   "head_top_y": 0.756,
+   "foot_y": 0.812,
+   "x": 0.184
+  },
+  {
+   "head_top_y": 0.76,
+   "foot_y": 0.838,
+   "x": 0.273
+  },
+  {
+   "head_top_y": 0.766,
+   "foot_y": 0.839,
+   "x": 0.289
+  },
+  {
+   "head_top_y": 0.758,
+   "foot_y": 0.802,
+   "x": 0.862
+  },
+  {
+   "head_top_y": 0.768,
+   "foot_y": 0.905,
+   "x": 0.903
+  }
+ ],
+ "horizon_people": 0.76,
+ "person_k": 1.024,
+ "cam_yaw_deg": 225,
+ "cam_conf": "medium",
+ "cam_reason": "Viewed from the Northeast plaza near the intersection of Guoquan Road and Zhengsu Road, looking Southwest across the North-Northeast curved glass facade and entrance stairs, with the steel arch rising from the East (front-left) towards the West (back-right)."
+}

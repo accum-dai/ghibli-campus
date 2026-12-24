@@ -1,0 +1,113 @@
+{
+ "horizon_y": 0.75,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.895
+  ],
+  [
+   0.13,
+   0.905
+  ],
+  [
+   0.23,
+   0.865
+  ],
+  [
+   0.35,
+   0.815
+  ],
+  [
+   0.48,
+   0.81
+  ],
+  [
+   0.61,
+   0.795
+  ],
+  [
+   0.66,
+   0.785
+  ],
+  [
+   0.685,
+   0.788
+  ],
+  [
+   0.65,
+   0.82
+  ],
+  [
+   0.615,
+   0.86
+  ],
+  [
+   0.56,
+   0.94
+  ],
+  [
+   0.56,
+   0.96
+  ],
+  [
+   0.71,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.27,
+ "far_y": 0.785,
+ "person_h_far": 0.025,
+ "spawn": [
+  0.42,
+  0.93
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.734,
+   "foot_y": 0.922,
+   "x": 0.251
+  },
+  {
+   "head_top_y": 0.744,
+   "foot_y": 0.827,
+   "x": 0.593
+  },
+  {
+   "head_top_y": 0.744,
+   "foot_y": 0.827,
+   "x": 0.608
+  },
+  {
+   "head_top_y": 0.747,
+   "foot_y": 0.858,
+   "x": 0.63
+  },
+  {
+   "head_top_y": 0.752,
+   "foot_y": 0.808,
+   "x": 0.659
+  },
+  {
+   "head_top_y": 0.753,
+   "foot_y": 0.805,
+   "x": 0.673
+  },
+  {
+   "head_top_y": 0.755,
+   "foot_y": 0.803,
+   "x": 0.681
+  }
+ ],
+ "horizon_people": 0.75,
+ "person_k": 1.028,
+ "cam_yaw_deg": 80,
+ "cam_conf": "high",
+ "cam_reason": "Looking East-Northeast along the south facade of First Teaching Building (第一教学楼), which sits on the north/left side of the brick path, while the palm trees and rockery garden bordering 燕园 sit on the south/right side. The vanishing point is slightly right of center (~10 degrees south of the camera heading), and the bright sunlight on the south-facing wall with shaded west-facing gable ends matches morning/midday sun from the southeast."
+}

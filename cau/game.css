@@ -1,0 +1,134 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; height: 100dvh; overflow: hidden; overscroll-behavior: none; background: #f4efe2;
+  font-family: "Songti SC", "STSong", "Noto Serif SC", serif; color: #4a3626; user-select: none; -webkit-tap-highlight-color: transparent; }
+#app canvas { display: block; }
+#fx { position: fixed; inset: 0; pointer-events: none; z-index: 2; }
+#fade { position: fixed; inset: 0; background: #fffaf0; opacity: 1; pointer-events: none; z-index: 5; transition: opacity .7s ease; }
+.hidden { opacity: 0 !important; pointer-events: none !important; }
+.kai { font-family: "STKaiti", "Kaiti SC", "KaiTi", serif; }
+
+#title { position: fixed; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center; transition: opacity 1.2s; }
+#title .bg { position: absolute; inset: 0; background: url(art/东大门.jpg) center/cover; filter: saturate(1.05); }
+#title .bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255,250,235,0) 35%, rgba(255,248,230,.7) 100%); }
+#title .inner { position: relative; text-align: center; padding: 34px 54px; border-radius: 24px; background: rgba(255,251,240,.78);
+  backdrop-filter: blur(5px); box-shadow: 0 14px 50px rgba(60,40,20,.25); border: 2px solid rgba(160,120,80,.25); }
+#title h1 { margin: 6px 0 2px; font-size: 68px; letter-spacing: 20px; color: #3d5a3a; font-family: "STKaiti","Kaiti SC","KaiTi",serif; text-shadow: 2px 2px 0 #fff; }
+#title .sub { font-size: 16px; letter-spacing: 6px; color: #8a6a4a; }
+#title .en { font-style: italic; color: #7a8f7a; letter-spacing: 2px; }
+#title .hint { margin: 20px 0 16px; font-size: 14px; color: #6a5440; }
+.hint-touch { display: none; }
+#start { font: inherit; font-size: 20px; letter-spacing: 4px; padding: 10px 32px; border-radius: 999px; border: 2px solid #7a5a3a; background: #fff6e2; color: #5a3e2b; cursor: pointer; transition: transform .2s; }
+#start:hover { transform: translateY(-2px) scale(1.04); background: #ffe9c2; }
+#start:disabled { opacity: .4; cursor: wait; }
+#title .loading { margin-top: 10px; font-size: 13px; color: #8a7a6a; min-height: 18px; }
+
+#sceneTitle { position: fixed; left: 50%; top: 9%; transform: translateX(-50%); z-index: 6; text-align: center; pointer-events: none; opacity: 0; transition: opacity 1.2s; }
+#sceneTitle.show { opacity: 1; }
+#sceneTitle .t { font-family: "STKaiti","Kaiti SC","KaiTi",serif; font-size: 58px; letter-spacing: 18px; color: #fffaf0;
+  text-shadow: 0 2px 6px rgba(40,30,20,.55), 0 0 30px rgba(40,30,20,.35); }
+#sceneTitle .e { font-style: italic; color: #fff6e6; letter-spacing: 2px; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+
+.edge { position: fixed; top: 50%; transform: translateY(-50%); z-index: 6; display: flex; align-items: center; gap: 8px; padding: 10px 16px;
+  background: rgba(255,250,236,.85); border-radius: 999px; font-size: 16px; letter-spacing: 3px; color: #5a3e2b; opacity: 0; transition: opacity .4s; pointer-events: none;
+  box-shadow: 0 3px 12px rgba(60,40,20,.2); }
+.edge span { font-size: 22px; }
+.edge.show { opacity: 1; }
+#edgeL { left: 18px; } #edgeR { right: 18px; }
+
+#card { position: fixed; left: 16px; top: 68px; width: min(380px, 88vw); z-index: 6; background: rgba(255,250,236,.9); border-radius: 18px;
+  padding: 14px 20px 12px; box-shadow: 0 8px 30px rgba(60,40,20,.22); border: 2px solid rgba(150,110,70,.25); transition: opacity .6s, transform .6s; }
+#card.hidden { transform: translateY(14px); }
+#card .cn { font-family: "STKaiti","Kaiti SC","KaiTi",serif; font-size: 26px; letter-spacing: 6px; color: #3d5a3a; }
+#card .en { font-size: 12px; font-style: italic; color: #8a7a6a; margin-bottom: 4px; }
+#card p { margin: 0; font-size: 14px; line-height: 1.7; }
+
+#topbar { position: fixed; top: 16px; left: 16px; z-index: 7; display: flex; gap: 8px; transition: opacity 1s; }
+#topbar button, #topbar a { height: 40px; min-width: 40px; padding: 0 14px; border-radius: 20px; border: 2px solid rgba(120,90,60,.45); background: rgba(255,250,235,.88);
+  font: inherit; font-size: 15px; letter-spacing: 2px; color: #5a3e2b; cursor: pointer; text-decoration: none; display: flex; align-items: center; }
+#topbar .off { opacity: .5; text-decoration: line-through; }
+#where { position: fixed; top: 18px; right: 18px; z-index: 7; background: rgba(255,250,235,.88); padding: 8px 16px; border-radius: 999px; letter-spacing: 3px; font-size: 15px; transition: opacity 1s; }
+
+#map { position: fixed; inset: 0; z-index: 15; background: rgba(40,32,24,.55); display: flex; align-items: center; justify-content: center; transition: opacity .4s; }
+.mapWrap { position: relative; height: min(92vh, 92vw); aspect-ratio: 1; border-radius: 18px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.45); border: 6px solid #fbf4e4; }
+#mapImg { width: 100%; height: 100%; display: block; }
+#mapLinks { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+#mapPins { position: absolute; inset: 0; }
+.pin { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; pointer-events: none; }
+.pin i { width: 14px; height: 14px; border-radius: 50%; background: #fffaf0; border: 3px solid #8a6a4a; box-shadow: 0 2px 6px rgba(0,0,0,.35); transition: transform .2s; pointer-events: auto; cursor: pointer; }
+.pin.visited i { background: #e8a23a; border-color: #fff; }
+.pin.here i { background: #d9363e; border-color: #fff; animation: pulse 1.2s infinite; }
+.pin b { margin-top: 2px; font-size: 12px; font-weight: normal; letter-spacing: 1px; color: #3a2a1c; background: rgba(255,250,236,.85); padding: 0 6px; border-radius: 8px; white-space: nowrap; opacity: .0; transition: opacity .2s; pointer-events: none; }
+.pin.major b, .pin.linked b, .pin:hover b, .pin.here b { opacity: 1; }
+.pin:hover { z-index: 10; }
+.pin:hover i { transform: scale(1.4); }
+@keyframes pulse { 50% { transform: scale(1.5); } }
+.mapHead { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); display: flex; gap: 14px; align-items: center; background: rgba(255,250,236,.92);
+  padding: 8px 18px; border-radius: 999px; font-family: "STKaiti","Kaiti SC","KaiTi",serif; font-size: 20px; letter-spacing: 5px; color: #3d5a3a; }
+.mapHead em { font-style: normal; font-size: 13px; letter-spacing: 1px; color: #8a7a6a; font-family: "Songti SC", serif; }
+.mapHead button { border: none; background: none; font-size: 20px; cursor: pointer; color: #6a5440; }
+.mapTip { position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%); color: #fff8ea; font-size: 13px; letter-spacing: 2px; text-shadow: 0 1px 3px #000; }
+
+#joy { position: fixed; left: 28px; bottom: calc(40px + env(safe-area-inset-bottom)); width: 130px; height: 130px; border-radius: 50%; z-index: 8; background: rgba(255,250,235,.25); border: 2px solid rgba(255,250,235,.6); display: none; touch-action: none; }
+#knob { position: absolute; left: 40px; top: 40px; width: 50px; height: 50px; border-radius: 50%; background: rgba(255,250,235,.85); }
+@media (pointer: coarse) {
+  #joy { display: block; }
+  .hint-desk { display: none; }
+  .hint-touch { display: block; }
+  #goBtn kbd { display: none; }
+}
+
+/* ---- 传送门路牌 & 前往按钮 ---- */
+.portal { position: fixed; left: 0; top: 0; z-index: 6; display: flex; align-items: center; gap: 6px; padding: 6px 14px; cursor: pointer;
+  background: rgba(255,250,236,.9); border: 2px solid rgba(200,160,90,.7); border-radius: 999px; white-space: nowrap;
+  font-family: "STKaiti","Kaiti SC","KaiTi",serif; font-size: 17px; letter-spacing: 3px; color: #5a3e2b;
+  box-shadow: 0 0 14px rgba(255,220,150,.7), 0 3px 10px rgba(60,40,20,.25); transition: opacity .4s, box-shadow .3s, background .3s; }
+.portal span { font-size: 18px; color: #c08a2a; }
+.portal.near { background: #fff3cf; box-shadow: 0 0 26px rgba(255,210,120,1), 0 3px 12px rgba(60,40,20,.3); }
+.portal:hover { background: #fff3cf; }
+.portal.offscreen { opacity: .82; border-style: dashed; }
+#goBtn { position: fixed; left: 50%; bottom: 34px; transform: translateX(-50%); z-index: 7; padding: 12px 28px; border-radius: 999px; cursor: pointer;
+  border: 2px solid #c8a060; background: linear-gradient(#fffaf0, #ffeccc); font-family: "STKaiti","Kaiti SC","KaiTi",serif; font-size: 22px; letter-spacing: 4px; color: #5a3e2b;
+  box-shadow: 0 0 24px rgba(255,210,130,.9), 0 6px 18px rgba(60,40,20,.25); transition: opacity .3s; animation: glow 1.6s infinite; }
+#goBtn kbd { font: 13px monospace; padding: 2px 7px; border: 1px solid #b08a58; border-radius: 5px; background: #fff; }
+@keyframes glow { 50% { box-shadow: 0 0 40px rgba(255,210,130,1), 0 6px 18px rgba(60,40,20,.25); } }
+.portal em { font-style: normal; font-family: "Songti SC", serif; font-size: 12px; letter-spacing: 1px; color: #8a6a4a; margin-left: 4px; }
+#mini { position: fixed; right: 18px; top: 64px; width: 200px; height: 200px; border-radius: 50%; z-index: 7; border: 4px solid #fbf4e4;
+  box-shadow: 0 6px 18px rgba(40,30,20,.35); background: #efe6d2; transition: opacity 1s; cursor: pointer; }
+@media (pointer: coarse), (max-width: 700px) {
+  #goBtn { left: auto; right: 16px; transform: none; bottom: calc(40px + env(safe-area-inset-bottom)); padding: 10px 18px; font-size: 16px; letter-spacing: 2px; }
+}
+@media (max-width: 700px) {
+  #title .inner { width: min(90vw, 420px); padding: 24px 20px; border-radius: 18px; }
+  #title h1 { font-size: clamp(36px, 11vw, 52px); letter-spacing: 10px; }
+  #title .sub { font-size: 13px; letter-spacing: 3px; }
+  #title .en { font-size: 13px; }
+  #title .hint { margin: 14px 0 12px; font-size: 13px; line-height: 1.5; }
+  #start { font-size: 17px; padding: 9px 26px; }
+  #topbar { top: calc(10px + env(safe-area-inset-top)); left: 10px; gap: 6px; }
+  #topbar button, #topbar a { height: 36px; min-width: 36px; padding: 0 10px; font-size: 13px; letter-spacing: 1px; }
+  #where { top: calc(10px + env(safe-area-inset-top)); right: 10px; padding: 6px 11px; font-size: 12px; letter-spacing: 1px; max-width: 44vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #mini { width: 96px; height: 96px; top: calc(52px + env(safe-area-inset-top)); right: 10px; border-width: 3px; }
+  #card { left: 10px; right: 116px; width: auto; transform: none; top: calc(54px + env(safe-area-inset-top)); padding: 10px 14px; border-radius: 14px; }
+  #card .cn { font-size: 19px; letter-spacing: 3px; }
+  #card p { font-size: 12.5px; line-height: 1.55; }
+  #sceneTitle { top: 14%; width: 90vw; }
+  #sceneTitle .t { font-size: clamp(28px, 8.5vw, 42px); letter-spacing: 8px; }
+  .portal { padding: 4px 10px; font-size: 13px; letter-spacing: 1px; gap: 4px; }
+  .portal span { font-size: 14px; }
+  #joy { width: 104px; height: 104px; left: 16px; bottom: calc(20px + env(safe-area-inset-bottom)); }
+  #knob { width: 42px; height: 42px; left: 31px; top: 31px; }
+  .mapWrap { width: min(94vw, 94dvh); height: min(94vw, 94dvh); border-width: 4px; }
+  .mapHead { top: calc(10px + env(safe-area-inset-top)); padding: 6px 12px; font-size: 13px; letter-spacing: 1px; gap: 8px; max-width: 94vw; white-space: nowrap; }
+  .mapHead em { font-size: 11px; }
+  .mapTip { font-size: 11px; bottom: calc(8px + env(safe-area-inset-bottom)); width: 92vw; text-align: center; }
+  .pin i { width: 16px; height: 16px; }
+  .pin b { font-size: 10px; padding: 0 4px; }
+}
+@media (max-width: 520px) { .portal em { display: none; } }
+@media (max-height: 500px) {
+  #title .inner { padding: 18px 28px; }
+  #title h1 { font-size: 38px; letter-spacing: 10px; }
+  #mini { width: 90px; height: 90px; }
+  #joy { width: 96px; height: 96px; left: 16px; bottom: 14px; }
+  #knob { width: 38px; height: 38px; left: 29px; top: 29px; }
+}

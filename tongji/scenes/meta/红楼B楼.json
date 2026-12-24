@@ -1,0 +1,95 @@
+{
+ "horizon_y": 0.845,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.925
+  ],
+  [
+   0.15,
+   0.92
+  ],
+  [
+   0.22,
+   0.885
+  ],
+  [
+   0.45,
+   0.885
+  ],
+  [
+   0.6,
+   0.885
+  ],
+  [
+   0.64,
+   0.895
+  ],
+  [
+   0.7,
+   0.885
+  ],
+  [
+   0.76,
+   0.885
+  ],
+  [
+   0.85,
+   0.89
+  ],
+  [
+   0.83,
+   0.94
+  ],
+  [
+   0.88,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.17,
+ "far_y": 0.885,
+ "person_h_far": 0.05,
+ "spawn": [
+  0.5,
+  0.96
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.828,
+   "foot_y": 0.953,
+   "x": 0.089
+  },
+  {
+   "head_top_y": 0.805,
+   "foot_y": 0.88,
+   "x": 0.262
+  },
+  {
+   "head_top_y": 0.836,
+   "foot_y": 0.921,
+   "x": 0.558
+  },
+  {
+   "head_top_y": 0.84,
+   "foot_y": 0.903,
+   "x": 0.651
+  },
+  {
+   "head_top_y": 0.836,
+   "foot_y": 0.916,
+   "x": 0.688
+  }
+ ],
+ "horizon_people": 0.845,
+ "person_k": 1.127,
+ "cam_yaw_deg": 70,
+ "cam_conf": "high",
+ "cam_reason": "The camera stands in the plaza southwest of Red Building (Building B) looking east-northeast (~70 deg): Building B with its red cylindrical towers and curved entrance occupies the left foreground, Building C (71m East at 105 deg from B) rises in the center-right background behind B's wing, and Building D (67m Southeast at 139 deg from B) appears behind the trees on the far right."
+}

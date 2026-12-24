@@ -1,0 +1,134 @@
+{
+ "horizon_y": 0.79,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.83
+  ],
+  [
+   0.15,
+   0.815
+  ],
+  [
+   0.22,
+   0.825
+  ],
+  [
+   0.34,
+   0.81
+  ],
+  [
+   0.41,
+   0.83
+  ],
+  [
+   0.49,
+   0.825
+  ],
+  [
+   0.58,
+   0.815
+  ],
+  [
+   0.66,
+   0.815
+  ],
+  [
+   0.82,
+   0.835
+  ],
+  [
+   0.91,
+   0.855
+  ],
+  [
+   1.0,
+   0.865
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.22,
+ "far_y": 0.81,
+ "person_h_far": 0.032,
+ "spawn": [
+  0.65,
+  0.87
+ ],
+ "sakura": true,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.787,
+   "foot_y": 0.821,
+   "x": 0.086
+  },
+  {
+   "head_top_y": 0.789,
+   "foot_y": 0.82,
+   "x": 0.091
+  },
+  {
+   "head_top_y": 0.791,
+   "foot_y": 0.816,
+   "x": 0.16
+  },
+  {
+   "head_top_y": 0.799,
+   "foot_y": 0.828,
+   "x": 0.396
+  },
+  {
+   "head_top_y": 0.798,
+   "foot_y": 0.829,
+   "x": 0.402
+  },
+  {
+   "head_top_y": 0.804,
+   "foot_y": 0.837,
+   "x": 0.449
+  },
+  {
+   "head_top_y": 0.792,
+   "foot_y": 0.836,
+   "x": 0.509
+  },
+  {
+   "head_top_y": 0.791,
+   "foot_y": 0.837,
+   "x": 0.517
+  },
+  {
+   "head_top_y": 0.772,
+   "foot_y": 0.815,
+   "x": 0.567
+  },
+  {
+   "head_top_y": 0.775,
+   "foot_y": 0.815,
+   "x": 0.574
+  },
+  {
+   "head_top_y": 0.802,
+   "foot_y": 0.884,
+   "x": 0.758
+  },
+  {
+   "head_top_y": 0.792,
+   "foot_y": 0.888,
+   "x": 0.778
+  }
+ ],
+ "horizon_people": 0.79,
+ "person_k": 0.97,
+ "cam_yaw_deg": 345,
+ "cam_conf": "high",
+ "cam_reason": "The camera stands on the south-southeast lawn of 逸夫科技楼, looking north-northwest nearly straight into the cantilevered entrance portico (on the east/right side) with the concave curved glass wing receding to the west/left and 材料二楼 in the northwest background."
+}

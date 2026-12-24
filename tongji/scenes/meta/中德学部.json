@@ -1,0 +1,109 @@
+{
+ "horizon_y": 0.83,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.91
+  ],
+  [
+   0.14,
+   0.892
+  ],
+  [
+   0.26,
+   0.875
+  ],
+  [
+   0.33,
+   0.855
+  ],
+  [
+   0.42,
+   0.865
+  ],
+  [
+   0.52,
+   0.878
+  ],
+  [
+   0.62,
+   0.882
+  ],
+  [
+   0.68,
+   0.888
+  ],
+  [
+   0.75,
+   0.908
+  ],
+  [
+   0.88,
+   0.928
+  ],
+  [
+   1.0,
+   0.948
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.162,
+ "far_y": 0.855,
+ "person_h_far": 0.023,
+ "spawn": [
+  0.5,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.822,
+   "foot_y": 0.892,
+   "x": 0.145
+  },
+  {
+   "head_top_y": 0.819,
+   "foot_y": 0.895,
+   "x": 0.157
+  },
+  {
+   "head_top_y": 0.826,
+   "foot_y": 0.858,
+   "x": 0.331
+  },
+  {
+   "head_top_y": 0.828,
+   "foot_y": 0.867,
+   "x": 0.398
+  },
+  {
+   "head_top_y": 0.826,
+   "foot_y": 0.867,
+   "x": 0.405
+  },
+  {
+   "head_top_y": 0.832,
+   "foot_y": 0.871,
+   "x": 0.451
+  },
+  {
+   "head_top_y": 0.831,
+   "foot_y": 0.871,
+   "x": 0.46
+  }
+ ],
+ "horizon_people": 0.83,
+ "person_k": 1.108,
+ "cam_yaw_deg": 330,
+ "cam_conf": "medium",
+ "cam_reason": "The camera stands near the South Gate / Cherry Blossom Avenue (SE/SSE of the building) facing NNW (~330 deg), placing the main gridded facade and curved white podium on the left-front (facing SW/WSW toward Humanities Building and Chifeng Rd), the narrow end wall on the right-front with the modern gray/glass German Library (23m E) visible behind it on the right, and afternoon sunlight illuminating from the left (WSW)."
+}

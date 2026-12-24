@@ -1,0 +1,153 @@
+{
+ "horizon_y": 0.805,
+ "walk_polygon": [
+  [
+   0.0,
+   0.88
+  ],
+  [
+   0.07,
+   0.86
+  ],
+  [
+   0.15,
+   0.855
+  ],
+  [
+   0.155,
+   0.892
+  ],
+  [
+   0.275,
+   0.892
+  ],
+  [
+   0.28,
+   0.855
+  ],
+  [
+   0.41,
+   0.85
+  ],
+  [
+   0.59,
+   0.855
+  ],
+  [
+   0.66,
+   0.855
+  ],
+  [
+   0.84,
+   0.88
+  ],
+  [
+   0.9,
+   0.895
+  ],
+  [
+   1.0,
+   0.905
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.187,
+ "far_y": 0.85,
+ "person_h_far": 0.044,
+ "spawn": [
+  0.5,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.803,
+   "foot_y": 0.888,
+   "x": 0.085
+  },
+  {
+   "head_top_y": 0.806,
+   "foot_y": 0.889,
+   "x": 0.102
+  },
+  {
+   "head_top_y": 0.812,
+   "foot_y": 0.862,
+   "x": 0.141
+  },
+  {
+   "head_top_y": 0.81,
+   "foot_y": 0.864,
+   "x": 0.151
+  },
+  {
+   "head_top_y": 0.809,
+   "foot_y": 0.863,
+   "x": 0.264
+  },
+  {
+   "head_top_y": 0.807,
+   "foot_y": 0.867,
+   "x": 0.273
+  },
+  {
+   "head_top_y": 0.809,
+   "foot_y": 0.863,
+   "x": 0.329
+  },
+  {
+   "head_top_y": 0.808,
+   "foot_y": 0.862,
+   "x": 0.427
+  },
+  {
+   "head_top_y": 0.807,
+   "foot_y": 0.863,
+   "x": 0.44
+  },
+  {
+   "head_top_y": 0.811,
+   "foot_y": 0.873,
+   "x": 0.562
+  },
+  {
+   "head_top_y": 0.813,
+   "foot_y": 0.875,
+   "x": 0.58
+  },
+  {
+   "head_top_y": 0.805,
+   "foot_y": 0.878,
+   "x": 0.711
+  },
+  {
+   "head_top_y": 0.804,
+   "foot_y": 0.881,
+   "x": 0.722
+  },
+  {
+   "head_top_y": 0.802,
+   "foot_y": 0.923,
+   "x": 0.785
+  },
+  {
+   "head_top_y": 0.8,
+   "foot_y": 0.924,
+   "x": 0.803
+  }
+ ],
+ "horizon_people": 0.805,
+ "person_k": 0.966,
+ "cam_yaw_deg": 74,
+ "cam_conf": "medium",
+ "cam_reason": "Looking ENE from the plaza west-southwest of Ewenlou near the Li Dazhao statue: the building's west-facing facade sits on the right (closer on the south/right side and receding north/left), while Boya Pagoda rises to the ENE just behind the left eaves of the roof."
+}

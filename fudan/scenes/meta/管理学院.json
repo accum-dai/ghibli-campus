@@ -1,0 +1,111 @@
+{
+ "horizon_y": 0.72,
+ "walk_polygon": [
+  [
+   0.0,
+   0.805
+  ],
+  [
+   0.16,
+   0.8
+  ],
+  [
+   0.29,
+   0.795
+  ],
+  [
+   0.37,
+   0.785
+  ],
+  [
+   0.41,
+   0.755
+  ],
+  [
+   0.445,
+   0.755
+  ],
+  [
+   0.465,
+   0.78
+  ],
+  [
+   0.495,
+   0.805
+  ],
+  [
+   0.48,
+   0.835
+  ],
+  [
+   0.525,
+   0.845
+  ],
+  [
+   0.52,
+   0.87
+  ],
+  [
+   0.56,
+   0.89
+  ],
+  [
+   0.75,
+   0.895
+  ],
+  [
+   1.0,
+   0.89
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.29,
+ "far_y": 0.755,
+ "person_h_far": 0.045,
+ "spawn": [
+  0.42,
+  0.92
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.719,
+   "foot_y": 0.818,
+   "x": 0.108
+  },
+  {
+   "head_top_y": 0.711,
+   "foot_y": 0.816,
+   "x": 0.129
+  },
+  {
+   "head_top_y": 0.727,
+   "foot_y": 0.79,
+   "x": 0.36
+  },
+  {
+   "head_top_y": 0.726,
+   "foot_y": 0.794,
+   "x": 0.471
+  },
+  {
+   "head_top_y": 0.721,
+   "foot_y": 0.793,
+   "x": 0.488
+  }
+ ],
+ "horizon_people": 0.72,
+ "person_k": 0.986,
+ "cam_yaw_deg": 80,
+ "cam_conf": "medium",
+ "cam_reason": "The painting shows the Guoshun Road entrance of Fudan University School of Management (670 Guoshun Rd), with the carved name boulder on the right (south) side of the gate driveway and campus buildings behind it. Since Guoshun Road runs roughly NNW-SSE just north of the Guoshun-Handan intersection (87m S), viewing the entrance from the road looks roughly East (~80 deg)."
+}

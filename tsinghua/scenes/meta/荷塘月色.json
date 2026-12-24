@@ -1,0 +1,134 @@
+{
+ "horizon_y": 0.6,
+ "walk_polygon": [
+  [
+   0.22,
+   1.0
+  ],
+  [
+   0.12,
+   0.94
+  ],
+  [
+   0.0,
+   0.9
+  ],
+  [
+   0.0,
+   0.77
+  ],
+  [
+   0.07,
+   0.77
+  ],
+  [
+   0.14,
+   0.86
+  ],
+  [
+   0.26,
+   0.89
+  ],
+  [
+   0.42,
+   0.87
+  ],
+  [
+   0.63,
+   0.88
+  ],
+  [
+   0.76,
+   0.89
+  ],
+  [
+   0.88,
+   0.87
+  ],
+  [
+   1.0,
+   0.86
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.18,
+ "far_y": 0.77,
+ "person_h_far": 0.09,
+ "spawn": [
+  0.5,
+  0.94
+ ],
+ "sakura": false,
+ "water": true,
+ "willow": true,
+ "people": [
+  {
+   "head_top_y": 0.728,
+   "foot_y": 0.864,
+   "x": 0.029
+  },
+  {
+   "head_top_y": 0.739,
+   "foot_y": 0.863,
+   "x": 0.05
+  },
+  {
+   "head_top_y": 0.774,
+   "foot_y": 0.903,
+   "x": 0.125
+  },
+  {
+   "head_top_y": 0.768,
+   "foot_y": 0.903,
+   "x": 0.147
+  },
+  {
+   "head_top_y": 0.774,
+   "foot_y": 0.935,
+   "x": 0.793
+  },
+  {
+   "head_top_y": 0.578,
+   "foot_y": 0.638,
+   "x": 0.036
+  },
+  {
+   "head_top_y": 0.58,
+   "foot_y": 0.638,
+   "x": 0.044
+  },
+  {
+   "head_top_y": 0.579,
+   "foot_y": 0.635,
+   "x": 0.062
+  },
+  {
+   "head_top_y": 0.578,
+   "foot_y": 0.625,
+   "x": 0.094
+  },
+  {
+   "head_top_y": 0.58,
+   "foot_y": 0.625,
+   "x": 0.102
+  },
+  {
+   "head_top_y": 0.591,
+   "foot_y": 0.63,
+   "x": 0.955
+  },
+  {
+   "head_top_y": 0.593,
+   "foot_y": 0.632,
+   "x": 0.966
+  }
+ ],
+ "horizon_people": 0.6,
+ "person_k": 1.259,
+ "cam_yaw_deg": 205,
+ "cam_conf": "high",
+ "cam_reason": "Standing on the lakeside stone promenade at 荷塘月色, looking south-southwest across the lotus pond places 临漪榭 (SW, 66m) on the right side of the frame and the stone arch bridge toward 近春园遗址 (S, 55m) on the left."
+}

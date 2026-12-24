@@ -1,0 +1,86 @@
+{
+ "horizon_y": 0.845,
+ "walk_polygon": [
+  [
+   0.39,
+   1.0
+  ],
+  [
+   0.37,
+   0.94
+  ],
+  [
+   0.34,
+   0.925
+  ],
+  [
+   0.43,
+   0.92
+  ],
+  [
+   0.54,
+   0.905
+  ],
+  [
+   0.6,
+   0.895
+  ],
+  [
+   0.68,
+   0.892
+  ],
+  [
+   0.76,
+   0.885
+  ],
+  [
+   0.88,
+   0.885
+  ],
+  [
+   1.0,
+   0.895
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.15,
+ "far_y": 0.885,
+ "person_h_far": 0.026,
+ "spawn": [
+  0.62,
+  0.95
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.849,
+   "foot_y": 0.905,
+   "x": 0.639
+  },
+  {
+   "head_top_y": 0.851,
+   "foot_y": 0.905,
+   "x": 0.646
+  },
+  {
+   "head_top_y": 0.858,
+   "foot_y": 0.895,
+   "x": 0.718
+  },
+  {
+   "head_top_y": 0.851,
+   "foot_y": 0.896,
+   "x": 0.914
+  }
+ ],
+ "horizon_people": 0.845,
+ "person_k": 0.891,
+ "cam_yaw_deg": 40,
+ "cam_conf": "high",
+ "cam_reason": "The camera stands southwest of 化学馆 (near 李国豪像 at 209° SW) facing northeast (~40°). The West side wall appears foreshortened on the left while the South-facing main facade ('化学馆') angles right across the center-left, with the open lawn, trees near 北大道 (44m E) and 文远楼 (65° NE), and a distant tower on the right."
+}

@@ -1,0 +1,92 @@
+{
+ "horizon_y": 0.81,
+ "walk_polygon": [
+  [
+   0.0,
+   0.89
+  ],
+  [
+   0.06,
+   0.91
+  ],
+  [
+   0.15,
+   0.9
+  ],
+  [
+   0.18,
+   0.86
+  ],
+  [
+   0.22,
+   0.91
+  ],
+  [
+   0.3,
+   0.9
+  ],
+  [
+   0.34,
+   0.885
+  ],
+  [
+   0.68,
+   0.885
+  ],
+  [
+   0.73,
+   0.91
+  ],
+  [
+   0.8,
+   0.94
+  ],
+  [
+   0.87,
+   0.9
+  ],
+  [
+   0.93,
+   0.94
+  ],
+  [
+   1.0,
+   0.96
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.15,
+ "far_y": 0.86,
+ "person_h_far": 0.055,
+ "spawn": [
+  0.5,
+  0.95
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.835,
+   "foot_y": 0.985,
+   "x": 0.054
+  },
+  {
+   "head_top_y": 0.793,
+   "foot_y": 0.865,
+   "x": 0.177
+  }
+ ],
+ "horizon_people": 0.81,
+ "person_k": 1.083,
+ "cam_yaw_deg": 70,
+ "cam_conf": "high",
+ "cam_reason": "The camera stands near the SW corner of Tongji Building A along Siping Road facing ENE (~70°), placing the rusted-orange School of Economics and Management sign and tower corner in the center, the Siping Road pedestrian path and trees receding to the left (N/NNW), and the lower glass wing extending toward Zhangwu Road and McDonald's on the right (S/SSE)."
+}

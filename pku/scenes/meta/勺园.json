@@ -1,0 +1,146 @@
+{
+ "horizon_y": 0.795,
+ "walk_polygon": [
+  [
+   0.2,
+   1.0
+  ],
+  [
+   0.16,
+   0.95
+  ],
+  [
+   0.09,
+   0.91
+  ],
+  [
+   0.08,
+   0.87
+  ],
+  [
+   0.16,
+   0.86
+  ],
+  [
+   0.27,
+   0.885
+  ],
+  [
+   0.36,
+   0.905
+  ],
+  [
+   0.5,
+   0.89
+  ],
+  [
+   0.62,
+   0.865
+  ],
+  [
+   0.72,
+   0.835
+  ],
+  [
+   0.78,
+   0.825
+  ],
+  [
+   0.835,
+   0.825
+  ],
+  [
+   0.84,
+   0.85
+  ],
+  [
+   0.81,
+   0.925
+  ],
+  [
+   0.76,
+   0.965
+  ],
+  [
+   0.75,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.215,
+ "far_y": 0.825,
+ "person_h_far": 0.035,
+ "spawn": [
+  0.5,
+  0.95
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.794,
+   "foot_y": 0.891,
+   "x": 0.15
+  },
+  {
+   "head_top_y": 0.795,
+   "foot_y": 0.898,
+   "x": 0.172
+  },
+  {
+   "head_top_y": 0.793,
+   "foot_y": 0.941,
+   "x": 0.246
+  },
+  {
+   "head_top_y": 0.794,
+   "foot_y": 0.946,
+   "x": 0.272
+  },
+  {
+   "head_top_y": 0.794,
+   "foot_y": 0.888,
+   "x": 0.522
+  },
+  {
+   "head_top_y": 0.797,
+   "foot_y": 0.889,
+   "x": 0.537
+  },
+  {
+   "head_top_y": 0.795,
+   "foot_y": 0.84,
+   "x": 0.736
+  },
+  {
+   "head_top_y": 0.792,
+   "foot_y": 0.841,
+   "x": 0.747
+  },
+  {
+   "head_top_y": 0.795,
+   "foot_y": 0.922,
+   "x": 0.774
+  },
+  {
+   "head_top_y": 0.792,
+   "foot_y": 0.925,
+   "x": 0.797
+  },
+  {
+   "head_top_y": 0.799,
+   "foot_y": 0.835,
+   "x": 0.816
+  },
+  {
+   "head_top_y": 0.802,
+   "foot_y": 0.833,
+   "x": 0.824
+  }
+ ],
+ "horizon_people": 0.795,
+ "person_k": 1.003,
+ "cam_yaw_deg": 40,
+ "cam_conf": "medium",
+ "cam_reason": "The School of International Studies (国关学院) building is on the left while the road on the right heads ENE/E toward 静园草坪 (81°), and Boya Pagoda rises above the trees in the NE (~54°) to the right of center. Morning sunlight from the SE illuminates the south-facing right facade, keeps the west-facing left facade in shadow, and casts tree shadows across the road to the NW."
+}

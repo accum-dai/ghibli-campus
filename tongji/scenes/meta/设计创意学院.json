@@ -1,0 +1,98 @@
+{
+ "horizon_y": 0.735,
+ "walk_polygon": [
+  [
+   0.31,
+   1.0
+  ],
+  [
+   0.75,
+   1.0
+  ],
+  [
+   0.82,
+   0.93
+  ],
+  [
+   0.91,
+   0.87
+  ],
+  [
+   0.96,
+   0.81
+  ],
+  [
+   0.94,
+   0.78
+  ],
+  [
+   0.82,
+   0.775
+  ],
+  [
+   0.61,
+   0.775
+  ],
+  [
+   0.57,
+   0.8
+  ],
+  [
+   0.46,
+   0.835
+  ],
+  [
+   0.28,
+   0.845
+  ],
+  [
+   0.17,
+   0.86
+  ],
+  [
+   0.23,
+   0.9
+  ],
+  [
+   0.3,
+   0.94
+  ]
+ ],
+ "person_h_bottom": 0.2,
+ "far_y": 0.775,
+ "person_h_far": 0.022,
+ "spawn": [
+  0.55,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.763,
+   "foot_y": 0.837,
+   "x": 0.818
+  },
+  {
+   "head_top_y": 0.752,
+   "foot_y": 0.786,
+   "x": 0.873
+  },
+  {
+   "head_top_y": 0.75,
+   "foot_y": 0.785,
+   "x": 0.882
+  },
+  {
+   "head_top_y": 0.757,
+   "foot_y": 0.785,
+   "x": 0.892
+  }
+ ],
+ "horizon_people": 0.735,
+ "person_k": 0.683,
+ "cam_yaw_deg": 15,
+ "cam_conf": "high",
+ "cam_reason": "The camera faces north-northeast (~15 deg) along the Siping Road walkway. The prominent modern gray high-rise and slanted glass podium on the right-center match the School of Economics and Management (Tongji Building A) located at 30 deg NE (107m), while the red brick Siping Open Space wall and background red-roofed campus buildings on the left align toward the northwest and north (Old Main Gate at 336 deg NW, main campus at 0 deg N)."
+}

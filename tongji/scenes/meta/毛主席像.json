@@ -1,0 +1,102 @@
+{
+ "horizon_y": 0.815,
+ "walk_polygon": [
+  [
+   0,
+   0.91
+  ],
+  [
+   0.12,
+   0.89
+  ],
+  [
+   0.28,
+   0.87
+  ],
+  [
+   0.36,
+   0.87
+  ],
+  [
+   0.44,
+   0.895
+  ],
+  [
+   0.57,
+   0.895
+  ],
+  [
+   0.67,
+   0.9
+  ],
+  [
+   0.7,
+   0.86
+  ],
+  [
+   0.74,
+   0.835
+  ],
+  [
+   0.83,
+   0.835
+  ],
+  [
+   0.89,
+   0.88
+  ],
+  [
+   0.93,
+   0.93
+  ],
+  [
+   1,
+   0.95
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   0,
+   1
+  ]
+ ],
+ "person_h_bottom": 0.185,
+ "far_y": 0.835,
+ "person_h_far": 0.023,
+ "spawn": [
+  0.45,
+  0.96
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.805,
+   "foot_y": 0.895,
+   "x": 0.128
+  },
+  {
+   "head_top_y": 0.808,
+   "foot_y": 0.891,
+   "x": 0.203
+  },
+  {
+   "head_top_y": 0.81,
+   "foot_y": 0.881,
+   "x": 0.794
+  },
+  {
+   "head_top_y": 0.814,
+   "foot_y": 0.881,
+   "x": 0.813
+  }
+ ],
+ "horizon_people": 0.815,
+ "person_k": 1.084,
+ "cam_yaw_deg": 280,
+ "cam_conf": "high",
+ "cam_reason": "The camera faces the front of the Chairman Mao statue looking WNW (~280°): the statue faces ESE toward the gate, placing the reddish multi-story Library (295° NW) behind the statue and slightly to the right of center, while low buildings toward SW/W (教学南楼/南区) appear faintly behind the trees on the left."
+}

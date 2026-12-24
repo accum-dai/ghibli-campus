@@ -1,0 +1,112 @@
+{
+ "horizon_y": 0.748,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.785
+  ],
+  [
+   0.17,
+   0.782
+  ],
+  [
+   0.34,
+   0.78
+  ],
+  [
+   0.355,
+   0.74
+  ],
+  [
+   0.652,
+   0.74
+  ],
+  [
+   0.668,
+   0.78
+  ],
+  [
+   0.84,
+   0.784
+  ],
+  [
+   1.0,
+   0.785
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.25,
+ "far_y": 0.74,
+ "person_h_far": 0.032,
+ "spawn": [
+  0.5,
+  0.91
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.746,
+   "foot_y": 0.778,
+   "x": 0.094
+  },
+  {
+   "head_top_y": 0.747,
+   "foot_y": 0.779,
+   "x": 0.175
+  },
+  {
+   "head_top_y": 0.746,
+   "foot_y": 0.782,
+   "x": 0.435
+  },
+  {
+   "head_top_y": 0.753,
+   "foot_y": 0.781,
+   "x": 0.573
+  },
+  {
+   "head_top_y": 0.753,
+   "foot_y": 0.781,
+   "x": 0.579
+  },
+  {
+   "head_top_y": 0.748,
+   "foot_y": 0.829,
+   "x": 0.625
+  },
+  {
+   "head_top_y": 0.743,
+   "foot_y": 0.83,
+   "x": 0.638
+  },
+  {
+   "head_top_y": 0.746,
+   "foot_y": 0.778,
+   "x": 0.855
+  },
+  {
+   "head_top_y": 0.748,
+   "foot_y": 0.777,
+   "x": 0.876
+  },
+  {
+   "head_top_y": 0.75,
+   "foot_y": 0.776,
+   "x": 0.896
+  }
+ ],
+ "horizon_people": 0.748,
+ "person_k": 1.016,
+ "cam_yaw_deg": 0,
+ "cam_conf": "high",
+ "cam_reason": "The camera is positioned on the south plaza directly along the central axis facing the symmetrical front facade and flagpole of the Main Building (中央主楼), which faces south. Looking straight at it corresponds to facing due North (0 degrees), with East Main Building visible to the right."
+}

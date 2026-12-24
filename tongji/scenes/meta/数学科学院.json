@@ -1,0 +1,76 @@
+{
+ "horizon_y": 0.82,
+ "walk_polygon": [
+  [
+   0.22,
+   1.0
+  ],
+  [
+   0.24,
+   0.96
+  ],
+  [
+   0.38,
+   0.94
+  ],
+  [
+   0.52,
+   0.91
+  ],
+  [
+   0.65,
+   0.9
+  ],
+  [
+   0.66,
+   0.875
+  ],
+  [
+   0.75,
+   0.865
+  ],
+  [
+   0.77,
+   0.875
+  ],
+  [
+   0.89,
+   0.88
+  ],
+  [
+   1.0,
+   0.888
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.185,
+ "far_y": 0.865,
+ "person_h_far": 0.068,
+ "spawn": [
+  0.55,
+  0.95
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.805,
+   "foot_y": 0.867,
+   "x": 0.919
+  },
+  {
+   "head_top_y": 0.805,
+   "foot_y": 0.868,
+   "x": 0.946
+  }
+ ],
+ "horizon_people": 0.82,
+ "person_k": 1.316,
+ "cam_yaw_deg": 42,
+ "cam_conf": "high",
+ "cam_reason": "The camera stands on the lawn southwest of the School of Mathematical Sciences (Zhiyuan Building) looking northeast (~42 deg) toward its south-facing red-brick facade and central portico. The west-facing return wall and left sides of the trees receive warm afternoon sunlight from the west-southwest, the left wing extends toward the northwest (near Xueyuan Dining Plaza), and the paved path and open lawn stretch east-southeast toward 129 Auditorium."
+}

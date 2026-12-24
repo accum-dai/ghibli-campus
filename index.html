@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>中国高校手绘漫步 · Ghibli Campus</title>
+<link rel="icon" href="data:,">
+<style>
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: linear-gradient(180deg, #dfeedc 0%, #f5efe1 38%, #efe7d4 100%);
+  font-family: "Songti SC", "STSong", "Noto Serif SC", serif;
+  color: #463324;
+  -webkit-tap-highlight-color: transparent;
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 54px 24px 36px;
+  text-align: center;
+  background: radial-gradient(circle at 50% 0%, rgba(255,253,242,.88), rgba(244,238,221,.45) 70%);
+  border-bottom: 1px solid rgba(140,108,72,.18);
+}
+.hero .badge {
+  display: inline-block;
+  padding: 5px 16px;
+  border-radius: 999px;
+  background: rgba(255,250,236,.9);
+  border: 1px solid rgba(140,108,72,.3);
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: #6b5239;
+}
+.hero h1 {
+  margin: 14px 0 8px;
+  font-family: "STKaiti", "Kaiti SC", "KaiTi", serif;
+  font-size: clamp(32px, 5vw, 54px);
+  letter-spacing: 8px;
+  color: #355433;
+  text-shadow: 0 2px 0 rgba(255,255,255,.85);
+}
+.hero .sub {
+  margin: 0 auto 14px;
+  max-width: 720px;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #624d3b;
+}
+.stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+  color: #6b5239;
+}
+.stats span {
+  background: rgba(255,252,244,.82);
+  border: 1px solid rgba(150,115,75,.24);
+  padding: 5px 14px;
+  border-radius: 999px;
+}
+
+.controls {
+  max-width: 1220px;
+  margin: 22px auto 12px;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pill {
+  font: inherit;
+  font-size: 14px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(130,96,60,.32);
+  background: rgba(255,251,240,.84);
+  color: #553d29;
+  cursor: pointer;
+  transition: all .18s ease;
+}
+.pill:hover { background: #fff4da; border-color: #9e7346; }
+.pill.active { background: #3b5c37; color: #fffaf0; border-color: #3b5c37; }
+
+.searchWrap input {
+  width: min(290px, 86vw);
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(130,96,60,.35);
+  background: rgba(255,252,245,.92);
+  font: inherit;
+  font-size: 14px;
+  color: #463324;
+  outline: none;
+}
+.searchWrap input:focus { border-color: #3b5c37; box-shadow: 0 0 0 3px rgba(59,92,55,.14); }
+
+.grid {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 10px 20px 64px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+  gap: 18px;
+}
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(255,252,243,.92);
+  border: 1.5px solid rgba(150,115,75,.24);
+  box-shadow: 0 8px 24px rgba(70,48,26,.09);
+  text-decoration: none;
+  color: inherit;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.card.ready:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(70,48,26,.16);
+  border-color: #8c663f;
+}
+.card.planned {
+  opacity: .72;
+  background: rgba(251,246,234,.75);
+}
+.thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #d7e5cf, #e9dfca);
+  overflow: hidden;
+}
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .35s ease;
+}
+.card.ready:hover .thumb img { transform: scale(1.04); }
+.thumb.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #7c674f;
+  padding: 16px;
+  text-align: center;
+}
+.thumb.placeholder b {
+  font-family: "STKaiti", "Kaiti SC", "KaiTi", serif;
+  font-size: 26px;
+  letter-spacing: 5px;
+  color: #546d51;
+}
+.thumb.placeholder span { font-size: 12px; margin-top: 6px; letter-spacing: 2px; }
+.tagRow {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.tag {
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(255,250,236,.92);
+  color: #4a3626;
+  border: 1px solid rgba(140,108,72,.28);
+}
+.tag.live { background: #3b5c37; color: #fffaf0; border-color: #3b5c37; }
+.body {
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+.head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.head h2 {
+  margin: 0;
+  font-family: "STKaiti", "Kaiti SC", "KaiTi", serif;
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: #355433;
+}
+.campus { font-size: 12px; color: #856b50; white-space: nowrap; }
+.en { font-size: 12px; font-style: italic; color: #8c7c6c; }
+.desc { margin: 4px 0 0; font-size: 13px; line-height: 1.55; color: #5b4837; flex: 1; }
+.foot {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(150,115,75,.25);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #775d44;
+  gap: 8px;
+}
+.foot .enter {
+  font-weight: bold;
+  color: #3b5c37;
+  white-space: nowrap;
+}
+footer {
+  text-align: center;
+  padding: 0 20px 36px;
+  font-size: 12px;
+  color: #846f59;
+}
+@media (max-width: 600px) {
+  .hero { padding: 34px 16px 24px; }
+  .controls { padding: 0 14px; }
+  .grid { padding: 8px 14px 48px; gap: 14px; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="badge">2.5D 手绘校园画卷</div>
+  <h1>中国高校手绘漫步</h1>
+  <p class="sub">以真实地图坐标与多角度实景考据为蓝本，重绘每一座校园的门楼、塔影与林荫大道；伴随各校专属纯器乐配乐，随时推开任意一所大学的校门。</p>
+  <div class="stats" id="stats"></div>
+</header>
+
+<section class="controls">
+  <div class="filters" id="filters"></div>
+  <div class="searchWrap"><input id="q" type="search" placeholder="搜索高校、院校代码、校区或城市…" autocomplete="off"></div>
+</section>
+
+<main class="grid" id="grid"></main>
+
+<footer>已收录 38 所高校 · 按教育部院校代码（国标代码）排序 · 实景三重校正 · 支持桌面键盘与手机触控漫步</footer>
+
+<script>
+let DATA = [];
+let activeFilter = '全部';
+
+const FILTERS = ['全部', '已上线', '华北', '华东', '华中', '华南', '东北', '西南', '西北'];
+
+function renderStats() {
+  const ready = DATA.filter(u => u.status === 'ready');
+  const totalScenes = ready.reduce((s, u) => s + (u.scenes || 0), 0);
+  document.getElementById('stats').innerHTML = [
+    `收录高校 <b>${DATA.length}</b> 所`,
+    `已上线可漫步 <b>${ready.length}</b> 所`,
+    `已绘真实校正地标 <b>${totalScenes}</b> 处`,
+    `各校专属纯器乐配乐 <b>${ready.length * 2}</b> 首`
+  ].map(s => `<span>${s}</span>`).join('');
+}
+
+function renderFilters() {
+  const box = document.getElementById('filters');
+  box.innerHTML = '';
+  for (const f of FILTERS) {
+    const b = document.createElement('button');
+    b.className = 'pill' + (activeFilter === f ? ' active' : '');
+    b.textContent = f;
+    b.onclick = () => { activeFilter = f; renderFilters(); renderGrid(); };
+    box.appendChild(b);
+  }
+}
+
+function renderGrid() {
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const list = DATA.filter(u => {
+    if (activeFilter === '已上线' && u.status !== 'ready') return false;
+    if (!['全部', '已上线'].includes(activeFilter) && u.region !== activeFilter) return false;
+    if (!q) return true;
+    return [u.code, u.name, u.en, u.campus, u.city, u.region, u.tagline].join(' ').toLowerCase().includes(q);
+  }).sort((a, b) => Number(a.code) - Number(b.code));
+
+  const grid = document.getElementById('grid');
+  grid.innerHTML = '';
+  for (const u of list) {
+    const ready = u.status === 'ready';
+    const el = document.createElement(ready ? 'a' : 'div');
+    el.className = 'card ' + (ready ? 'ready' : 'planned');
+    if (ready) el.href = `${u.slug}/`;
+    const thumb = ready && u.cover
+      ? `<img src="${u.cover}" loading="lazy" alt="${u.name}">`
+      : `<div class="thumb placeholder"><b>${u.name}</b><span>${u.city} · ${u.campus}</span></div>`;
+    el.innerHTML = `
+      <div class="thumb">
+        ${thumb}
+        <div class="tagRow">
+          <span class="tag ${ready ? 'live' : ''}">${ready ? `已上线 · ${u.scenes} 景` : '待上线'}</span>
+          <span class="tag">${u.code} · ${u.city}</span>
+        </div>
+      </div>
+      <div class="body">
+        <div class="head"><h2>${u.name}</h2><span class="campus">${u.campus}</span></div>
+        <div class="en">${u.en}</div>
+        <p class="desc">${u.tagline}</p>
+        <div class="foot">
+          <span>♪ ${u.musicStyle}</span>
+          <span class="enter">${ready ? '推开校门 →' : '敬请期待'}</span>
+        </div>
+      </div>`;
+    grid.appendChild(el);
+  }
+}
+
+document.getElementById('q').addEventListener('input', renderGrid);
+fetch('universities.json?v=4').then(r => r.json()).then(d => {
+  DATA = d;
+  renderStats();
+  renderFilters();
+  renderGrid();
+});
+</script>
+</body>
+</html>

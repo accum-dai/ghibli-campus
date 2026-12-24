@@ -1,0 +1,101 @@
+{
+ "horizon_y": 0.745,
+ "walk_polygon": [
+  [
+   0.37,
+   1.0
+  ],
+  [
+   0.565,
+   0.855
+  ],
+  [
+   0.565,
+   0.83
+  ],
+  [
+   0.35,
+   0.835
+  ],
+  [
+   0.0,
+   0.855
+  ],
+  [
+   0.0,
+   0.815
+  ],
+  [
+   0.3,
+   0.795
+  ],
+  [
+   0.35,
+   0.765
+  ],
+  [
+   0.53,
+   0.76
+  ],
+  [
+   0.63,
+   0.765
+  ],
+  [
+   0.62,
+   0.79
+  ],
+  [
+   0.575,
+   0.815
+  ],
+  [
+   0.68,
+   0.84
+  ],
+  [
+   0.77,
+   0.845
+  ],
+  [
+   0.84,
+   0.9
+  ],
+  [
+   0.83,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.18,
+ "far_y": 0.76,
+ "person_h_far": 0.046,
+ "spawn": [
+  0.62,
+  0.93
+ ],
+ "sakura": false,
+ "water": true,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.75,
+   "foot_y": 0.822,
+   "x": 0.061
+  },
+  {
+   "head_top_y": 0.718,
+   "foot_y": 0.766,
+   "x": 0.496
+  },
+  {
+   "head_top_y": 0.713,
+   "foot_y": 0.762,
+   "x": 0.538
+  }
+ ],
+ "horizon_people": 0.745,
+ "cam_yaw_deg": 18,
+ "cam_conf": "high",
+ "cam_reason": "The painting depicts the south-facing arched main entrance of Tsinghua University Yifu Library (逸夫馆) with its east wing extending forward on the right (toward 老馆) and open tree-lined grounds on the left (toward 西大操场). The perspective of the east wing and foreground pool converges left of center, indicating the camera looks north-northeast at about 18 degrees.",
+ "person_k": 1.61
+}

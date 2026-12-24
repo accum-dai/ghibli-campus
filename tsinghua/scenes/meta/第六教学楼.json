@@ -1,0 +1,142 @@
+{
+ "horizon_y": 0.785,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.86
+  ],
+  [
+   0.12,
+   0.855
+  ],
+  [
+   0.25,
+   0.855
+  ],
+  [
+   0.41,
+   0.845
+  ],
+  [
+   0.46,
+   0.83
+  ],
+  [
+   0.51,
+   0.83
+  ],
+  [
+   0.54,
+   0.86
+  ],
+  [
+   0.58,
+   0.83
+  ],
+  [
+   0.63,
+   0.83
+  ],
+  [
+   0.63,
+   0.89
+  ],
+  [
+   0.81,
+   0.89
+  ],
+  [
+   0.84,
+   0.855
+  ],
+  [
+   1.0,
+   0.86
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.155,
+ "far_y": 0.83,
+ "person_h_far": 0.035,
+ "spawn": [
+  0.45,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.787,
+   "foot_y": 0.858,
+   "x": 0.068
+  },
+  {
+   "head_top_y": 0.793,
+   "foot_y": 0.859,
+   "x": 0.083
+  },
+  {
+   "head_top_y": 0.817,
+   "foot_y": 0.935,
+   "x": 0.154
+  },
+  {
+   "head_top_y": 0.81,
+   "foot_y": 0.944,
+   "x": 0.175
+  },
+  {
+   "head_top_y": 0.797,
+   "foot_y": 0.878,
+   "x": 0.268
+  },
+  {
+   "head_top_y": 0.793,
+   "foot_y": 0.878,
+   "x": 0.283
+  },
+  {
+   "head_top_y": 0.805,
+   "foot_y": 0.848,
+   "x": 0.431
+  },
+  {
+   "head_top_y": 0.797,
+   "foot_y": 0.848,
+   "x": 0.447
+  },
+  {
+   "head_top_y": 0.804,
+   "foot_y": 0.836,
+   "x": 0.484
+  },
+  {
+   "head_top_y": 0.805,
+   "foot_y": 0.836,
+   "x": 0.491
+  },
+  {
+   "head_top_y": 0.836,
+   "foot_y": 0.98,
+   "x": 0.826
+  },
+  {
+   "head_top_y": 0.837,
+   "foot_y": 0.98,
+   "x": 0.851
+  }
+ ],
+ "horizon_people": 0.785,
+ "person_k": 0.798,
+ "cam_yaw_deg": 48,
+ "cam_conf": "high",
+ "cam_reason": "Viewed from the southwest plaza near 永安观 looking northeast: the 4-story A区 entrance with wide steps and the 第六教学楼 裕元楼 stone sits on the right (south/southeast of the complex), while the C区 white wing and tall B区 wedge tower rise on the left (northwest/north of A区), connected by the central skybridge, with afternoon sunlight coming from the left/back-left (west-southwest)."
+}

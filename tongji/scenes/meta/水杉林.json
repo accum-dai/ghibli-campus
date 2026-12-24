@@ -1,0 +1,121 @@
+{
+ "horizon_y": 0.808,
+ "walk_polygon": [
+  [
+   0.05,
+   1.0
+  ],
+  [
+   0.05,
+   0.95
+  ],
+  [
+   0.27,
+   0.9
+  ],
+  [
+   0.31,
+   0.85
+  ],
+  [
+   0.44,
+   0.84
+  ],
+  [
+   0.48,
+   0.815
+  ],
+  [
+   0.58,
+   0.82
+  ],
+  [
+   0.65,
+   0.86
+  ],
+  [
+   0.83,
+   0.86
+  ],
+  [
+   0.99,
+   0.85
+  ],
+  [
+   0.99,
+   0.88
+  ],
+  [
+   0.83,
+   0.88
+  ],
+  [
+   0.65,
+   0.88
+  ],
+  [
+   0.54,
+   0.88
+  ],
+  [
+   0.46,
+   0.94
+  ],
+  [
+   0.38,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.18,
+ "far_y": 0.815,
+ "person_h_far": 0.02,
+ "spawn": [
+  0.28,
+  0.95
+ ],
+ "sakura": false,
+ "water": true,
+ "willow": true,
+ "people": [
+  {
+   "head_top_y": 0.806,
+   "foot_y": 0.842,
+   "x": 0.513
+  },
+  {
+   "head_top_y": 0.802,
+   "foot_y": 0.852,
+   "x": 0.533
+  },
+  {
+   "head_top_y": 0.802,
+   "foot_y": 0.852,
+   "x": 0.542
+  },
+  {
+   "head_top_y": 0.816,
+   "foot_y": 0.865,
+   "x": 0.865
+  },
+  {
+   "head_top_y": 0.814,
+   "foot_y": 0.867,
+   "x": 0.878
+  },
+  {
+   "head_top_y": 0.816,
+   "foot_y": 0.862,
+   "x": 0.892
+  },
+  {
+   "head_top_y": 0.824,
+   "foot_y": 0.853,
+   "x": 0.936
+  }
+ ],
+ "horizon_people": 0.808,
+ "person_k": 0.898,
+ "cam_yaw_deg": 165,
+ "cam_conf": "medium",
+ "cam_reason": "Facing south-southeast (165 deg) places the ivy-covered building on the left and the tall modern tower behind it toward the southeast (matching 西北一楼 at 64m SE with 海洋学院/瑞安楼 at 191-278m SE behind it), while the center-right dawn redwoods (水杉林) and open path align toward the south/southwest (大礼堂停车场/大礼堂 at 176 deg S obscured behind the trees, and 孔子像 to the SW) with warm afternoon sunlight coming from the west-southwest on the upper right."
+}

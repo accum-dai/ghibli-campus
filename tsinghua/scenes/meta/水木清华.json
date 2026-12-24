@@ -1,0 +1,105 @@
+{
+ "horizon_y": 0.635,
+ "walk_polygon": [
+  [
+   0.0,
+   0.82
+  ],
+  [
+   0.15,
+   0.82
+  ],
+  [
+   0.25,
+   0.83
+  ],
+  [
+   0.42,
+   0.84
+  ],
+  [
+   0.58,
+   0.84
+  ],
+  [
+   0.72,
+   0.83
+  ],
+  [
+   0.81,
+   0.79
+  ],
+  [
+   0.89,
+   0.75
+  ],
+  [
+   0.95,
+   0.72
+  ],
+  [
+   1.0,
+   0.72
+  ],
+  [
+   1.0,
+   1.0
+  ],
+  [
+   0.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.36,
+ "far_y": 0.72,
+ "person_h_far": 0.11,
+ "spawn": [
+  0.5,
+  0.92
+ ],
+ "sakura": false,
+ "water": true,
+ "willow": true,
+ "people": [
+  {
+   "head_top_y": 0.627,
+   "foot_y": 0.687,
+   "x": 0.043
+  },
+  {
+   "head_top_y": 0.625,
+   "foot_y": 0.681,
+   "x": 0.082
+  },
+  {
+   "head_top_y": 0.617,
+   "foot_y": 0.667,
+   "x": 0.193
+  },
+  {
+   "head_top_y": 0.598,
+   "foot_y": 0.66,
+   "x": 0.538
+  },
+  {
+   "head_top_y": 0.602,
+   "foot_y": 0.66,
+   "x": 0.685
+  },
+  {
+   "head_top_y": 0.608,
+   "foot_y": 0.66,
+   "x": 0.703
+  },
+  {
+   "head_top_y": 0.618,
+   "foot_y": 0.753,
+   "x": 0.95
+  }
+ ],
+ "horizon_people": 0.635,
+ "person_k": 1.562,
+ "cam_yaw_deg": 150,
+ "cam_conf": "high",
+ "cam_reason": "The camera looks across the lotus pond at the north-facing front facade of the Shuimu Qinghua hall (with Gongziting behind it at 184 degrees South). Because the west (right) side of the hall and terrace appears closer and taller while the east (left) side recedes into the distance, the camera is positioned on the northwest bank looking south-southeast (~150 degrees)."
+}

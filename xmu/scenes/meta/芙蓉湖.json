@@ -1,0 +1,36 @@
+{
+  "horizon_y": 0.78,
+  "far_y": 0.84,
+  "person_h_far": 0.045,
+  "person_h_bottom": 0.19,
+  "person_k": 1.382,
+  "spawn": [
+    0.82,
+    0.93
+  ],
+  "walk_polygon": [
+    [
+      0.56,
+      0.92
+    ],
+    [
+      0.8,
+      0.86
+    ],
+    [
+      1.0,
+      0.86
+    ],
+    [
+      1.0,
+      1.0
+    ],
+    [
+      0.48,
+      1.0
+    ]
+  ],
+  "cam_yaw_deg": 305,
+  "water": true,
+  "willow": true
+}

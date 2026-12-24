@@ -1,0 +1,131 @@
+{
+ "horizon_y": 0.82,
+ "walk_polygon": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0,
+   0.915
+  ],
+  [
+   0.12,
+   0.915
+  ],
+  [
+   0.25,
+   0.905
+  ],
+  [
+   0.38,
+   0.905
+  ],
+  [
+   0.43,
+   0.91
+  ],
+  [
+   0.56,
+   0.89
+  ],
+  [
+   0.62,
+   0.875
+  ],
+  [
+   0.65,
+   0.875
+  ],
+  [
+   0.66,
+   0.905
+  ],
+  [
+   0.73,
+   0.905
+  ],
+  [
+   0.78,
+   0.92
+  ],
+  [
+   0.87,
+   0.915
+  ],
+  [
+   0.95,
+   0.935
+  ],
+  [
+   1.0,
+   0.935
+  ],
+  [
+   1.0,
+   1.0
+  ]
+ ],
+ "person_h_bottom": 0.19,
+ "far_y": 0.875,
+ "person_h_far": 0.042,
+ "spawn": [
+  0.5,
+  0.94
+ ],
+ "sakura": false,
+ "water": false,
+ "willow": false,
+ "people": [
+  {
+   "head_top_y": 0.818,
+   "foot_y": 0.943,
+   "x": 0.148
+  },
+  {
+   "head_top_y": 0.811,
+   "foot_y": 0.949,
+   "x": 0.168
+  },
+  {
+   "head_top_y": 0.832,
+   "foot_y": 0.916,
+   "x": 0.394
+  },
+  {
+   "head_top_y": 0.827,
+   "foot_y": 0.918,
+   "x": 0.405
+  },
+  {
+   "head_top_y": 0.84,
+   "foot_y": 0.896,
+   "x": 0.634
+  },
+  {
+   "head_top_y": 0.817,
+   "foot_y": 0.946,
+   "x": 0.748
+  },
+  {
+   "head_top_y": 0.826,
+   "foot_y": 0.875,
+   "x": 0.832
+  },
+  {
+   "head_top_y": 0.822,
+   "foot_y": 0.957,
+   "x": 0.908
+  },
+  {
+   "head_top_y": 0.811,
+   "foot_y": 0.957,
+   "x": 0.937
+  }
+ ],
+ "horizon_people": 0.82,
+ "person_k": 0.985,
+ "cam_yaw_deg": 330,
+ "cam_conf": "high",
+ "cam_reason": "The camera stands on the plaza/road southeast of Xiyuan Dining Plaza looking NNW (~330°). The foreground path runs SW-to-NE (connecting Southwest Gate at SW 151m on the left to Xinan Building 1 at NE 59° 169m on the right). The canteen's main stairs and corridor facade face S/SSW toward the road, the vertical '西苑饮食广场' sign and cylindrical stairwell face E/ESE toward the campus interior and Souvenir Shop (40m SE), and the tall conifers on the right align with the wooded green space toward Shengtai Building (193m N) and Xinan Building 1 (169m NE)."
+}
