@@ -1,4 +1,4 @@
-import * as THREE from '../shared/vendor/three.module.js';
+import * as THREE from './vendor/three.module.js';
 
 /* =========================================================
  *  鹭岛厦大 · 2.5D
@@ -85,7 +85,7 @@ bg.position.set(0.5, 0.5, 0); bg.renderOrder = 0; scene.add(bg);
 // ---------- 精灵图集（绿幕抠像 + 自动切帧）----------
 const CELL_W = 256, CELL_H = 384;
 async function buildAtlas() {
-  const sheets = [['side', '../shared/sprites/walk_side.png'], ['front', '../shared/sprites/walk_front.png'], ['back', '../shared/sprites/walk_back.png'], ['idle', '../shared/sprites/idle.png'], ['cat', '../shared/sprites/cat.png']];
+  const sheets = [['side', 'scenes/sprites/walk_side.png'], ['front', 'scenes/sprites/walk_front.png'], ['back', 'scenes/sprites/walk_back.png'], ['idle', 'scenes/sprites/idle.png'], ['cat', 'scenes/sprites/cat.png']];
   const atlas = document.createElement('canvas'); atlas.width = CELL_W * 4; atlas.height = CELL_H * sheets.length;
   const ax = atlas.getContext('2d');
   const info = {};
@@ -195,8 +195,8 @@ function personH(v) {
   const k = Math.min(1.4, Math.max(0.6, m.person_k ?? 1.0));
   return Math.max(0.012, k * (v - m.horizon_y));   // 用画里的路人标定的透视
 }
-// 可行走 = AI 标注的地面多边形 ∪ 画面最前方的一条“通道”（保证总能走到左右边缘去往下一个地点）
-const walkable = (u, v) => u > -0.02 && u < 1.02 && v < 0.995 && (v > 0.935 || pip(Math.min(0.999, Math.max(0.001, u)), v, meta().walk_polygon));
+// 可行走 = 严格限定在标注的地面/桥面多边形内（防止人物或小猫走上水面或障碍物）
+const walkable = (u, v) => u >= 0.0 && u <= 1.0 && v > 0.0 && v < 0.995 && pip(Math.min(0.999, Math.max(0.001, u)), v, meta().walk_polygon);
 
 // ---------- 视图 ----------
 function updateViewSize() {
@@ -255,8 +255,9 @@ async function loadScene(id, from) {
       P.face = 'side'; P.flip = toC > 0 ? 0 : 1;
     }
   }
-  if (!walkable(sp[0], sp[1])) {   // 兜底：找最靠近下方中间的可走点
-    outer: for (let v = 0.98; v > m.horizon_y; v -= 0.01) for (let k = 0; k < 40; k++) { const u = 0.5 + (k % 2 ? 1 : -1) * Math.ceil(k / 2) * 0.012; if (walkable(u, v)) { sp = [u, v]; break outer; } }
+  if (!walkable(sp[0], sp[1])) {   // 兜底：优先使用场景默认出生点，否则搜索多边形内可走点
+    if (m.spawn && walkable(m.spawn[0], m.spawn[1])) sp = m.spawn;
+    else outer: for (let v = 0.98; v > m.horizon_y; v -= 0.01) for (let k = 0; k < 40; k++) { const u = 0.5 + (k % 2 ? 1 : -1) * Math.ceil(k / 2) * 0.012; if (walkable(u, v)) { sp = [u, v]; break outer; } }
   }
   P.u = sp[0]; P.v = sp[1]; P.vx = P.vy = 0; P.idleT = 0;
   hasMoved = false; userZoom = 1; panT = 0;
@@ -478,9 +479,13 @@ function spawnCats() {
   for (let i = 0; i < n; i++) {
     if (!catPool[i]) catPool[i] = makeCatMesh();
     const c = catPool[i];
+    const poly = m.walk_polygon || [[0, 1], [0, 0.78], [1, 0.78], [1, 1]];
+    let minU = 1, maxU = 0, minV = 1, maxV = 0;
+    for (const [pu, pv] of poly) { if (pu < minU) minU = pu; if (pu > maxU) maxU = pu; if (pv < minV) minV = pv; if (pv > maxV) maxV = pv; }
+    const catSafe = (cu, cv) => walkable(cu, cv) && walkable(cu - 0.012, cv) && walkable(cu + 0.012, cv) && walkable(cu, cv - 0.005) && walkable(cu, cv + 0.005);
     let u, v, tries = 0;
-    do { u = 0.1 + Math.random() * 0.8; v = m.far_y + (0.98 - m.far_y) * (0.25 + Math.random() * 0.7); tries++; } while ((!walkable(u, v) || portals.some(p => Math.hypot((u - p.u) * view.A, (v - p.v) * 2.0) < 0.14)) && tries < 200);
-    if (tries >= 200) continue;
+    do { u = minU + Math.random() * Math.max(0.01, maxU - minU); v = minV + Math.random() * Math.max(0.01, maxV - minV); tries++; } while ((!catSafe(u, v) || portals.some(p => Math.hypot((u - p.u) * view.A, (v - p.v) * 2.0) < 0.10)) && tries < 300);
+    if (tries >= 300) continue;
     c.me.visible = c.sh.visible = true;
     cats.push(Object.assign(c, { u, v, state: 'sit', t: Math.random() * 4, dir: Math.random() < 0.5 ? -1 : 1, frame: 0, anim: 0, meow: 0 }));
   }
@@ -752,7 +757,7 @@ function update(dt, t) {
     const ch = personH(c.v) * 0.27;
     if (c.state === 'walk') {
       const nu2 = c.u + c.dir * ch * 0.9 * dt / view.A;
-      if (walkable(nu2, c.v) && nu2 > 0.04 && nu2 < 0.96) c.u = nu2; else { c.dir *= -1; }
+      if (walkable(nu2, c.v) && walkable(nu2 + c.dir * 0.014, c.v) && nu2 > 0.04 && nu2 < 0.96) c.u = nu2; else { c.dir *= -1; }
       c.anim += dt * 5;
     }
     const fr = c.state === 'walk' ? 2 + (Math.floor(c.anim) % 2) : (c.state === 'lick' ? (Math.floor(t * 1.5) % 2 ? 1 : 0) : 0);
@@ -880,4 +885,4 @@ $('start').onclick = () => {
   loadMapImg(); showSceneInfo(); setMusic(true); preloadLinks(cur);
 };
 requestAnimationFrame(frameLoop);
-window.__g = { P, view, goTo, SCENES, TRACKS, get cur() { return cur; }, get portals() { return portals; }, get nearPortal() { return nearPortal; }, get atlas() { return atlas; }, keys };
+window.__g = { P, view, goTo, SCENES, TRACKS, get cur() { return cur; }, get portals() { return portals; }, get nearPortal() { return nearPortal; }, get atlas() { return atlas; }, get cats() { return cats; }, walkable, keys };
